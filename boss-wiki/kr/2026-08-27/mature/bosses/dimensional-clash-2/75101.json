@@ -4324,10 +4324,10 @@
     "battleTimeline": [
       {
         "atSeconds": 0,
-        "condition": "开战后持续生效；护盾被直接破盾效果破坏时执行回路暴露",
+        "condition": "减益弱点从开战起生效；直接破盾会触发回路暴露",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
-        "event": "回路暴露与减益计数",
+        "event": "回路暴露与减益弱点",
         "category": "passive",
         "targetType": "mechanism",
         "targetId": "nt00-75101-circuit",
@@ -4336,7 +4336,7 @@
       },
       {
         "atSeconds": 7.5,
-        "condition": "开战累计7.5秒后可首次生成护盾；持盾期间不会再次生成。护盾被打破或消失后，重新累计7.5秒再准备开盾，实际施放可能因其他动作延后。",
+        "condition": "开战7.5秒后可首次开盾，持盾期间不会再开。旧盾被打破或消失后，再等7.5秒才可开下一面盾；其他动作可能推迟开盾。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "护盾",
@@ -4348,7 +4348,7 @@
       },
       {
         "atSeconds": 15,
-        "condition": "开战15秒后首次可用，此后重复准备，每轮15秒；等待轮到这招时暂停计时，实际出招可能延后。",
+        "condition": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "15秒特动：禁止接近",
@@ -4625,7 +4625,7 @@
             "label": "完整动作",
             "phase": "全阶段",
             "stateVariant": null,
-            "relation": "六枚导弹连续命中",
+            "relation": "连续发射6枚导弹；个人受击按实际命中计算",
             "actionSequence": [
               {
                 "action": "依次发射六枚导弹",
@@ -4712,7 +4712,7 @@
           }
         ],
         "damageSummary": {
-          "display": "300% × 6＝1800%",
+          "display": "每枚命中300%；完整动作发射6枚，个人伤害按实际命中计算。",
           "perHit": [
             {
               "min": 300,
@@ -4726,7 +4726,21 @@
             "max": 1800
           },
           "scope": "complete-cast",
-          "branchRule": null
+          "branchRule": "同一使徒若被6枚导弹全部命中，合计受到1800%伤害。",
+          "displayMetrics": [
+            {
+              "label": "每次命中",
+              "value": "300%"
+            },
+            {
+              "label": "发射次数",
+              "value": "6"
+            },
+            {
+              "label": "个人受击",
+              "value": "随命中情况"
+            }
+          ]
         },
         "effects": [],
         "confirmedTotalMultiplier": {
@@ -4734,7 +4748,7 @@
           "max": 1800
         },
         "hitCount": 6,
-        "playerResult": "连续发射6枚导弹，每枚300%，总倍率1800%。这招没有启用额外Buff或减益。",
+        "playerResult": "连续发射6枚导弹，每枚命中造成300%伤害，不附加状态。6枚全部命中同一使徒时，合计1800%。",
         "evidenceStatus": "部分待确认",
         "runtimeReferences": {},
         "sortOrder": 30
@@ -4746,7 +4760,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战15秒后首次可用，此后重复准备，每轮15秒；等待轮到这招时暂停计时，实际出招可能延后。",
+          "summary": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
           "firstTriggerTimeSeconds": 15,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -4866,10 +4880,11 @@
           "max": 600
         },
         "hitCount": 1,
-        "playerResult": "蓄力后冲击，造成600%伤害（1次）。本招已知效果不附加护盾保护；破盾者受到的45秒限制属于破盾机制。",
+        "playerResult": "蓄力后冲撞，命中造成600%伤害（1次）。持盾蓄力期间，使用直接破盾效果可以打断本次冲撞。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 40
+        "sortOrder": 40,
+        "playerResponse": "看到持盾蓄力，就用直接破盾技能打断冲撞。直接破盾后，该使徒45秒内不能再用同类效果破盾，注意轮换。"
       }
     ],
     "mechanisms": [
@@ -4880,7 +4895,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "开战先准备7.5秒；持盾期间不再准备下一面盾。护盾被打破或消失后，重新准备7.5秒，再等可出招时开盾。同时满足释放条件时，SP技能优先于开盾；破盾演出也会阻止动作切换。因此不是固定每7.5秒开盾。",
+            "summary": "开战7.5秒后可首次开盾。持盾期间不计时，旧盾被打破或消失后，再等7.5秒才可开下一面盾。SP就绪时优先放SP，破盾动作结束前也不会开盾，实际间隔会更长。",
             "firstTriggerTimeSeconds": 7.5,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -4897,9 +4912,9 @@
             "repeatMode": "restart-after-shield-end"
           }
         ],
-        "guideTriggerSummary": "开战先准备7.5秒；持盾期间不再准备下一面盾。护盾被打破或消失后，重新准备7.5秒，再等可出招时开盾。同时满足释放条件时，SP技能优先于开盾；破盾演出也会阻止动作切换。因此不是固定每7.5秒开盾。",
+        "guideTriggerSummary": "开战7.5秒后可首次开盾。持盾期间不计时，旧盾被打破或消失后，再等7.5秒才可开下一面盾。SP就绪时优先放SP，破盾动作结束前也不会开盾，实际间隔会更长。",
         "summary": "获得相当于自身最大生命值500%的护盾，最长持续300秒。旧盾结束后才会准备下一次开盾，不会每7.5秒叠加一层。",
-        "playerResponse": "准备直接破盾手段；破盾后可趁Boss受伤集中输出，但同一名破盾者随后45秒内不能再次直接破盾。",
+        "playerResponse": "Boss持盾并开始蓄力冲撞时，用直接破盾效果打断。破盾者随后45秒内不能再次直接破盾，可换另一名使徒接手。",
         "caution": "500%是护盾量相对Boss最大HP的比例，不是攻击倍率。",
         "actionSequence": [
           {
@@ -4968,19 +4983,19 @@
       {
         "id": "nt00-75101-circuit",
         "category": "passive",
-        "title": "回路暴露与减益计数",
+        "title": "回路暴露与减益弱点",
         "triggers": [
           {
             "type": "常驻",
-            "summary": "开战后持续生效；护盾被直接破盾效果破坏时执行回路暴露",
+            "summary": "减益弱点从开战起生效；直接破盾会触发回路暴露",
             "firstTriggerTimeSeconds": 0,
             "repeatIntervalSeconds": null
           }
         ],
-        "guideTriggerSummary": "敌方施加的减益种类越多，Boss越脆；直接破盾会触发额外代价。",
+        "guideTriggerSummary": "护盾被直接破盾效果破坏时触发回路暴露；减益弱点持续生效。",
         "summary": "不同种类的减益会降低Boss防御、增加其受到的伤害；直接破盾还能触发额外伤害，但破盾者会受到限制。",
-        "playerResponse": "叠加不同种类的减益后集中输出。直接破盾会触发一次额外伤害，但破盾者随后45秒不能再次使用直接破盾类效果。",
-        "caution": "破盾伤害按最大生命值计算，与攻击力无关。纯粹版同一次破盾只结算一次；没有破盾记录时不造成这部分伤害。",
+        "playerResponse": "尽量维持多种不同减益，再集中输出；同一种减益反复施加，不会按命中次数增加弱点收益。",
+        "caution": "每次直接破盾都会触发一次生命值比例伤害，按Boss最大生命值计算。",
         "actionSequence": [
           {
             "order": 1,
@@ -5026,7 +5041,7 @@
             "durationText": "随Boss身上的当前减益变化；新增、消失时重算",
             "value": -2.5,
             "valueUnit": "percent-per-distinct-debuff",
-            "stacking": "按当前不同减益种类数计算；同一种减益重复命中不等于增加一种。",
+            "stacking": "只数当前生效的不同减益，同一种反复施加也只算一种。",
             "parameterPending": false,
             "evidenceStatus": "已核对",
             "runtimeReferences": {},
@@ -5052,7 +5067,7 @@
             "durationText": "随Boss身上的当前减益变化；新增、消失时重算",
             "value": 5,
             "valueUnit": "percent-per-distinct-debuff",
-            "stacking": "按当前不同减益种类数计算；同一种减益重复命中不等于增加一种。",
+            "stacking": "只数当前生效的不同减益，同一种反复施加也只算一种。",
             "parameterPending": false,
             "evidenceStatus": "已核对",
             "runtimeReferences": {},
@@ -5071,7 +5086,7 @@
           {
             "type": "限制破盾",
             "name": "禁止接近",
-            "description": "直接破盾的使徒获得，持续45秒；期间该使徒不能再通过直接破盾类效果破坏护盾，不是Boss整体无敌。",
+            "description": "施加给直接破盾的使徒，持续45秒；期间该使徒无法再用直接破盾效果破坏护盾。",
             "target": "直接击破护盾的使徒",
             "probabilityPercent": 100,
             "durationSeconds": 45,
@@ -5098,7 +5113,7 @@
           {
             "type": "破盾弱点",
             "name": "回路暴露",
-            "description": "护盾被直接破盾效果破坏时，Boss受到一次以自身最大生命值30%为基数的伤害；破盾的使徒随后45秒不能再次通过直接破盾效果破坏护盾。",
+            "description": "直接破盾时，对Boss造成最大生命值30%的基础伤害，最终伤害受增减伤影响。破盾的使徒随后45秒内无法再次直接破盾。",
             "target": "Boss自身",
             "probabilityPercent": null,
             "durationSeconds": 99999,
@@ -5131,7 +5146,7 @@
               {
                 "timeSeconds": 0.066667,
                 "type": "effect",
-                "label": "尝试结算破盾记录（同一份只结算一次）"
+                "label": "破盾伤害，同一次破盾只触发一次"
               }
             ],
             "runtimeReferences": {
@@ -5157,7 +5172,7 @@
           },
           {
             "label": "直接破盾",
-            "summary": "Boss受到一次以自身最大生命值30%为基数的伤害；实际扣血受伤害修正影响。"
+            "summary": "对Boss造成一次相当于其最大生命值30%的基础伤害，最终伤害还受增减伤影响。"
           },
           {
             "label": "破盾者限制",
@@ -5185,7 +5200,7 @@
     ],
     "units": [],
     "playerAdvice": [
-      "利用不同种类的减益降低Boss防御、提高其受到的伤害，再集中输出；直接破盾后，注意破盾者持续45秒的限制。"
+      "保留直接破盾手段应对持盾冲撞；破盾者受限45秒时由其他使徒接手。尽量维持不同种类的减益，提高输出。"
     ],
     "unresolved": [],
     "presentationRules": {
@@ -5221,6 +5236,11 @@
         "type": "attack",
         "id": "nt00-75101-time15",
         "category": "time-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "nt00-75101-circuit",
+        "category": "conditional"
       }
     ]
   },

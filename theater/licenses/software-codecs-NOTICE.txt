@@ -1,0 +1,28 @@
+Browser software codec dependencies (locally bundled; no CDN at runtime)
+
+h264-mp4-encoder 1.0.12
+Wrapper: Copyright (c) 2020 Trevor Sundberg, MIT.
+Full wrapper license: h264-mp4-encoder-MIT.txt
+Source: https://github.com/TrevorSundberg/h264-mp4-encoder
+Pinned package: https://www.npmjs.com/package/h264-mp4-encoder/v/1.0.12
+The upstream README identifies minih264 (public domain) and the upstream's
+libmp4v2 fork (MPL 1.1) as components of its unmodified Emscripten binary.
+Their source/submodules and build scripts are available from that repository.
+This app bounds that binary to an eight-second temporary segment; it does not
+modify the binary or those libraries.
+
+@mediabunny/aac-encoder 1.62.1
+Copyright (c) Vanilagy and contributors, MPL 2.0.
+Full license: mediabunny-aac-encoder-MPL-2.0.txt
+Source and included FFmpeg/libavcodec build:
+https://github.com/Vanilagy/mediabunny/tree/v1.62.1/packages/aac-encoder
+Pinned package: https://www.npmjs.com/package/@mediabunny/aac-encoder/v/1.62.1
+The package's source, license, and unmodified distribution are retained in the
+local installed package. No third-party source files were edited.
+
+Mediabunny 1.62.1: MPL 2.0 (mediabunny-MPL-2.0.txt).
+@libav.js/variant-webm 6.10.9: existing LibAV.js WebM encoder path, unchanged.
+Source: https://github.com/Yahweasel/libav.js
+
+This notice describes the dependencies used by this local build; game assets
+are separate and are not included in the public program or offline app shell.

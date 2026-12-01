@@ -215,6 +215,43 @@
         "skin": "Normal"
       },
       "originalName": "팝핀 스타"
+    },
+    {
+      "id": "2300109",
+      "name": "集体健康检查",
+      "icon": "boss-wiki/kr/2026-08-27/support/images/AuthorityIcon_18.png",
+      "summary": "全队净化与满血回复 · 减伤75%",
+      "description": "全体我方使徒各解除3个减益并回复全部HP。受到的伤害降低75%，持续15秒；最大HP提高100%，持续20秒。",
+      "tip": "在减益累积或队伍濒危时使用。",
+      "cooldownSeconds": 20,
+      "purchase": {
+        "currency": "实体现币",
+        "amount": 30,
+        "label": "购买：30枚实体现币"
+      },
+      "preview": {
+        "width": 499.3551025390625,
+        "height": 777.7379760742188,
+        "positionX": 0.8524322509765625,
+        "positionY": 0.104156494140625,
+        "zoom": 1
+      },
+      "spine": {
+        "resourceCode": "HealthCheckup",
+        "resourceRoot": "spine",
+        "folderName": "其余/教主权能/healthcheckup",
+        "baseFileName": "HealthCheckup",
+        "skeletonFileName": "HealthCheckup.skel.bytes",
+        "atlasFileName": "HealthCheckup.atlas.txt",
+        "textureFileNames": [
+          "HealthCheckup.png"
+        ],
+        "skeletonFormat": "binary",
+        "isComplete": true,
+        "animation": "HealthCheckup",
+        "skin": "Normal"
+      },
+      "originalName": "단체 건강검진"
     }
   ],
   "cheers": [

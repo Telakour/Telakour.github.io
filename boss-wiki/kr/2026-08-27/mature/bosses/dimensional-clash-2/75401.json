@@ -1,0 +1,5806 @@
+{
+  "schemaVersion": 8,
+  "server": "kr",
+  "dataDate": "2026-11-26",
+  "routeKey": "kr:dimensional-clash-2:75401",
+  "mode": "次元大冲突2.0",
+  "modeCode": 42,
+  "modeKey": "dimensional-clash-2",
+  "identity": {
+    "uid": "75401",
+    "name": "냥만 타워 - 냉정",
+    "displayName": null,
+    "displayNameKind": null,
+    "role": "boss",
+    "context": "Boss索引对象",
+    "spine": "NT00Cool",
+    "personalityCode": 1,
+    "personality": "냉정",
+    "attackTypeCode": 1,
+    "attackType": "物理",
+    "iconKey": "Icon_NT00Cool",
+    "spineSkinName": null,
+    "spineDefaultAnimation": null,
+    "spineActionSuffix": null,
+    "officialTable": "MonsterInfo",
+    "lifecycle": null,
+    "runtimeReferences": {},
+    "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+    "iconSourceType": "MonsterInfo.Icon官方PNG"
+  },
+  "runtimeMonsterUids": [
+    "75401"
+  ],
+  "bossName": "냥만 타워 - 냉정",
+  "familyKey": "nt00",
+  "familyOrder": 999999,
+  "variantOrder": 0.5,
+  "firstFormalAppearance": {
+    "worldInfoUid": 4206,
+    "stageOrder": 1,
+    "stageUid": "42060010"
+  },
+  "stageRecords": [
+    {
+      "stageUid": "42060010",
+      "name": "냉정한 차원: 제 1구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 1,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 50,
+          "growthTimes": 49,
+          "attributes": {
+            "hp": 369072,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 1049,
+            "magicAttack": 1049,
+            "physicalDefense": 1362,
+            "magicDefense": 1362,
+            "criticalRate": 838,
+            "criticalMultiplier": 838,
+            "criticalResist": 838,
+            "criticalMultiplierResist": 838,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": -7500,
+              "percent": -75
+            },
+            "AttackPhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "AttackMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 5000,
+              "percent": 50
+            },
+            "EndDamageMagicPercent": {
+              "raw": 5000,
+              "percent": 50
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_23": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_24": {
+              "raw": 0,
+              "percent": 0
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060020",
+      "name": "냉정한 차원: 제 2구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 2,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 81,
+          "growthTimes": 80,
+          "attributes": {
+            "hp": 607109,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 1669,
+            "magicAttack": 1669,
+            "physicalDefense": 2168,
+            "magicDefense": 2168,
+            "criticalRate": 1334,
+            "criticalMultiplier": 1334,
+            "criticalResist": 1334,
+            "criticalMultiplierResist": 1334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": -7416,
+              "percent": -74.16
+            },
+            "AttackPhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "AttackMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 5217,
+              "percent": 52.17
+            },
+            "EndDamageMagicPercent": {
+              "raw": 5217,
+              "percent": 52.17
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_23": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_24": {
+              "raw": 0,
+              "percent": 0
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060030",
+      "name": "냉정한 차원: 제 3구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 3,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 113,
+          "growthTimes": 112,
+          "attributes": {
+            "hp": 1130003,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 2562.990033,
+            "magicAttack": 2562.990033,
+            "physicalDefense": 3000,
+            "magicDefense": 3000,
+            "criticalRate": 1846,
+            "criticalMultiplier": 1846,
+            "criticalResist": 1846,
+            "criticalMultiplierResist": 1846,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": -6524,
+              "percent": -65.24
+            },
+            "AttackPhysicPercent": {
+              "raw": 1100,
+              "percent": 11
+            },
+            "AttackMagicPercent": {
+              "raw": 1100,
+              "percent": 11
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 5434,
+              "percent": 54.34
+            },
+            "EndDamageMagicPercent": {
+              "raw": 5434,
+              "percent": 54.34
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 200,
+              "percent": 2
+            },
+            "_23": {
+              "raw": 400,
+              "percent": 4
+            },
+            "_24": {
+              "raw": 400,
+              "percent": 4
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060040",
+      "name": "냉정한 차원: 제 4구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 4,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 144,
+          "growthTimes": 143,
+          "attributes": {
+            "hp": 1877280,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 3620.244179,
+            "magicAttack": 3620.244179,
+            "physicalDefense": 3806,
+            "magicDefense": 3806,
+            "criticalRate": 2342,
+            "criticalMultiplier": 2342,
+            "criticalResist": 2342,
+            "criticalMultiplierResist": 2342,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": -5448,
+              "percent": -54.48
+            },
+            "AttackPhysicPercent": {
+              "raw": 2360,
+              "percent": 23.6
+            },
+            "AttackMagicPercent": {
+              "raw": 2360,
+              "percent": 23.6
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 5651,
+              "percent": 56.51
+            },
+            "EndDamageMagicPercent": {
+              "raw": 5651,
+              "percent": 56.51
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 400,
+              "percent": 4
+            },
+            "_23": {
+              "raw": 800,
+              "percent": 8
+            },
+            "_24": {
+              "raw": 800,
+              "percent": 8
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060050",
+      "name": "냉정한 차원: 제 5구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 5,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 175,
+          "growthTimes": 174,
+          "attributes": {
+            "hp": 2852951,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 4833.737959,
+            "magicAttack": 4833.737959,
+            "physicalDefense": 4612,
+            "magicDefense": 4612,
+            "criticalRate": 2838,
+            "criticalMultiplier": 2838,
+            "criticalResist": 2838,
+            "criticalMultiplierResist": 2838,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": -4291,
+              "percent": -42.91
+            },
+            "AttackPhysicPercent": {
+              "raw": 3620,
+              "percent": 36.2
+            },
+            "AttackMagicPercent": {
+              "raw": 3620,
+              "percent": 36.2
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 5868,
+              "percent": 58.68
+            },
+            "EndDamageMagicPercent": {
+              "raw": 5868,
+              "percent": 58.68
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 600,
+              "percent": 6
+            },
+            "_23": {
+              "raw": 1200,
+              "percent": 12
+            },
+            "_24": {
+              "raw": 1200,
+              "percent": 12
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060060",
+      "name": "냉정한 차원: 제 6구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 6,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 206,
+          "growthTimes": 205,
+          "attributes": {
+            "hp": 4083516,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 6203.47165,
+            "magicAttack": 6203.47165,
+            "physicalDefense": 5418,
+            "magicDefense": 5418,
+            "criticalRate": 3334,
+            "criticalMultiplier": 3334,
+            "criticalResist": 3334,
+            "criticalMultiplierResist": 3334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": -3044,
+              "percent": -30.44
+            },
+            "AttackPhysicPercent": {
+              "raw": 4880,
+              "percent": 48.8
+            },
+            "AttackMagicPercent": {
+              "raw": 4880,
+              "percent": 48.8
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 6085,
+              "percent": 60.85
+            },
+            "EndDamageMagicPercent": {
+              "raw": 6085,
+              "percent": 60.85
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 800,
+              "percent": 8
+            },
+            "_23": {
+              "raw": 1600,
+              "percent": 16
+            },
+            "_24": {
+              "raw": 1600,
+              "percent": 16
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060070",
+      "name": "냉정한 차원: 제 7구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 7,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 331,
+          "growthTimes": 330,
+          "attributes": {
+            "hp": 14807568,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 16639.154237,
+            "magicAttack": 16639.154237,
+            "physicalDefense": 8668,
+            "magicDefense": 8668,
+            "criticalRate": 5334,
+            "criticalMultiplier": 5334,
+            "criticalResist": 5334,
+            "criticalMultiplierResist": 5334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 5767,
+              "percent": 57.67
+            },
+            "AttackPhysicPercent": {
+              "raw": 14950,
+              "percent": 149.5
+            },
+            "AttackMagicPercent": {
+              "raw": 14950,
+              "percent": 149.5
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 6302,
+              "percent": 63.02
+            },
+            "EndDamageMagicPercent": {
+              "raw": 6302,
+              "percent": 63.02
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 1000,
+              "percent": 10
+            },
+            "_23": {
+              "raw": 2000,
+              "percent": 20
+            },
+            "_24": {
+              "raw": 2000,
+              "percent": 20
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060080",
+      "name": "냉정한 차원: 제 8구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 8,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 456,
+          "growthTimes": 455,
+          "attributes": {
+            "hp": 32700890,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 32109.836671,
+            "magicAttack": 32109.836671,
+            "physicalDefense": 11918,
+            "magicDefense": 11918,
+            "criticalRate": 7334,
+            "criticalMultiplier": 7334,
+            "criticalResist": 7334,
+            "criticalMultiplierResist": 7334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 15325,
+              "percent": 153.25
+            },
+            "AttackPhysicPercent": {
+              "raw": 25020,
+              "percent": 250.2
+            },
+            "AttackMagicPercent": {
+              "raw": 25020,
+              "percent": 250.2
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 6519,
+              "percent": 65.19
+            },
+            "EndDamageMagicPercent": {
+              "raw": 6519,
+              "percent": 65.19
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 1200,
+              "percent": 12
+            },
+            "_23": {
+              "raw": 2400,
+              "percent": 24
+            },
+            "_24": {
+              "raw": 2400,
+              "percent": 24
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060090",
+      "name": "냉정한 차원: 제 9구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 9,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 581,
+          "growthTimes": 580,
+          "attributes": {
+            "hp": 58707012,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 52615.518952,
+            "magicAttack": 52615.518952,
+            "physicalDefense": 15168,
+            "magicDefense": 15168,
+            "criticalRate": 9334,
+            "criticalMultiplier": 9334,
+            "criticalResist": 9334,
+            "criticalMultiplierResist": 9334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 25724,
+              "percent": 257.24
+            },
+            "AttackPhysicPercent": {
+              "raw": 35090,
+              "percent": 350.9
+            },
+            "AttackMagicPercent": {
+              "raw": 35090,
+              "percent": 350.9
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 6736,
+              "percent": 67.36
+            },
+            "EndDamageMagicPercent": {
+              "raw": 6736,
+              "percent": 67.36
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 1400,
+              "percent": 14
+            },
+            "_23": {
+              "raw": 2800,
+              "percent": 28
+            },
+            "_24": {
+              "raw": 2800,
+              "percent": 28
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060100",
+      "name": "냉정한 차원: 제 10구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 10,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 706,
+          "growthTimes": 705,
+          "attributes": {
+            "hp": 93949748,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 78156.201081,
+            "magicAttack": 78156.201081,
+            "physicalDefense": 18418,
+            "magicDefense": 18418,
+            "criticalRate": 11334,
+            "criticalMultiplier": 11334,
+            "criticalResist": 11334,
+            "criticalMultiplierResist": 11334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 37082,
+              "percent": 370.82
+            },
+            "AttackPhysicPercent": {
+              "raw": 45160,
+              "percent": 451.6
+            },
+            "AttackMagicPercent": {
+              "raw": 45160,
+              "percent": 451.6
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 6953,
+              "percent": 69.53
+            },
+            "EndDamageMagicPercent": {
+              "raw": 6953,
+              "percent": 69.53
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 1600,
+              "percent": 16
+            },
+            "_23": {
+              "raw": 3200,
+              "percent": 32
+            },
+            "_24": {
+              "raw": 3200,
+              "percent": 32
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060110",
+      "name": "냉정한 차원: 제 11구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 11,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 831,
+          "growthTimes": 830,
+          "attributes": {
+            "hp": 139782483,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 108748.550849,
+            "magicAttack": 108748.550849,
+            "physicalDefense": 21668,
+            "magicDefense": 21668,
+            "criticalRate": 13334,
+            "criticalMultiplier": 13334,
+            "criticalResist": 13334,
+            "criticalMultiplierResist": 13334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 49544,
+              "percent": 495.44
+            },
+            "AttackPhysicPercent": {
+              "raw": 55240,
+              "percent": 552.4
+            },
+            "AttackMagicPercent": {
+              "raw": 55240,
+              "percent": 552.4
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 7170,
+              "percent": 71.7
+            },
+            "EndDamageMagicPercent": {
+              "raw": 7170,
+              "percent": 71.7
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 1800,
+              "percent": 18
+            },
+            "_23": {
+              "raw": 3600,
+              "percent": 36
+            },
+            "_24": {
+              "raw": 3600,
+              "percent": 36
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060120",
+      "name": "냉정한 차원: 제 12구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 12,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 956,
+          "growthTimes": 955,
+          "attributes": {
+            "hp": 197797909,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 144361.732492,
+            "magicAttack": 144361.732492,
+            "physicalDefense": 24918,
+            "magicDefense": 24918,
+            "criticalRate": 15334,
+            "criticalMultiplier": 15334,
+            "criticalResist": 15334,
+            "criticalMultiplierResist": 15334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 63268,
+              "percent": 632.68
+            },
+            "AttackPhysicPercent": {
+              "raw": 65310,
+              "percent": 653.1
+            },
+            "AttackMagicPercent": {
+              "raw": 65310,
+              "percent": 653.1
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 7387,
+              "percent": 73.87
+            },
+            "EndDamageMagicPercent": {
+              "raw": 7387,
+              "percent": 73.87
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 2000,
+              "percent": 20
+            },
+            "_23": {
+              "raw": 4000,
+              "percent": 40
+            },
+            "_24": {
+              "raw": 4000,
+              "percent": 40
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060130",
+      "name": "냉정한 차원: 제 13구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 13,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 1456,
+          "growthTimes": 1455,
+          "attributes": {
+            "hp": 687547793,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 454686.352861,
+            "magicAttack": 454686.352861,
+            "physicalDefense": 37918,
+            "magicDefense": 37918,
+            "criticalRate": 23334,
+            "criticalMultiplier": 23334,
+            "criticalResist": 23334,
+            "criticalMultiplierResist": 23334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 157366,
+              "percent": 1573.66
+            },
+            "AttackPhysicPercent": {
+              "raw": 145880,
+              "percent": 1458.8
+            },
+            "AttackMagicPercent": {
+              "raw": 145880,
+              "percent": 1458.8
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 7604,
+              "percent": 76.04
+            },
+            "EndDamageMagicPercent": {
+              "raw": 7604,
+              "percent": 76.04
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 2200,
+              "percent": 22
+            },
+            "_23": {
+              "raw": 4400,
+              "percent": 44
+            },
+            "_24": {
+              "raw": 4400,
+              "percent": 44
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060140",
+      "name": "냉정한 차원: 제 14구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 14,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 1956,
+          "growthTimes": 1955,
+          "attributes": {
+            "hp": 1501086542,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 926150.948221,
+            "magicAttack": 926150.948221,
+            "physicalDefense": 50918,
+            "magicDefense": 50918,
+            "criticalRate": 31334,
+            "criticalMultiplier": 31334,
+            "criticalResist": 31334,
+            "criticalMultiplierResist": 31334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 262111,
+              "percent": 2621.11
+            },
+            "AttackPhysicPercent": {
+              "raw": 226450,
+              "percent": 2264.5
+            },
+            "AttackMagicPercent": {
+              "raw": 226450,
+              "percent": 2264.5
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 7821,
+              "percent": 78.21
+            },
+            "EndDamageMagicPercent": {
+              "raw": 7821,
+              "percent": 78.21
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 2400,
+              "percent": 24
+            },
+            "_23": {
+              "raw": 4800,
+              "percent": 48
+            },
+            "_24": {
+              "raw": 4800,
+              "percent": 48
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060150",
+      "name": "냉정한 차원: 제 15구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 15,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 2456,
+          "growthTimes": 2455,
+          "attributes": {
+            "hp": 2696751025,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 1558804.763485,
+            "magicAttack": 1558804.763485,
+            "physicalDefense": 63918,
+            "magicDefense": 63918,
+            "criticalRate": 39334,
+            "criticalMultiplier": 39334,
+            "criticalResist": 39334,
+            "criticalMultiplierResist": 39334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 379431,
+              "percent": 3794.31
+            },
+            "AttackPhysicPercent": {
+              "raw": 307030,
+              "percent": 3070.3
+            },
+            "AttackMagicPercent": {
+              "raw": 307030,
+              "percent": 3070.3
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 8038,
+              "percent": 80.38
+            },
+            "EndDamageMagicPercent": {
+              "raw": 8038,
+              "percent": 80.38
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 2600,
+              "percent": 26
+            },
+            "_23": {
+              "raw": 5200,
+              "percent": 52
+            },
+            "_24": {
+              "raw": 5200,
+              "percent": 52
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060160",
+      "name": "냉정한 차원: 제 16구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 16,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 2956,
+          "growthTimes": 2955,
+          "attributes": {
+            "hp": 4347647746,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 2352559.340687,
+            "magicAttack": 2352559.340687,
+            "physicalDefense": 76918,
+            "magicDefense": 76918,
+            "criticalRate": 47334,
+            "criticalMultiplier": 47334,
+            "criticalResist": 47334,
+            "criticalMultiplierResist": 47334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 511723,
+              "percent": 5117.23
+            },
+            "AttackPhysicPercent": {
+              "raw": 387600,
+              "percent": 3876
+            },
+            "AttackMagicPercent": {
+              "raw": 387600,
+              "percent": 3876
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 8255,
+              "percent": 82.55
+            },
+            "EndDamageMagicPercent": {
+              "raw": 8255,
+              "percent": 82.55
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 2800,
+              "percent": 28
+            },
+            "_23": {
+              "raw": 5600,
+              "percent": 56
+            },
+            "_24": {
+              "raw": 5600,
+              "percent": 56
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060170",
+      "name": "냉정한 차원: 제 17구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 17,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 3456,
+          "growthTimes": 3455,
+          "attributes": {
+            "hp": 6546973021,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 3307453.90202,
+            "magicAttack": 3307453.90202,
+            "physicalDefense": 89918,
+            "magicDefense": 89918,
+            "criticalRate": 55334,
+            "criticalMultiplier": 55334,
+            "criticalResist": 55334,
+            "criticalMultiplierResist": 55334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 662060,
+              "percent": 6620.6
+            },
+            "AttackPhysicPercent": {
+              "raw": 468170,
+              "percent": 4681.7
+            },
+            "AttackMagicPercent": {
+              "raw": 468170,
+              "percent": 4681.7
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 8472,
+              "percent": 84.72
+            },
+            "EndDamageMagicPercent": {
+              "raw": 8472,
+              "percent": 84.72
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 3000,
+              "percent": 30
+            },
+            "_23": {
+              "raw": 6000,
+              "percent": 60
+            },
+            "_24": {
+              "raw": 6000,
+              "percent": 60
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060180",
+      "name": "냉정한 차원: 제 18구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 18,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 3956,
+          "growthTimes": 3955,
+          "attributes": {
+            "hp": 9415000755,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 4423567.875,
+            "magicAttack": 4423567.875,
+            "physicalDefense": 102918,
+            "magicDefense": 102918,
+            "criticalRate": 63334,
+            "criticalMultiplier": 63334,
+            "criticalResist": 63334,
+            "criticalMultiplierResist": 63334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 834391,
+              "percent": 8343.91
+            },
+            "AttackPhysicPercent": {
+              "raw": 548750,
+              "percent": 5487.5
+            },
+            "AttackMagicPercent": {
+              "raw": 548750,
+              "percent": 5487.5
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 8689,
+              "percent": 86.89
+            },
+            "EndDamageMagicPercent": {
+              "raw": 8689,
+              "percent": 86.89
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 3200,
+              "percent": 32
+            },
+            "_23": {
+              "raw": 6400,
+              "percent": 64
+            },
+            "_24": {
+              "raw": 6400,
+              "percent": 64
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060190",
+      "name": "냉정한 차원: 제 19구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 19,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 5006,
+          "growthTimes": 5005,
+          "attributes": {
+            "hp": 16789701379,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 7291802.171585,
+            "magicAttack": 7291802.171585,
+            "physicalDefense": 130218,
+            "magicDefense": 130218,
+            "criticalRate": 80134,
+            "criticalMultiplier": 80134,
+            "criticalResist": 80134,
+            "criticalMultiplierResist": 80134,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1180110,
+              "percent": 11801.1
+            },
+            "AttackPhysicPercent": {
+              "raw": 717950,
+              "percent": 7179.5
+            },
+            "AttackMagicPercent": {
+              "raw": 717950,
+              "percent": 7179.5
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 8906,
+              "percent": 89.06
+            },
+            "EndDamageMagicPercent": {
+              "raw": 8906,
+              "percent": 89.06
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 3400,
+              "percent": 34
+            },
+            "_23": {
+              "raw": 6800,
+              "percent": 68
+            },
+            "_24": {
+              "raw": 6800,
+              "percent": 68
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060200",
+      "name": "냉정한 차원: 제 20구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 20,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 6056,
+          "growthTimes": 6055,
+          "attributes": {
+            "hp": 27220718503,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 10870676.391266,
+            "magicAttack": 10870676.391266,
+            "physicalDefense": 157518,
+            "magicDefense": 157518,
+            "criticalRate": 96934,
+            "criticalMultiplier": 96934,
+            "criticalResist": 96934,
+            "criticalMultiplierResist": 96934,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1585089,
+              "percent": 15850.89
+            },
+            "AttackPhysicPercent": {
+              "raw": 887150,
+              "percent": 8871.5
+            },
+            "AttackMagicPercent": {
+              "raw": 887150,
+              "percent": 8871.5
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 9123,
+              "percent": 91.23
+            },
+            "EndDamageMagicPercent": {
+              "raw": 9123,
+              "percent": 91.23
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 3600,
+              "percent": 36
+            },
+            "_23": {
+              "raw": 7200,
+              "percent": 72
+            },
+            "_24": {
+              "raw": 7200,
+              "percent": 72
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060210",
+      "name": "냉정한 차원: 제 21구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 21,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 7106,
+          "growthTimes": 7105,
+          "attributes": {
+            "hp": 41567844570,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 15160332.624947,
+            "magicAttack": 15160332.624947,
+            "physicalDefense": 184818,
+            "magicDefense": 184818,
+            "criticalRate": 113734,
+            "criticalMultiplier": 113734,
+            "criticalResist": 113734,
+            "criticalMultiplierResist": 113734,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 2066008,
+              "percent": 20660.08
+            },
+            "AttackPhysicPercent": {
+              "raw": 1056360,
+              "percent": 10563.6
+            },
+            "AttackMagicPercent": {
+              "raw": 1056360,
+              "percent": 10563.6
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 9340,
+              "percent": 93.4
+            },
+            "EndDamageMagicPercent": {
+              "raw": 9340,
+              "percent": 93.4
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 3800,
+              "percent": 38
+            },
+            "_23": {
+              "raw": 7600,
+              "percent": 76
+            },
+            "_24": {
+              "raw": 7600,
+              "percent": 76
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060220",
+      "name": "냉정한 차원: 제 22구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 22,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 8156,
+          "growthTimes": 8155,
+          "attributes": {
+            "hp": 61046150030,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 20160508.924164,
+            "magicAttack": 20160508.924164,
+            "physicalDefense": 212118,
+            "magicDefense": 212118,
+            "criticalRate": 130534,
+            "criticalMultiplier": 130534,
+            "criticalResist": 130534,
+            "criticalMultiplierResist": 130534,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 2646420,
+              "percent": 26464.2
+            },
+            "AttackPhysicPercent": {
+              "raw": 1225560,
+              "percent": 12255.6
+            },
+            "AttackMagicPercent": {
+              "raw": 1225560,
+              "percent": 12255.6
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 9557,
+              "percent": 95.57
+            },
+            "EndDamageMagicPercent": {
+              "raw": 9557,
+              "percent": 95.57
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 4000,
+              "percent": 40
+            },
+            "_23": {
+              "raw": 8000,
+              "percent": 80
+            },
+            "_24": {
+              "raw": 8000,
+              "percent": 80
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060230",
+      "name": "냉정한 차원: 제 23구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 23,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 9206,
+          "growthTimes": 9205,
+          "attributes": {
+            "hp": 87432180567,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 25871506.724548,
+            "magicAttack": 25871506.724548,
+            "physicalDefense": 239418,
+            "magicDefense": 239418,
+            "criticalRate": 147334,
+            "criticalMultiplier": 147334,
+            "criticalResist": 147334,
+            "criticalMultiplierResist": 147334,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 3360782,
+              "percent": 33607.82
+            },
+            "AttackPhysicPercent": {
+              "raw": 1394770,
+              "percent": 13947.7
+            },
+            "AttackMagicPercent": {
+              "raw": 1394770,
+              "percent": 13947.7
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 9774,
+              "percent": 97.74
+            },
+            "EndDamageMagicPercent": {
+              "raw": 9774,
+              "percent": 97.74
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 4200,
+              "percent": 42
+            },
+            "_23": {
+              "raw": 8400,
+              "percent": 84
+            },
+            "_24": {
+              "raw": 8400,
+              "percent": 84
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "42060240",
+      "name": "냉정한 차원: 제 24구역",
+      "world": "Mode_SoloRaid2",
+      "worldInfoUid": 4206,
+      "stageOrder": 24,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": 10256,
+          "growthTimes": 10255,
+          "attributes": {
+            "hp": 123428789808,
+            "sp": 200,
+            "recoverySp": 10,
+            "physicalAttack": 32292985.744171,
+            "magicAttack": 32292985.744171,
+            "physicalDefense": 266718,
+            "magicDefense": 266718,
+            "criticalRate": 164134,
+            "criticalMultiplier": 164134,
+            "criticalResist": 164134,
+            "criticalMultiplierResist": 164134,
+            "attackSpeed": 152,
+            "healing": 0,
+            "pushResist": 10,
+            "moveSpeed": 10,
+            "attackRange": 0
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 4261500,
+              "percent": 42615
+            },
+            "AttackPhysicPercent": {
+              "raw": 1563970,
+              "percent": 15639.7
+            },
+            "AttackMagicPercent": {
+              "raw": 1563970,
+              "percent": 15639.7
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 10000,
+              "percent": 100
+            },
+            "EndDamageMagicPercent": {
+              "raw": 10000,
+              "percent": 100
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "_22": {
+              "raw": 4400,
+              "percent": 44
+            },
+            "_23": {
+              "raw": 8800,
+              "percent": 88
+            },
+            "_24": {
+              "raw": 8800,
+              "percent": 88
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": 0,
+            "toleranceDebuff": 0,
+            "toleranceDOT": 0,
+            "immuneStiffen": false,
+            "immunePush": false,
+            "immuneKnockBack": false
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    }
+  ],
+  "stageRosters": [
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060010",
+      "stage": "냉정한 차원: 제 1구역",
+      "stageOrder": 1,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 50
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060020",
+      "stage": "냉정한 차원: 제 2구역",
+      "stageOrder": 2,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 81
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060030",
+      "stage": "냉정한 차원: 제 3구역",
+      "stageOrder": 3,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 113
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060040",
+      "stage": "냉정한 차원: 제 4구역",
+      "stageOrder": 4,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 144
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060050",
+      "stage": "냉정한 차원: 제 5구역",
+      "stageOrder": 5,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 175
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060060",
+      "stage": "냉정한 차원: 제 6구역",
+      "stageOrder": 6,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 206
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060070",
+      "stage": "냉정한 차원: 제 7구역",
+      "stageOrder": 7,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 331
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060080",
+      "stage": "냉정한 차원: 제 8구역",
+      "stageOrder": 8,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 456
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060090",
+      "stage": "냉정한 차원: 제 9구역",
+      "stageOrder": 9,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 581
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060100",
+      "stage": "냉정한 차원: 제 10구역",
+      "stageOrder": 10,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 706
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060110",
+      "stage": "냉정한 차원: 제 11구역",
+      "stageOrder": 11,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 831
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060120",
+      "stage": "냉정한 차원: 제 12구역",
+      "stageOrder": 12,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 956
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060130",
+      "stage": "냉정한 차원: 제 13구역",
+      "stageOrder": 13,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 1456
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060140",
+      "stage": "냉정한 차원: 제 14구역",
+      "stageOrder": 14,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 1956
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060150",
+      "stage": "냉정한 차원: 제 15구역",
+      "stageOrder": 15,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 2456
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060160",
+      "stage": "냉정한 차원: 제 16구역",
+      "stageOrder": 16,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 2956
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060170",
+      "stage": "냉정한 차원: 제 17구역",
+      "stageOrder": 17,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 3456
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060180",
+      "stage": "냉정한 차원: 제 18구역",
+      "stageOrder": 18,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 3956
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060190",
+      "stage": "냉정한 차원: 제 19구역",
+      "stageOrder": 19,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 5006
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060200",
+      "stage": "냉정한 차원: 제 20구역",
+      "stageOrder": 20,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 6056
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060210",
+      "stage": "냉정한 차원: 제 21구역",
+      "stageOrder": 21,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 7106
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060220",
+      "stage": "냉정한 차원: 제 22구역",
+      "stageOrder": 22,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 8156
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060230",
+      "stage": "냉정한 차원: 제 23구역",
+      "stageOrder": 23,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 9206
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "次元大冲突2.0",
+      "modeKey": "dimensional-clash-2",
+      "modeCode": 42,
+      "stageUid": "42060240",
+      "stage": "냉정한 차원: 제 24구역",
+      "stageOrder": 24,
+      "worldInfoUid": 4206,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "75401",
+              "name": "냥만 타워 - 냉정",
+              "displayName": null,
+              "displayNameKind": null,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "spine": "NT00Cool",
+              "personalityCode": 1,
+              "personality": "냉정",
+              "attackTypeCode": 1,
+              "attackType": "物理",
+              "iconKey": "Icon_NT00Cool",
+              "spineSkinName": null,
+              "spineDefaultAnimation": null,
+              "spineActionSuffix": null,
+              "officialTable": "MonsterInfo",
+              "lifecycle": null,
+              "runtimeReferences": {},
+              "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-2/75401.png",
+              "iconSourceType": "MonsterInfo.Icon官方PNG",
+              "count": 1,
+              "level": 10256
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "encounterGuide": {
+    "status": "部分机制待确认",
+    "battleTimeLimitSeconds": [
+      180
+    ],
+    "battleTimeline": [
+      {
+        "atSeconds": 0,
+        "condition": "减益弱点从开战起生效；直接破盾会触发回路暴露",
+        "repeatIntervalSeconds": null,
+        "phase": "满足对应条件时",
+        "event": "回路暴露与减益弱点",
+        "category": "passive",
+        "targetType": "mechanism",
+        "targetId": "nt00-75401-circuit",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": 7.5,
+        "condition": "开战7.5秒后可首次开盾，持盾期间不会再开。旧盾被打破或消失后，再等7.5秒才可开下一面盾；其他动作可能推迟开盾。",
+        "repeatIntervalSeconds": null,
+        "phase": "满足对应条件时",
+        "event": "护盾",
+        "category": "status-effect",
+        "targetType": "mechanism",
+        "targetId": "nt00-75401-shield",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": 15,
+        "condition": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "15秒特动：禁止接近",
+        "category": "time-trigger",
+        "targetType": "attack",
+        "targetId": "nt00-75401-time15",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "condition": "普通攻击累计3次后，下一次改为强化攻击",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "强化攻击",
+        "category": "enhanced",
+        "targetType": "attack",
+        "targetId": "nt00-75401-enhanced",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "condition": "SP蓄满200后释放",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "SP技能：六连导弹",
+        "category": "sp",
+        "targetType": "attack",
+        "targetId": "nt00-75401-sp",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      }
+    ],
+    "phases": [],
+    "attacks": [
+      {
+        "id": "nt00-75401-normal",
+        "category": "normal",
+        "title": "普通攻击",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "无",
+          "summary": "按普通攻击循环使用",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "已证明完整施放",
+            "actionSequence": [
+              {
+                "action": "单次攻击",
+                "spineAnimation": "Attack1_1",
+                "eventTimes": [
+                  1.2
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 120,
+                "multiplierMax": 120,
+                "hitCount": 1,
+                "subtotalMin": 120,
+                "subtotalMax": 120,
+                "eventTimes": [
+                  1.2
+                ]
+              }
+            ],
+            "hitCount": 1,
+            "confirmedTotalMultiplier": {
+              "min": 120,
+              "max": 120
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7540101"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "nt00-75401-normal",
+            "label": "普通攻击",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.2,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack1_1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": {
+          "display": "120% × 1＝120%",
+          "perHit": [
+            {
+              "min": 120,
+              "max": 120,
+              "count": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 120,
+            "max": 120
+          },
+          "scope": "complete-cast",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 120,
+          "max": 120
+        },
+        "hitCount": 1,
+        "playerResult": "单次造成120%伤害。",
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 10
+      },
+      {
+        "id": "nt00-75401-enhanced",
+        "category": "enhanced",
+        "title": "强化攻击",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "堆叠",
+          "summary": "普通攻击累计3次后，下一次改为强化攻击",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": 3,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "已证明完整施放",
+            "actionSequence": [
+              {
+                "action": "强化攻击",
+                "spineAnimation": "Attack2_1",
+                "eventTimes": [
+                  2.033334
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 270,
+                "multiplierMax": 270,
+                "hitCount": 1,
+                "subtotalMin": 270,
+                "subtotalMax": 270,
+                "eventTimes": [
+                  2.033334
+                ]
+              }
+            ],
+            "hitCount": 1,
+            "confirmedTotalMultiplier": {
+              "min": 270,
+              "max": 270
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7540102"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "nt00-75401-enhanced",
+            "label": "强化攻击",
+            "eventMarkers": [
+              {
+                "timeSeconds": 2.033334,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack2_1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": {
+          "display": "270% × 1＝270%",
+          "perHit": [
+            {
+              "min": 270,
+              "max": 270,
+              "count": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 270,
+            "max": 270
+          },
+          "scope": "complete-cast",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 270,
+          "max": 270
+        },
+        "hitCount": 1,
+        "playerResult": "每3次普通攻击后，下一击改为强化攻击，造成270%×1。",
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 20
+      },
+      {
+        "id": "nt00-75401-sp",
+        "category": "sp",
+        "title": "SP技能：六连导弹",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "SP",
+          "summary": "SP蓄满200后释放",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [
+            200
+          ],
+          "spRecoveryValues": [
+            10
+          ],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "连续发射6枚导弹；个人受击按实际命中计算",
+            "actionSequence": [
+              {
+                "action": "依次发射六枚导弹",
+                "spineAnimation": "Skill1_1",
+                "eventTimes": [
+                  2.333333,
+                  2.466667,
+                  2.6,
+                  2.733334,
+                  2.866667,
+                  3
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 300,
+                "multiplierMax": 300,
+                "hitCount": 6,
+                "subtotalMin": 1800,
+                "subtotalMax": 1800,
+                "eventTimes": [
+                  2.333333,
+                  2.466667,
+                  2.6,
+                  2.733334,
+                  2.866667,
+                  3
+                ]
+              }
+            ],
+            "hitCount": 6,
+            "confirmedTotalMultiplier": {
+              "min": 1800,
+              "max": 1800
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7540103"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "nt00-75401-sp",
+            "label": "六连导弹",
+            "eventMarkers": [
+              {
+                "timeSeconds": 2.333333,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 2.466667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 2.6,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 2.733334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 2.866667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill1_1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": {
+          "display": "每枚命中300%；完整动作发射6枚，个人伤害按实际命中计算。",
+          "perHit": [
+            {
+              "min": 300,
+              "max": 300,
+              "count": 6
+            }
+          ],
+          "hitCount": 6,
+          "confirmedTotalMultiplier": {
+            "min": 1800,
+            "max": 1800
+          },
+          "scope": "complete-cast",
+          "branchRule": "同一使徒若被6枚导弹全部命中，合计受到1800%伤害。",
+          "displayMetrics": [
+            {
+              "label": "每次命中",
+              "value": "300%"
+            },
+            {
+              "label": "发射次数",
+              "value": "6"
+            },
+            {
+              "label": "个人受击",
+              "value": "随命中情况"
+            }
+          ]
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 1800,
+          "max": 1800
+        },
+        "hitCount": 6,
+        "playerResult": "连续发射6枚导弹，每枚命中造成300%伤害，不附加状态。6枚全部命中同一使徒时，合计1800%。",
+        "evidenceStatus": "部分待确认",
+        "runtimeReferences": {},
+        "sortOrder": 30
+      },
+      {
+        "id": "nt00-75401-time15",
+        "category": "time-trigger",
+        "title": "15秒特动：禁止接近",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "计时",
+          "summary": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
+          "firstTriggerTimeSeconds": 15,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 15,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "battle-start"
+        },
+        "variants": [
+          {
+            "label": "完整伤害动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "蓄力后单次命中",
+            "actionSequence": [
+              {
+                "action": "钻头与滚轮启动",
+                "spineAnimation": "Skill3_1",
+                "eventTimes": [
+                  0.7,
+                  0.8,
+                  2.333333
+                ]
+              },
+              {
+                "action": "冲击命中",
+                "spineAnimation": "Skill3_1",
+                "eventTimes": [
+                  3.233334
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 600,
+                "multiplierMax": 600,
+                "hitCount": 1,
+                "subtotalMin": 600,
+                "subtotalMax": 600,
+                "eventTimes": [
+                  3.233334
+                ]
+              }
+            ],
+            "hitCount": 1,
+            "confirmedTotalMultiplier": {
+              "min": 600,
+              "max": 600
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7540105"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "nt00-75401-time15",
+            "label": "禁止接近",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.7,
+                "type": "effect",
+                "label": "装置启动"
+              },
+              {
+                "timeSeconds": 0.8,
+                "type": "effect",
+                "label": "高速旋转"
+              },
+              {
+                "timeSeconds": 2.333333,
+                "type": "effect",
+                "label": "蓄力"
+              },
+              {
+                "timeSeconds": 3.233334,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": {
+          "display": "600% × 1＝600%",
+          "perHit": [
+            {
+              "min": 600,
+              "max": 600,
+              "count": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 600,
+            "max": 600
+          },
+          "scope": "complete-cast",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 600,
+          "max": 600
+        },
+        "hitCount": 1,
+        "playerResult": "蓄力后冲撞，命中造成600%伤害（1次）。持盾蓄力期间，使用直接破盾效果可以打断本次冲撞。额外效果暂不明确。",
+        "evidenceStatus": "部分待确认",
+        "runtimeReferences": {},
+        "sortOrder": 40,
+        "playerResponse": "看到持盾蓄力，就用直接破盾技能打断冲撞。直接破盾后，该使徒45秒内不能再用同类效果破盾，注意轮换。"
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "nt00-75401-shield",
+        "category": "status-effect",
+        "title": "护盾",
+        "triggers": [
+          {
+            "type": "计时",
+            "summary": "开战7.5秒后可首次开盾。持盾期间不计时，旧盾被打破或消失后，再等7.5秒才可开下一面盾。SP就绪时优先放SP，破盾动作结束前也不会开盾，实际间隔会更长。",
+            "firstTriggerTimeSeconds": 7.5,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": null,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "timerCycleSeconds": 7.5,
+            "repeatMode": "restart-after-shield-end"
+          }
+        ],
+        "guideTriggerSummary": "开战7.5秒后可首次开盾。持盾期间不计时，旧盾被打破或消失后，再等7.5秒才可开下一面盾。SP就绪时优先放SP，破盾动作结束前也不会开盾，实际间隔会更长。",
+        "summary": "获得相当于自身最大生命值500%的护盾，最长持续300秒。旧盾结束后才会准备下一次开盾，不会每7.5秒叠加一层。",
+        "playerResponse": "Boss持盾并开始蓄力冲撞时，用直接破盾效果打断。破盾者随后45秒内不能再次直接破盾，可换另一名使徒接手。",
+        "caution": "500%是护盾量相对Boss最大HP的比例，不是攻击倍率。",
+        "actionSequence": [
+          {
+            "order": 1,
+            "action": "生成护盾",
+            "spineAnimation": "Skill2_1",
+            "summary": "生成相当于自身最大生命值500%的护盾，最长持续300秒。"
+          }
+        ],
+        "effects": [
+          {
+            "type": "护盾",
+            "name": "护盾",
+            "description": "护盾量为Boss最大生命值的500%，最长持续300秒；被打破后提前消失。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": 300,
+            "value": 500,
+            "valueUnit": "boss-max-hp-percent",
+            "stacking": "本招持盾期间停止再次开盾计时，旧盾结束后才重新计时。",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusKey": "kr:37",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_24.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "nt00-75401-shield",
+            "skillType": "mechanism",
+            "statusUid": "37",
+            "statusNameKey": "StateName_Shield"
+          }
+        ],
+        "units": [],
+        "previewOptions": [
+          {
+            "id": "nt00-75401-shield",
+            "label": "生成护盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0,
+                "type": "buff",
+                "label": "获得护盾"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_1"
+              ]
+            }
+          }
+        ],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "skillIllustrations": [
+          {
+            "name": "护盾",
+            "description": "喵漫塔生成护盾。",
+            "iconUrl": "/boss-wiki/assets/skill-illustrations/Icon_CoreSkill_NT00_1.png"
+          }
+        ]
+      },
+      {
+        "id": "nt00-75401-circuit",
+        "category": "passive",
+        "title": "回路暴露与减益弱点",
+        "triggers": [
+          {
+            "type": "常驻",
+            "summary": "减益弱点从开战起生效；直接破盾会触发回路暴露",
+            "firstTriggerTimeSeconds": 0,
+            "repeatIntervalSeconds": null
+          }
+        ],
+        "guideTriggerSummary": "护盾被直接破盾效果破坏时触发回路暴露；减益弱点持续生效。",
+        "summary": "不同种类的减益会降低Boss防御、增加其受到的伤害；直接破盾还能触发额外伤害，但破盾者会受到限制。",
+        "playerResponse": "尽量维持多种不同减益，再集中输出；同一种减益反复施加，不会按命中次数增加弱点收益。",
+        "caution": "每次直接破盾都会触发一次生命值比例伤害，按Boss最大生命值计算。",
+        "actionSequence": [
+          {
+            "order": 1,
+            "action": "按减益种类累计弱化",
+            "summary": "每种：防御-2.5%、受到伤害+5%"
+          },
+          {
+            "order": 2,
+            "action": "直接破盾",
+            "summary": "先给破盾者施加45秒「禁止接近」"
+          },
+          {
+            "order": 3,
+            "action": "回路暴露",
+            "spineAnimation": "ShieldBreak1_1",
+            "summary": "播放破盾动作，保存一份以Boss最大生命值30%计算的伤害记录"
+          },
+          {
+            "order": 4,
+            "action": "一次结算",
+            "summary": "本次破盾伤害只结算一次，后续动作不会重复结算"
+          }
+        ],
+        "damageVariants": [
+          {
+            "label": "一次有效破盾",
+            "formula": "Boss最大生命值 × 30%（基础伤害）",
+            "hitCount": 1,
+            "confirmedTotalMultiplier": null,
+            "verdict": "dynamic-formula",
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {}
+          }
+        ],
+        "effects": [
+          {
+            "type": "防御降低",
+            "name": "混乱喵",
+            "description": "我方每给Boss施加1种不同减益，Boss防御降低2.5%；减益消失时重新计算。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": null,
+            "durationText": "随Boss身上的当前减益变化；新增、消失时重算",
+            "value": -2.5,
+            "valueUnit": "percent-per-distinct-debuff",
+            "stacking": "只数当前生效的不同减益，同一种反复施加也只算一种。",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusNameKey": "StateName_ConfuseCat_NT00",
+            "statusKey": "kr-text:StateName_ConfuseCat_NT00",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_175.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "nt00-75401-circuit",
+            "skillType": "mechanism"
+          },
+          {
+            "type": "受到伤害提高",
+            "name": "混乱喵",
+            "description": "我方每给Boss施加1种不同减益，Boss受到伤害提高5%；减益消失时重新计算。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": null,
+            "durationText": "随Boss身上的当前减益变化；新增、消失时重算",
+            "value": 5,
+            "valueUnit": "percent-per-distinct-debuff",
+            "stacking": "只数当前生效的不同减益，同一种反复施加也只算一种。",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusNameKey": "StateName_ConfuseCat_NT00",
+            "statusKey": "kr-text:StateName_ConfuseCat_NT00",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_175.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "nt00-75401-circuit",
+            "skillType": "mechanism"
+          },
+          {
+            "type": "限制破盾",
+            "name": "禁止接近",
+            "description": "施加给直接破盾的使徒，持续45秒；期间该使徒无法再用直接破盾效果破坏护盾。",
+            "target": "直接击破护盾的使徒",
+            "probabilityPercent": 100,
+            "durationSeconds": 45,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "durationText": "45秒",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusNameKey": "StateName_AccessDenied",
+            "statusKey": "kr:558",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_212.png",
+            "iconState": "bound",
+            "nature": "special",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "skillId": "nt00-75401-circuit",
+            "skillType": "mechanism",
+            "statusUid": "558"
+          },
+          {
+            "type": "破盾弱点",
+            "name": "回路暴露",
+            "description": "直接破盾时，对Boss造成最大生命值30%的基础伤害，最终伤害受增减伤影响。破盾的使徒随后45秒内无法再次直接破盾。",
+            "target": "Boss自身",
+            "probabilityPercent": null,
+            "durationSeconds": 99999,
+            "durationLabel": "本场战斗内不会自然到期",
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusUid": "557",
+            "statusKey": "kr:557",
+            "statusNameKey": "StateName_DeviceDamaged",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_211.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss自身常驻规则",
+            "targetRole": "boss",
+            "skillId": "nt00-75401-circuit",
+            "skillType": "mechanism"
+          }
+        ],
+        "units": [],
+        "previewOptions": [
+          {
+            "id": "nt00-75401-circuit",
+            "label": "护盾破坏",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.066667,
+                "type": "effect",
+                "label": "破盾伤害，同一次破盾只触发一次"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "ShieldBreak1_1"
+              ]
+            }
+          }
+        ],
+        "evidenceStatus": "部分待确认",
+        "runtimeReferences": {},
+        "statusUpdate": {
+          "on": [
+            "状态新增",
+            "状态结束"
+          ],
+          "summary": "Boss身上的减益新增或结束时，重新计算当前减益对应的增伤与降防；不是每次命中永久追加。"
+        },
+        "detailNotes": [
+          {
+            "label": "减益弱点",
+            "summary": "Boss每多受到1种不同减益，防御降低2.5%、受到伤害提高5%；减益消失时重新计算。"
+          },
+          {
+            "label": "直接破盾",
+            "summary": "对Boss造成一次相当于其最大生命值30%的基础伤害，最终伤害还受增减伤影响。"
+          },
+          {
+            "label": "破盾者限制",
+            "summary": "直接破盾的使徒获得45秒“禁止接近”，期间不能再次通过直接破盾类效果破坏护盾。"
+          }
+        ],
+        "skillIllustrations": [
+          {
+            "name": "混乱喵",
+            "description": "根据受到的不同减益种类数，喵漫塔的防御降低，受到的伤害增加。",
+            "iconUrl": "/boss-wiki/assets/skill-illustrations/Icon_CoreSkill_NT00_4.png"
+          },
+          {
+            "name": "回路暴露",
+            "description": "通过破盾效果破坏护盾时，喵漫塔受到与自身最大生命值成比例的伤害。破盾的使徒会被施加“禁止接近”。",
+            "iconUrl": "/boss-wiki/assets/skill-illustrations/Icon_CoreSkill_NT00_2.png"
+          },
+          {
+            "name": "禁止接近",
+            "description": "一段时间内，无法通过破盾效果破坏护盾。",
+            "iconUrl": "/boss-wiki/assets/skill-illustrations/Icon_CoreSkill_NT00_3.png"
+          }
+        ]
+      }
+    ],
+    "units": [],
+    "playerAdvice": [
+      "保留直接破盾手段应对持盾冲撞；破盾者受限45秒时由其他使徒接手。尽量维持不同种类的减益，提高输出。"
+    ],
+    "unresolved": [
+      "冷静性格的15秒技能另有一项效果暂不明确。",
+      "护盾被击破后的SP恢复变化暂不标注。"
+    ],
+    "presentationRules": {
+      "rawEntryCount": 8,
+      "playerAttackGroupCount": 4,
+      "playerMechanismCount": 2,
+      "rawSkillEntriesRendered": false,
+      "internalUidsVisibleToPlayer": false
+    },
+    "runtimeReferences": {},
+    "skillOrder": [
+      {
+        "type": "attack",
+        "id": "nt00-75401-normal",
+        "category": "normal"
+      },
+      {
+        "type": "attack",
+        "id": "nt00-75401-enhanced",
+        "category": "enhanced"
+      },
+      {
+        "type": "attack",
+        "id": "nt00-75401-sp",
+        "category": "sp"
+      },
+      {
+        "type": "mechanism",
+        "id": "nt00-75401-shield",
+        "category": "time-trigger"
+      },
+      {
+        "type": "attack",
+        "id": "nt00-75401-time15",
+        "category": "time-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "nt00-75401-circuit",
+        "category": "conditional"
+      }
+    ]
+  },
+  "runtimeReferences": {},
+  "encounterOrder": 18,
+  "directoryAppearances": [
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060010",
+      "stageOrder": 1,
+      "stageName": "냉정한 차원: 제 1구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060020",
+      "stageOrder": 2,
+      "stageName": "냉정한 차원: 제 2구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060030",
+      "stageOrder": 3,
+      "stageName": "냉정한 차원: 제 3구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060040",
+      "stageOrder": 4,
+      "stageName": "냉정한 차원: 제 4구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060050",
+      "stageOrder": 5,
+      "stageName": "냉정한 차원: 제 5구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060060",
+      "stageOrder": 6,
+      "stageName": "냉정한 차원: 제 6구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060070",
+      "stageOrder": 7,
+      "stageName": "냉정한 차원: 제 7구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060080",
+      "stageOrder": 8,
+      "stageName": "냉정한 차원: 제 8구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060090",
+      "stageOrder": 9,
+      "stageName": "냉정한 차원: 제 9구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060100",
+      "stageOrder": 10,
+      "stageName": "냉정한 차원: 제 10구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060110",
+      "stageOrder": 11,
+      "stageName": "냉정한 차원: 제 11구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060120",
+      "stageOrder": 12,
+      "stageName": "냉정한 차원: 제 12구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060130",
+      "stageOrder": 13,
+      "stageName": "냉정한 차원: 제 13구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060140",
+      "stageOrder": 14,
+      "stageName": "냉정한 차원: 제 14구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060150",
+      "stageOrder": 15,
+      "stageName": "냉정한 차원: 제 15구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060160",
+      "stageOrder": 16,
+      "stageName": "냉정한 차원: 제 16구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060170",
+      "stageOrder": 17,
+      "stageName": "냉정한 차원: 제 17구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060180",
+      "stageOrder": 18,
+      "stageName": "냉정한 차원: 제 18구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060190",
+      "stageOrder": 19,
+      "stageName": "냉정한 차원: 제 19구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060200",
+      "stageOrder": 20,
+      "stageName": "냉정한 차원: 제 20구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060210",
+      "stageOrder": 21,
+      "stageName": "냉정한 차원: 제 21구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060220",
+      "stageOrder": 22,
+      "stageName": "냉정한 차원: 제 22구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060230",
+      "stageOrder": 23,
+      "stageName": "냉정한 차원: 제 23구역",
+      "hpBarCount": null
+    },
+    {
+      "configurationId": "64",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 64,
+      "soloRaidInfoUid": 64,
+      "configurationTargetPersonalityCode": 1,
+      "configurationTargetPersonality": "Cool",
+      "sourceIsDeleted": true,
+      "availabilityStatus": "static-configuration-only",
+      "worldInfoUid": 4206,
+      "stageUid": "42060240",
+      "stageOrder": 24,
+      "stageName": "냉정한 차원: 제 24구역",
+      "hpBarCount": null
+    }
+  ]
+}

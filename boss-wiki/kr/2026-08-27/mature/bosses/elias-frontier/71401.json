@@ -10192,10 +10192,10 @@
     "battleTimeline": [
       {
         "atSeconds": 15,
-        "condition": "开战15秒后首次可用，此后按15秒重新准备；轮到这招时释放，等待出招期间暂停计时，不是整局只放一次。",
+        "condition": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
-        "event": "15秒特动",
+        "event": "15秒特动：榴弹连射",
         "category": "time-trigger",
         "targetType": "attack",
         "targetId": "71401-time-15",
@@ -10204,7 +10204,7 @@
       },
       {
         "atSeconds": 30,
-        "condition": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+        "condition": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "30秒召唤",
@@ -10216,10 +10216,10 @@
       },
       {
         "atSeconds": 40,
-        "condition": "开战40秒后首次可用，此后按40秒重新准备；轮到这招时释放，等待出招期间暂停计时，不是整局只放一次。",
+        "condition": "首次最早在开战40秒后，之后重复，间隔至少40秒。一次最多发射19发炮弹，各使徒按实际被命中的次数受伤。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
-        "event": "40秒特动",
+        "event": "40秒特动：导弹轰炸",
         "category": "time-trigger",
         "targetType": "attack",
         "targetId": "71401-time-40",
@@ -10228,7 +10228,7 @@
       },
       {
         "atSeconds": 60,
-        "condition": "开战后先准备60秒，再等待轮到挑战；首次挑战开始时启用后续50秒准备，此后反复准备。等待出招时暂停计时，不从虚弱结束起算；每次挑战须在10秒内命中85次。",
+        "condition": "首次挑战最早在开战60秒后。每次要求10秒内命中85次；下一次从本次挑战开始算起，至少间隔50秒，虚弱结束不会重置计时。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "受击挑战与虚弱",
@@ -10252,10 +10252,10 @@
       },
       {
         "atSeconds": null,
-        "condition": "SP蓄满至200后释放；释放时各50%选择灼烧炮或眩晕炮",
+        "condition": "SP满200时使用，喷火和音波各有50%概率，每次只选一种。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
-        "event": "SP技能：随机武装",
+        "event": "SP技能：喷火／音波",
         "category": "sp",
         "targetType": "attack",
         "targetId": "71401-random-sp",
@@ -10586,11 +10586,11 @@
       {
         "id": "71401-random-sp",
         "category": "sp",
-        "title": "SP技能：随机武装",
+        "title": "SP技能：喷火／音波",
         "phase": "全阶段",
         "trigger": {
           "type": "SP",
-          "summary": "SP蓄满至200后释放；释放时各50%选择灼烧炮或眩晕炮",
+          "summary": "SP满200时使用，喷火和音波各有50%概率，每次只选一种。",
           "firstTriggerTimeSeconds": null,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -10610,13 +10610,13 @@
         },
         "variants": [
           {
-            "label": "灼烧炮（50%）",
+            "label": "喷火（50%）",
             "phase": "全阶段",
             "stateVariant": null,
             "relation": "随机结果之一",
             "actionSequence": [
               {
-                "action": "灼烧炮（50%）",
+                "action": "喷火（50%）",
                 "spineAnimation": "Skill1_1_None",
                 "eventTimes": [
                   2.666667,
@@ -10675,13 +10675,13 @@
             "probabilityPercent": 50
           },
           {
-            "label": "眩晕炮（50%）",
+            "label": "音波（50%）",
             "phase": "全阶段",
             "stateVariant": null,
             "relation": "随机结果之一",
             "actionSequence": [
               {
-                "action": "眩晕炮（50%）",
+                "action": "音波（50%）",
                 "spineAnimation": "Skill2_1_None",
                 "eventTimes": [
                   2.666667,
@@ -10745,7 +10745,7 @@
         "branches": [
           {
             "id": "burn",
-            "label": "灼烧炮",
+            "label": "喷火",
             "probabilityPercent": 50,
             "damageSummary": {
               "display": "400% × 10＝4000%",
@@ -10772,7 +10772,7 @@
                 "target": "被该招命中的使徒",
                 "effectKind": "status",
                 "name": "灼烧",
-                "description": "灼烧炮命中后附加；灼烧期间每秒受到一次30%倍率的持续伤害。",
+                "description": "喷火命中时施加灼烧，持续9秒；每秒造成30%倍率的持续伤害。",
                 "value": null,
                 "valueUnit": null,
                 "stacking": null,
@@ -10801,7 +10801,7 @@
             "previewOptions": [
               {
                 "id": "71401-sp-burn-a",
-                "label": "灼烧炮·演出A",
+                "label": "喷火·演出A",
                 "eventMarkers": [],
                 "runtimeReferences": {
                   "spineAnimations": [
@@ -10811,7 +10811,7 @@
               },
               {
                 "id": "71401-sp-burn-b",
-                "label": "灼烧炮·演出B",
+                "label": "喷火·演出B",
                 "eventMarkers": [],
                 "runtimeReferences": {
                   "spineAnimations": [
@@ -10823,7 +10823,7 @@
           },
           {
             "id": "stun",
-            "label": "眩晕炮",
+            "label": "音波",
             "probabilityPercent": 50,
             "damageSummary": {
               "display": "200% × 11＝2200%",
@@ -10850,7 +10850,7 @@
                 "target": "被该招命中的使徒",
                 "effectKind": "status",
                 "name": "眩晕",
-                "description": "眩晕炮最后一击附加。",
+                "description": "音波的最后一击命中时，附加6秒眩晕。",
                 "value": null,
                 "valueUnit": null,
                 "stacking": null,
@@ -10872,7 +10872,7 @@
             "previewOptions": [
               {
                 "id": "71401-sp-stun-a",
-                "label": "眩晕炮·演出A",
+                "label": "音波·演出A",
                 "eventMarkers": [],
                 "runtimeReferences": {
                   "spineAnimations": [
@@ -10882,7 +10882,7 @@
               },
               {
                 "id": "71401-sp-stun-b",
-                "label": "眩晕炮·演出B",
+                "label": "音波·演出B",
                 "eventMarkers": [],
                 "runtimeReferences": {
                   "spineAnimations": [
@@ -10896,7 +10896,7 @@
         "previewOptions": [
           {
             "id": "71401-sp-burn-a",
-            "label": "灼烧炮·演出A",
+            "label": "喷火·演出A",
             "eventMarkers": [],
             "runtimeReferences": {
               "spineAnimations": [
@@ -10906,7 +10906,7 @@
           },
           {
             "id": "71401-sp-burn-b",
-            "label": "灼烧炮·演出B",
+            "label": "喷火·演出B",
             "eventMarkers": [],
             "runtimeReferences": {
               "spineAnimations": [
@@ -10916,7 +10916,7 @@
           },
           {
             "id": "71401-sp-stun-a",
-            "label": "眩晕炮·演出A",
+            "label": "音波·演出A",
             "eventMarkers": [],
             "runtimeReferences": {
               "spineAnimations": [
@@ -10926,7 +10926,7 @@
           },
           {
             "id": "71401-sp-stun-b",
-            "label": "眩晕炮·演出B",
+            "label": "音波·演出B",
             "eventMarkers": [],
             "runtimeReferences": {
               "spineAnimations": [
@@ -10936,7 +10936,7 @@
           }
         ],
         "damageSummary": {
-          "display": "随机其一：灼烧炮 400% × 10＝4000%；眩晕炮 200% × 11＝2200%",
+          "display": "随机其一：喷火 400% × 10＝4000%；音波 200% × 11＝2200%",
           "perHit": [],
           "hitCount": null,
           "confirmedTotalMultiplier": null,
@@ -10949,7 +10949,7 @@
           {
             "type": "灼烧",
             "name": "灼烧",
-            "description": "灼烧炮命中后附加；灼烧期间每秒受到一次30%倍率的持续伤害。",
+            "description": "喷火命中时施加灼烧，持续9秒；每秒造成30%倍率的持续伤害。",
             "target": "被该招命中的使徒",
             "probabilityPercent": 100,
             "durationSeconds": 9,
@@ -10981,7 +10981,7 @@
           {
             "type": "眩晕",
             "name": "眩晕",
-            "description": "眩晕炮最后一击附加。",
+            "description": "音波的最后一击命中时，附加6秒眩晕。",
             "target": "被该招命中的使徒",
             "probabilityPercent": 100,
             "durationSeconds": 6,
@@ -11004,19 +11004,20 @@
             "statusUid": "60"
           }
         ],
-        "playerResult": "每次只会出现一种炮击；两种结果不能相加。",
+        "playerResult": "每次随机使用喷火或音波，各50%。喷火连续攻击10次，每次400%物理伤害，并附加9秒灼烧；音波连续攻击11次，每次200%物理伤害，最后一击附加6秒眩晕。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 20
+        "sortOrder": 20,
+        "playerResponse": "喷火会持续攻击并附加灼烧，音波的最后一击会眩晕。提前开启减伤或护盾，并准备灼烧期间的治疗。"
       },
       {
         "id": "71401-time-15",
         "category": "time-trigger",
-        "title": "15秒特动",
+        "title": "15秒特动：榴弹连射",
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战15秒后首次可用，此后按15秒重新准备；轮到这招时释放，等待出招期间暂停计时，不是整局只放一次。",
+          "summary": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
           "firstTriggerTimeSeconds": 15,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11033,13 +11034,13 @@
         },
         "variants": [
           {
-            "label": "15秒特动",
+            "label": "15秒特动：榴弹连射",
             "phase": "全阶段",
             "stateVariant": null,
             "relation": "已证明完整施放",
             "actionSequence": [
               {
-                "action": "15秒特动",
+                "action": "15秒特动：榴弹连射",
                 "spineAnimation": "Skill4_1_None",
                 "eventTimes": [
                   3.133333,
@@ -11076,7 +11077,7 @@
         "previewOptions": [
           {
             "id": "71401-time-15",
-            "label": "15秒特动",
+            "label": "15秒特动：榴弹连射",
             "eventMarkers": [
               {
                 "timeSeconds": 3.133333,
@@ -11132,11 +11133,11 @@
       {
         "id": "71401-time-40",
         "category": "time-trigger",
-        "title": "40秒特动",
+        "title": "40秒特动：导弹轰炸",
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战40秒后首次可用，此后按40秒重新准备；轮到这招时释放，等待出招期间暂停计时，不是整局只放一次。",
+          "summary": "首次最早在开战40秒后；之后重复使用，间隔至少40秒。",
           "firstTriggerTimeSeconds": 40,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11153,13 +11154,13 @@
         },
         "variants": [
           {
-            "label": "40秒特动",
+            "label": "40秒特动：导弹轰炸",
             "phase": "全阶段",
             "stateVariant": null,
             "relation": "已证明完整施放",
             "actionSequence": [
               {
-                "action": "40秒特动",
+                "action": "40秒特动：导弹轰炸",
                 "spineAnimation": "Skill3_1_None",
                 "eventTimes": [
                   4.333333,
@@ -11228,7 +11229,7 @@
         "previewOptions": [
           {
             "id": "71401-time-40",
-            "label": "40秒特动",
+            "label": "40秒特动：导弹轰炸",
             "eventMarkers": [
               {
                 "timeSeconds": 4.333333,
@@ -11334,7 +11335,7 @@
           }
         ],
         "damageSummary": {
-          "display": "700% × 19＝13300%",
+          "display": "每次命中700%；完整动作最多发射19次；个人受击次数不固定。",
           "perHit": [
             {
               "min": 700,
@@ -11348,7 +11349,21 @@
             "max": 13300
           },
           "scope": "complete-cast",
-          "branchRule": null
+          "branchRule": "每发炮弹700%；若19发都命中同一使徒，合计700%×19＝13300%。",
+          "displayMetrics": [
+            {
+              "label": "每次命中",
+              "value": "700%"
+            },
+            {
+              "label": "发射次数",
+              "value": "最多19次"
+            },
+            {
+              "label": "个人受击",
+              "value": "随命中情况"
+            }
+          ]
         },
         "confirmedTotalMultiplier": {
           "min": 13300,
@@ -11356,10 +11371,11 @@
         },
         "hitCount": 19,
         "effects": [],
-        "playerResult": "700%伤害命中19次。",
+        "playerResult": "连续发射炮弹，完整动作最多发射19次，每次命中造成700%物理伤害；每名使徒实际受到几次伤害取决于命中情况。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 40
+        "sortOrder": 40,
+        "playerResponse": "炮击会持续一段时间，提前开启减伤或护盾，并准备持续治疗；被连续命中的使徒要及时补血。"
       }
     ],
     "mechanisms": [
@@ -11371,7 +11387,7 @@
         "guideTriggerSummary": "我方角色给M.E.O.W施加感电时生效。",
         "summary": "M.E.O.W处于感电状态时，受到的伤害增加。",
         "playerResponse": "携带能施加感电的角色，将主要输出安排在感电期间。",
-        "caution": "增伤比例暂不标注。",
+        "caution": "感电增伤的具体比例尚未确定。",
         "actionSequence": [],
         "damageVariants": [],
         "effects": [
@@ -11411,7 +11427,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+            "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
             "firstTriggerTimeSeconds": 30,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -11427,7 +11443,7 @@
             "timerCycleSeconds": 30
           }
         ],
-        "guideTriggerSummary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+        "guideTriggerSummary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
         "summary": "依次召唤4台无人机S型与2台无人机G型，相邻单位约间隔0.3秒出现。召唤物没有固定退场时间。",
         "playerResponse": "召唤物会独立使用普通攻击和SP技能，建议尽快清理，避免与Boss的40秒特动重叠。",
         "caution": "无人机的伤害见各自技能；发射次数不等于每名使徒实际受到的攻击次数。",
@@ -11466,14 +11482,15 @@
             "lifecycle": {
               "summary": "普通召唤单位；客户端没有为这次召唤设置固定到时回收流程。",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间。"
             },
             "runtimeReferences": {},
             "count": 4,
             "phase": "全阶段",
             "trigger": {
               "type": "计时",
-              "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+              "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
               "firstTriggerTimeSeconds": 30,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -11559,14 +11576,15 @@
             "lifecycle": {
               "summary": "普通召唤单位；客户端没有为这次召唤设置固定到时回收流程。",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间。"
             },
             "runtimeReferences": {},
             "count": 2,
             "phase": "全阶段",
             "trigger": {
               "type": "计时",
-              "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+              "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
               "firstTriggerTimeSeconds": 30,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -11644,7 +11662,7 @@
         "triggers": [
           {
             "type": "定时机制",
-            "summary": "开战后先准备60秒，再等待轮到挑战；首次挑战开始时启用后续50秒准备，此后反复准备。等待出招时暂停计时，不从虚弱结束起算；每次挑战须在10秒内命中85次。",
+            "summary": "首次挑战最早在开战60秒后。每次要求10秒内命中85次；下一次从本次挑战开始算起，至少间隔50秒，虚弱结束不会重置计时。",
             "firstTriggerTimeSeconds": 60,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -11664,8 +11682,8 @@
           }
         ],
         "guideTriggerSummary": "开战满60秒后可首次发动；之后会重复，当前动作可能推迟出招。",
-        "summary": "达标后Boss倒地停手10秒；未达标则反击。起身时还会发动恢复攻击，各段伤害见下方。",
-        "playerResponse": "提前留好多段攻击，在10秒窗口内完成85次命中；失败反击伤害高且带6秒眩晕。",
+        "summary": "打够次数后，Boss会倒地10秒；没打够就会反击。起身时仍会攻击，别只顾着输出。",
+        "playerResponse": "留好多段攻击，在10秒内打够85次命中。失败会吃到高伤反击和6秒眩晕。",
         "caution": "动作被异常中断后的恢复时机尚不明确。",
         "actionSequence": [
           {
@@ -12043,7 +12061,7 @@
           },
           {
             "label": "再次发动",
-            "summary": "首次挑战开始时启用后续计时，每轮50秒；等待出招时暂停计时，不从虚弱结束时重新起算。"
+            "summary": "两次挑战至少间隔50秒，从上一次挑战开始时算；虚弱结束不会重置计时。"
           },
           {
             "label": "挑战要求",
@@ -12073,14 +12091,15 @@
         "lifecycle": {
           "summary": "普通召唤单位；客户端没有为这次召唤设置固定到时回收流程。",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间。"
         },
         "runtimeReferences": {},
         "count": 4,
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+          "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
           "firstTriggerTimeSeconds": 30,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -12166,14 +12185,15 @@
         "lifecycle": {
           "summary": "普通召唤单位；客户端没有为这次召唤设置固定到时回收流程。",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间。"
         },
         "runtimeReferences": {},
         "count": 2,
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+          "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
           "firstTriggerTimeSeconds": 30,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,

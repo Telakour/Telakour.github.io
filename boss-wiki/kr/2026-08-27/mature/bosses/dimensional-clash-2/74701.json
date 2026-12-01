@@ -1476,7 +1476,7 @@
     "battleTimeline": [
       {
         "atSeconds": 12,
-        "condition": "开战满12秒后可首次出招，之后会重复；每轮计时12秒，等待出招期间暂停，其他动作可能推迟释放。",
+        "condition": "首次最早在开战12秒后；之后重复使用，间隔至少12秒。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "随机落雷",
@@ -1488,7 +1488,7 @@
       },
       {
         "atSeconds": 10,
-        "condition": "开战满10秒后可首次出招，之后会重复；每轮计时10秒，等待出招期间暂停，其他动作可能推迟释放。",
+        "condition": "首次最早在开战10秒后；之后重复使用，间隔至少10秒。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "愤怒永春：连续跺脚",
@@ -1997,7 +1997,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战满12秒后可首次出招，之后会重复；每轮计时12秒，等待出招期间暂停，其他动作可能推迟释放。",
+          "summary": "首次最早在开战12秒后；之后重复使用，间隔至少12秒。",
           "firstTriggerTimeSeconds": 12,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -2211,7 +2211,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战满10秒后可首次出招，之后会重复；每轮计时10秒，等待出招期间暂停，其他动作可能推迟释放。",
+          "summary": "首次最早在开战10秒后；之后重复使用，间隔至少10秒。",
           "firstTriggerTimeSeconds": null,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": 10,
@@ -2305,7 +2305,7 @@
           {
             "type": "特殊状态",
             "name": "愤怒",
-            "description": "每层使造成伤害修正增加150%、基础SP恢复量增加50%。本场战斗内不会自然到期。",
+            "description": "每层提供伤害加成+150%、基础SP恢复量+50%。本场战斗内不会自然消失。",
             "target": "Boss自身",
             "probabilityPercent": null,
             "durationSeconds": 9999,
@@ -2369,6 +2369,32 @@
             "skillId": "yc00-74701-time30",
             "skillType": "attack",
             "runtimeReferences": {}
+          },
+          {
+            "type": "特殊状态",
+            "name": "小小反抗",
+            "description": "连续跺脚时，累计眩晕Boss 2次可打断这招，并对Boss造成最大生命值30%的基础伤害，最终伤害受增减伤影响。施加第2次眩晕的使徒获得50秒“行为的代价”。",
+            "target": "Boss自身",
+            "effectKind": "status",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "probabilityPercent": null,
+            "durationSeconds": null,
+            "durationLabel": "连续跺脚期间",
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "statusUid": "579",
+            "statusKey": "kr:579",
+            "statusNameKey": "StateName_Rebellion",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_227.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "skillId": "yc00-74701-time30",
+            "skillType": "attack"
           }
         ],
         "confirmedTotalMultiplier": null,
@@ -2388,7 +2414,8 @@
             "description": "黑化永春连续跺脚，对敌人造成多次伤害。跺脚结束后获得1层愤怒。\n愤怒：提高伤害和基础SP恢复量。",
             "iconUrl": "/boss-wiki/assets/skill-illustrations/Icon_CoreSkill_YC00_1.png"
           }
-        ]
+        ],
+        "playerResponse": "等连续跺脚开始后，让两次眩晕尽快命中。第2次眩晕施加者会受限50秒，下轮换未受限制的使徒负责第2次眩晕。带眩晕的技能提前留好。"
       }
     ],
     "mechanisms": [
@@ -2416,7 +2443,7 @@
         "detailNotes": [
           {
             "label": "Boss受伤",
-            "summary": "Boss受到一次以自身最大生命值30%为基数的伤害。"
+            "summary": "对Boss造成一次相当于其最大生命值30%的基础伤害，最终伤害还受增减伤影响。"
           },
           {
             "label": "使徒限制",

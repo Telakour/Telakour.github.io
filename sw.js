@@ -74,3 +74,54 @@ self.addEventListener("fetch", (event) => {
 
   event.respondWith(cacheFirst(event.request));
 });
+
+const RECOVERY_CONFIG={"version":"20261201-kr1126-r1","objects":[{"objectPath":"apostle-album/manifest.json","target":"recovery-data/content/af822035b3c61c9bfa1b1e40bd18ee1f249e9f4dbec3803c21195035741c6e9d/manifest.json","bytes":87123,"sha256":"af822035b3c61c9bfa1b1e40bd18ee1f249e9f4dbec3803c21195035741c6e9d"},{"objectPath":"local-voices/ko-voice-index.json","target":"recovery-data/content/5b43d86606902e1cf358c387c0fab7f7c3f06b099bad75096a417ea83173d119/ko-voice-index.json","bytes":1747996,"sha256":"5b43d86606902e1cf358c387c0fab7f7c3f06b099bad75096a417ea83173d119"},{"objectPath":"local-voices/ko/hero/alice/Voice_Alice_Affinity1_1.ogg","target":"recovery-data/content/379385602ba5999f687fa8e4abdc2c831d59bddb376d236b4f6d68cbcdf8b243/Voice_Alice_Affinity1_1.ogg","bytes":34711,"sha256":"379385602ba5999f687fa8e4abdc2c831d59bddb376d236b4f6d68cbcdf8b243"},{"objectPath":"spine/正常使徒/alice/Alice.skel.bytes","target":"recovery-data/content/1b9cb0d5412a7ae73f31039c7c8626757709039d61f0d66ed841d1faa7f1db5b/Alice.skel.bytes","bytes":1562936,"sha256":"1b9cb0d5412a7ae73f31039c7c8626757709039d61f0d66ed841d1faa7f1db5b"},{"objectPath":"spine/正常使徒/alice/Alice.atlas.txt","target":"recovery-data/content/1fc034091dde6c6f70ee0c0fb074f75bd46bb5e95d37e56d620cd4f020ba6e50/Alice.atlas.txt","bytes":7171,"sha256":"1fc034091dde6c6f70ee0c0fb074f75bd46bb5e95d37e56d620cd4f020ba6e50"},{"objectPath":"spine/正常使徒/alice/Alice.png","target":"recovery-data/content/d790e8c82c528f23c3eac1630ae60223615b60c0f0fbfbec257113d34bc3bbc4/Alice.png","bytes":874578,"sha256":"d790e8c82c528f23c3eac1630ae60223615b60c0f0fbfbec257113d34bc3bbc4"},{"objectPath":"unity-webgl/character-bundles/Alice/alice.bundle","target":"recovery-data/content/4b7de8568ea838348a064ee7ab060da8a5a6a51750d00a4f60b8539dd2a4736e/alice.bundle","bytes":5164429,"sha256":"4b7de8568ea838348a064ee7ab060da8a5a6a51750d00a4f60b8539dd2a4736e"},{"objectPath":"unity-webgl/character-bundles/manifest.json","target":"recovery-data/content/4487552cefb8cab934f8ecdf4b5ce924ded60d861eea2fde6810945780b62c49/manifest.json","bytes":362877,"sha256":"4487552cefb8cab934f8ecdf4b5ce924ded60d861eea2fde6810945780b62c49"}],"bundlePaths":["Alice/alice.bundle","Allet/allet.bundle","Amelia/amelia.bundle","AmeliaR41/ameliar41.bundle","Aragnia/aragnia.bundle","Arco/arco.bundle","Arnet/arnet.bundle","Asana/asana.bundle","Ashur/ashur.bundle","AshurMagi/ashurmagi.bundle","Aurora/aurora.bundle","Aya/aya.bundle","Ayla/ayla.bundle","Bana/bana.bundle","Barie/barie.bundle","Barong/barong.bundle","Belita/belita.bundle","Beni/beni.bundle","BeniBeni/benibeni.bundle","BigWood/bigwood.bundle","Blanchet/blanchet.bundle","Butter/butter.bundle","Canna/canna.bundle","Canta/canta.bundle","Carren/carren.bundle","Chloe/chloe.bundle","Chopi/chopi.bundle","Coffe/coffe.bundle","Crepe/crepe.bundle","Cuee/cuee.bundle","Daya/daya.bundle","DayaPureShine/dayapureshine.bundle","Delia/delia.bundle","Diana/diana.bundle","DianaYester/dianayester.bundle","Dudu/dudu.bundle","Ed/ed.bundle","EdRehab/edrehab.bundle","Eisia/eisia.bundle","Elena/elena.bundle","Epica/epica.bundle","Erpin/erpin.bundle","ErpinRoyale/erpinroyale.bundle","Espi/espi.bundle","Festa/festa.bundle","Fricle/fricle.bundle","Gabia/gabia.bundle","Goldy/goldy.bundle","Guin/guin.bundle","Haley/haley.bundle","HaleySane/haleysane.bundle","Heidi/heidi.bundle","Hilde/hilde.bundle","Ifrit/ifrit.bundle","Inkle/inkle.bundle","Iris/iris.bundle","Jade/jade.bundle","Joanne/joanne.bundle","Jubee/jubee.bundle","Kathy/kathy.bundle","Kidian/kidian.bundle","Kishya/kishya.bundle","Kommy/kommy.bundle","KommySwim/kommyswim.bundle","Kyarot/kyarot.bundle","Laika/laika.bundle","Lazy/lazy.bundle","Leets/leets.bundle","Lethe/lethe.bundle","Levi/levi.bundle","LeviGraduate/levigraduate.bundle","Lion/lion.bundle","MaestroMK2/maestromk2.bundle","Mago/mago.bundle","Maison/maison.bundle","Makasha/makasha.bundle","Marie/marie.bundle","Mayo/mayo.bundle","MayoCool/mayocool.bundle","Meluna/meluna.bundle","Miro/miro.bundle","Momo/momo.bundle","Mute/mute.bundle","Mynx/mynx.bundle","Naia/naia.bundle","Ner/ner.bundle","NerRage/nerrage.bundle","Neti/neti.bundle","Nicole/nicole.bundle","Opal/opal.bundle","Orr/orr.bundle","Patula/patula.bundle","Picora/picora.bundle","Pira/pira.bundle","Polan/polan.bundle","Posher/posher.bundle","Ran/ran.bundle","Renewa/renewa.bundle","RenewaAwaken/renewaawaken.bundle","Ricota/ricota.bundle","Rim/rim.bundle","RimChaos/rimchaos.bundle","Risty/risty.bundle","Rohne/rohne.bundle","RohneMayor/rohnemayor.bundle","Rollett/rollett.bundle","Ronnie/ronnie.bundle","Rude/rude.bundle","Rufo/rufo.bundle","Sari/sari.bundle","Scizor/scizor.bundle","Selline/selline.bundle","Shady/shady.bundle","ShadyTwisted/shadytwisted.bundle","Shasha/shasha.bundle","Sherum/sherum.bundle","Shoupan/shoupan.bundle","Silphir/silphir.bundle","Silvia/silvia.bundle","Sist/sist.bundle","Skea/skea.bundle","Snorky/snorky.bundle","Sparrot/sparrot.bundle","Speaki/speaki.bundle","SpeakiMaid/speakimaid.bundle","Suro/suro.bundle","Sylla/sylla.bundle","Taida/taida.bundle","Tig/tig.bundle","TigHero/tighero.bundle","Ui/ui.bundle","UiMemory/uimemory.bundle","Uros/uros.bundle","UrosWicked/uroswicked.bundle","Vela/vela.bundle","Velvet/velvet.bundle","Veroo/veroo.bundle","Vivi/vivi.bundle","ViviDivine/vividivine.bundle","xXionx/xxionx.bundle","Yomi/yomi.bundle","Youngchun/youngchun.bundle","Yumimi/yumimi.bundle"]};
+/* Exact build-generated routes only. No arbitrary proxy or user-data access. */
+const recoveryBase=new URL('./',self.location.href);
+const recoveryRemote='https://assets.927927927.xyz';
+const recoveryObjects=new Map(RECOVERY_CONFIG.objects.map(row=>['/'+row.objectPath,row]));
+const recoveryBundlePaths=new Set(RECOVERY_CONFIG.bundlePaths.map(row=>'/unity-webgl/character-bundles/'+row));
+function recoveryMatch(input){
+  const url=new URL(input);
+  if(url.username||url.password)return null;
+  let pathname;try{pathname=decodeURIComponent(url.pathname);}catch{return null;}
+  if(url.origin===recoveryRemote&&recoveryObjects.has(pathname))return {...recoveryObjects.get(pathname),kind:'snapshot'};
+  if(url.origin!==recoveryBase.origin)return null;
+  const base=decodeURIComponent(recoveryBase.pathname);
+  if(!pathname.startsWith(base))return null;
+  const relative='/'+pathname.slice(base.length);
+  if(relative==='/unity-webgl/character-bundles/manifest.json'||recoveryBundlePaths.has(relative)){
+    if(recoveryObjects.has(relative))return {...recoveryObjects.get(relative),kind:'snapshot'};
+    return {url:recoveryRemote+relative+url.search,kind:'unchanged-bundle'};
+  }
+  return null;
+}
+self.addEventListener('message',event=>{
+  if(event.data?.type==='JOURNEY_RECOVERY_PING')event.ports[0]?.postMessage({version:RECOVERY_CONFIG.version});
+});
+self.addEventListener('fetch',event=>{
+  if(!['GET','HEAD'].includes(event.request.method))return;
+  const route=recoveryMatch(event.request.url);if(!route)return;
+  event.respondWith((async()=>{
+    try{
+      if(route.kind==='unchanged-bundle')return await fetch(route.url,{method:event.request.method,mode:'cors',credentials:'omit',redirect:'error'});
+      const url=new URL(route.target,recoveryBase);
+      const headers=new Headers();
+      for(const name of ['range','if-range'])if(event.request.headers.has(name))headers.set(name,event.request.headers.get(name));
+      if(event.request.method==='HEAD'||headers.has('range'))return await fetch(url,{method:event.request.method,headers,credentials:'omit',redirect:'error'});
+      // Fingerprinted payload URLs are immutable. Only this recovery cache is
+      // touched; FFmpeg, IndexedDB, localStorage and user works stay intact.
+      const cache=await caches.open('journey-recovery-content-v1').catch(()=>null);
+      const cached=await cache?.match(url.href);
+      if(cached)return cached;
+      const response=await fetch(url,{credentials:'omit',redirect:'error',cache:'no-cache'});
+      if(!response.ok)return response;
+      const bytes=await response.arrayBuffer();
+      const hash=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(v=>v.toString(16).padStart(2,'0')).join('');
+      if(bytes.byteLength!==route.bytes||hash!==route.sha256)return new Response('Recovery payload integrity check failed.',{status:502});
+      const verified=new Response(bytes,{status:200,headers:response.headers});
+      if(cache)await cache.put(url.href,verified.clone()).catch(()=>{});
+      return verified;
+    }catch{return new Response('Recovery resource could not be loaded.',{status:503,headers:{'content-type':'text/plain; charset=utf-8'}});}
+  })());
+});

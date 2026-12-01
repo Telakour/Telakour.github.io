@@ -1742,7 +1742,7 @@
     "battleTimeline": [
       {
         "atSeconds": 30,
-        "condition": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+        "condition": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "30秒召唤无人机",
@@ -1754,7 +1754,7 @@
       },
       {
         "atSeconds": 40,
-        "condition": "开战40秒后首次可用，此后按40秒重新准备；轮到这招时释放，等待出招期间暂停计时，不是整局只放一次。",
+        "condition": "首次最早在开战40秒后，之后重复，间隔至少40秒。一次最多发射19发炮弹，各使徒按实际被命中的次数受伤。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "40秒炮击",
@@ -1778,7 +1778,7 @@
       },
       {
         "atSeconds": 60,
-        "condition": "开战后先准备60秒，再等待轮到挑战；首次挑战开始时启用后续50秒准备，此后反复准备。等待出招时暂停计时，不从虚弱结束起算；每次挑战须在10秒内命中250次。",
+        "condition": "首次挑战最早在开战60秒后。每次要求10秒内命中250次；下一次从本次挑战开始算起，至少间隔50秒，虚弱结束不会重置计时。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "250次受击挑战",
@@ -1790,7 +1790,7 @@
       },
       {
         "atSeconds": 15,
-        "condition": "开战15秒后首次可用，此后重复准备，每轮15秒；等待轮到这招时暂停计时，实际出招可能延后。",
+        "condition": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "感电特动",
@@ -2278,7 +2278,8 @@
         "playerResult": "造成400%物理伤害，并100%眩晕2秒。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 20
+        "sortOrder": 20,
+        "playerResponse": "音波命中会眩晕，减伤、护盾和治疗尽量提前开启。"
       },
       {
         "id": "75501-time-40",
@@ -2287,7 +2288,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战40秒后首次可用，此后按40秒重新准备；轮到这招时释放，等待出招期间暂停计时，不是整局只放一次。",
+          "summary": "首次最早在开战40秒后；之后重复使用，间隔至少40秒。",
           "firstTriggerTimeSeconds": 40,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -2485,7 +2486,7 @@
           }
         ],
         "damageSummary": {
-          "display": "700% × 19＝13300%",
+          "display": "每次命中700%；完整动作最多发射19次；个人受击次数不固定。",
           "perHit": [
             {
               "min": 700,
@@ -2499,7 +2500,21 @@
             "max": 13300
           },
           "scope": "complete-cast",
-          "branchRule": null
+          "branchRule": "每发炮弹700%；若19发都命中同一使徒，合计700%×19＝13300%。",
+          "displayMetrics": [
+            {
+              "label": "每次命中",
+              "value": "700%"
+            },
+            {
+              "label": "发射次数",
+              "value": "最多19次"
+            },
+            {
+              "label": "个人受击",
+              "value": "随命中情况"
+            }
+          ]
         },
         "confirmedTotalMultiplier": {
           "min": 13300,
@@ -2507,10 +2522,11 @@
         },
         "hitCount": 19,
         "effects": [],
-        "playerResult": "700%物理伤害命中19次。",
+        "playerResult": "连续发射炮弹，完整动作最多发射19次，每次命中造成700%物理伤害；每名使徒实际受到几次伤害取决于命中情况。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 30
+        "sortOrder": 30,
+        "playerResponse": "炮击会持续一段时间，提前开启减伤或护盾，并准备持续治疗；被连续命中的使徒要及时补血。"
       },
       {
         "id": "75501-electric",
@@ -2519,7 +2535,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战15秒后首次可用，此后重复准备，每轮15秒；等待轮到这招时暂停计时，实际出招可能延后。",
+          "summary": "首次最早在开战15秒后；之后重复使用，间隔至少15秒。",
           "firstTriggerTimeSeconds": 15,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -2644,7 +2660,8 @@
         "playerResult": "500%物理伤害命中1次，并100%附加感电6秒。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 40
+        "sortOrder": 40,
+        "playerResponse": "这次感电由Boss施加给命中的我方使徒。提前准备减伤和治疗；触发Boss的感电弱点，则需要我方向Boss施加感电。"
       }
     ],
     "mechanisms": [
@@ -2655,7 +2672,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+            "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
             "firstTriggerTimeSeconds": 30,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -2671,10 +2688,10 @@
             "timerCycleSeconds": 30
           }
         ],
-        "guideTriggerSummary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+        "guideTriggerSummary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
         "summary": "依次召唤4台无人机S型（R41）与2台无人机G型（R41），相邻单位约间隔0.3秒出现。",
         "playerResponse": "无人机会独立使用普通攻击和SP，尽快清理，避免与40秒炮击重叠。",
-        "caution": "强化无人机使用自身的技能伤害，不能套用普通M.E.O.W的无人机；各招伤害见下方单位说明。",
+        "caution": "强化无人机的伤害与普通版不同，各招倍率见下方。",
         "actionSequence": [
           {
             "order": 1,
@@ -2710,14 +2727,15 @@
             "lifecycle": {
               "summary": "普通召唤单位；本次召唤没有固定到时回收流程。",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间。"
             },
             "runtimeReferences": {},
             "count": 4,
             "phase": "全阶段",
             "trigger": {
               "type": "计时",
-              "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+              "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
               "firstTriggerTimeSeconds": 30,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -2803,14 +2821,15 @@
             "lifecycle": {
               "summary": "普通召唤单位；本次召唤没有固定到时回收流程。",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间。"
             },
             "runtimeReferences": {},
             "count": 2,
             "phase": "全阶段",
             "trigger": {
               "type": "计时",
-              "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+              "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
               "firstTriggerTimeSeconds": 30,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -2888,7 +2907,7 @@
         "triggers": [
           {
             "type": "定时机制",
-            "summary": "开战后先准备60秒，再等待轮到挑战；首次挑战开始时启用后续50秒准备，此后反复准备。等待出招时暂停计时，不从虚弱结束起算；每次挑战须在10秒内命中250次。",
+            "summary": "首次挑战最早在开战60秒后。每次要求10秒内命中250次；下一次从本次挑战开始算起，至少间隔50秒，虚弱结束不会重置计时。",
             "firstTriggerTimeSeconds": 60,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -2908,8 +2927,8 @@
           }
         ],
         "guideTriggerSummary": "开战满60秒后可首次发动；之后会重复，当前动作可能推迟出招。",
-        "summary": "达标后Boss倒地停手10秒；未达标则反击。起身时还会发动恢复攻击，各段伤害见下方。",
-        "playerResponse": "提前保留高连击技能，在10秒窗口内完成250次有效命中；失败反击总倍率很高且带6秒眩晕。",
+        "summary": "打够次数后，Boss会倒地10秒；没打够就会反击。起身时仍会攻击，别只顾着输出。",
+        "playerResponse": "留好多段攻击，在10秒内打够250次命中。失败会吃到高伤反击和6秒眩晕。",
         "caution": "动作被异常中断后的恢复时机尚不明确。",
         "actionSequence": [
           {
@@ -3461,7 +3480,7 @@
           },
           {
             "label": "再次发动",
-            "summary": "首次挑战开始时启用后续计时，每轮50秒；等待出招时暂停计时，不从虚弱结束时重新起算。"
+            "summary": "两次挑战至少间隔50秒，从上一次挑战开始时算；虚弱结束不会重置计时。"
           },
           {
             "label": "挑战要求",
@@ -3472,11 +3491,11 @@
       {
         "id": "75501-break-180",
         "category": "boss-mechanic",
-        "title": "180次长期挑战",
+        "title": "循环炮击：180次命中挑战",
         "triggers": [
           {
             "type": "定时机制",
-            "summary": "开战60秒后首次可用，准备计时会重复；当前挑战和动作状态会影响再次启动，不是每60秒强制重开。挑战内累计受击180次后请求收招。",
+            "summary": "开战60秒后首次可用，此后仍可再次发动，实际时机受其他动作和当前挑战影响。挑战期间累计命中Boss180次后，Boss开始结束炮击。",
             "firstTriggerTimeSeconds": 60,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -3493,28 +3512,28 @@
             "repeatMode": "preparation-loop"
           }
         ],
-        "guideTriggerSummary": "开战60秒后首次可用，准备计时会重复；当前挑战和动作状态会影响再次启动，不是每60秒强制重开。挑战内累计受击180次后请求收招。",
-        "summary": "挑战期间持续发射炮弹；累计被命中180次后收招。每轮发射8次，每次375%，单轮合计3000%；每名使徒实际吃到几发取决于碰撞。",
-        "playerResponse": "挑战开始后集中命中Boss，尽快凑满180次让它收招；持续规避循环炮击。",
-        "caution": "发射次数不等于每名使徒受击次数。收招后的旧炮弹是否继续伤人，尚未确认。",
+        "guideTriggerSummary": "开战60秒后首次可用，此后仍可再次发动，实际时机受其他动作和当前挑战影响。挑战期间累计命中Boss180次后，Boss开始结束炮击。",
+        "summary": "Boss持续循环发射炮弹，每轮8次、每次375%，单轮合计3000%。我方累计命中Boss180次后，它开始结束炮击；个人受击次数取决于炮弹命中情况。",
+        "playerResponse": "循环炮击开始后，用多段攻击尽快累计命中Boss180次，使其结束炮击；同时维持治疗。",
+        "caution": "各使徒按实际被炮弹命中的次数受伤。炮击结束时仍在飞行的炮弹是否会继续造成伤害，尚不清楚。",
         "actionSequence": [
           {
             "order": 1,
-            "action": "启动受击计数",
+            "action": "蓄力",
             "spineAnimation": "Skill9_1_None",
-            "summary": "请求启动180次受击挑战；准备动作包含循环炮击请求"
+            "summary": "开始蓄力，随后进入循环炮击；我方命中Boss会推进180次挑战。"
           },
           {
             "order": 2,
-            "action": "循环炮击并累计受击",
+            "action": "循环炮击",
             "spineAnimation": "Skill9_2_None",
-            "summary": "每个完整循环8个攻击事件，每次375%；循环轮数不固定"
+            "summary": "每轮炮击8次，每次375%；挑战未完成时继续下一轮。"
           },
           {
             "order": 3,
-            "action": "达到180次后收招",
+            "action": "命中180次后结束",
             "spineAnimation": "Skill9_3_None",
-            "summary": "达到门槛时请求非循环收招；该动画无伤害事件"
+            "summary": "累计命中180次后进入结束动作；结束动作本身不造成伤害。"
           }
         ],
         "outcomes": [
@@ -3748,7 +3767,7 @@
         "guideTriggerSummary": "开战时获得增伤和感电联动，不能普通驱散。",
         "summary": "开战获得伤害提升；受到感电时更易受伤，并会积累静电。",
         "playerResponse": "携带能持续施加感电的使徒，在静电溢出的6秒易伤期间集中输出。",
-        "caution": "以上伤害修正与其他增减伤共同计算。易伤的实战最大层数，以及提前清除或重新启用的条件尚不明确。",
+        "caution": "这些易伤与其他增减伤一起计算。最多能叠几层、何时提前消失或再次生效，目前尚不明确。",
         "actionSequence": [
           {
             "order": 1,
@@ -3766,16 +3785,16 @@
           {
             "type": "造成伤害提升",
             "name": "伤害提升",
-            "description": "开战时生效：造成的物理、魔法伤害修正增加75%，不能普通驱散。",
+            "description": "开战起，Boss造成的物理、魔法伤害加成各+75%，无法普通驱散。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": null,
             "value": 75,
             "valueUnit": "damage-dealt-modifier-percent",
-            "stacking": "匹配组按1份配置处理；重复施加创建新效果，并尝试移除旧效果，不直接累加每次幅度。",
+            "stacking": "重复施加后的叠加、刷新与提前结束规则尚未确定。",
             "parameterPending": false,
             "evidenceStatus": "部分待确认",
-            "durationLabel": "长期配置；实际解除时机尚未确认",
+            "durationLabel": "结束时间尚未确定",
             "runtimeReferences": {},
             "removalSummary": "普通驱散无法清除；自然到期或机制强制解除仍可使其消失。",
             "statusNameKey": "StateName_Meeeeow",
@@ -3794,13 +3813,13 @@
           {
             "type": "感电联动",
             "name": "酥麻",
-            "description": "感电时，受到的物理和魔法伤害提高30%。每次新增或刷新感电，积累静电；达到61层时，清除该来源的静电，并获得6秒易伤（受到的物理和魔法伤害提高600%）。易伤可以重复获得，各自计时，不能普通驱散。最高层数及其他解除条件尚不明确。",
+            "description": "感电期间，受到的物理、魔法伤害增加30%。每次新增或刷新感电时积累静电。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": 99999,
             "value": 30,
             "valueUnit": "damage-received-percent",
-            "stacking": "重复施加联动状态，不直接叠加每份30%；静电溢出产生的易伤则分别计时。",
+            "stacking": "反复施加感电不会每次再增加30%易伤；静电溢出的易伤会单独计时。",
             "parameterPending": true,
             "evidenceStatus": "部分待确认",
             "conditionalReceiveModifier": {
@@ -3844,11 +3863,11 @@
           {
             "type": "静电",
             "name": "静电",
-            "description": "每次新增或刷新感电时积累；达到61层后，清除该来源的静电，使Boss无法行动并获得6秒易伤，受到的物理、魔法伤害提高600%。",
+            "description": "每次新增或刷新感电时积累1层。达到61层时清除该来源的静电，使Boss无法行动，并触发静电溢出易伤。",
             "target": "Boss自身",
             "probabilityPercent": null,
             "durationSeconds": null,
-            "durationLabel": "达到61层时清除；易伤持续6秒",
+            "durationLabel": "达到61层时清除",
             "value": null,
             "valueUnit": null,
             "stacking": "重新积累可再次触发；易伤分别计时。",
@@ -3866,6 +3885,31 @@
             "targetRole": "boss",
             "skillId": "75501-r41-status",
             "skillType": "mechanism"
+          },
+          {
+            "type": "受到伤害提高",
+            "name": "静电溢出易伤",
+            "description": "静电溢出后，Boss受到的物理、魔法伤害修正+600%，持续6秒，与其他增减伤合并计算。重复触发的易伤分别计时，普通驱散无法清除。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": 6,
+            "value": 600,
+            "valueUnit": "damage-received-percent",
+            "stacking": "每次触发的易伤单独计时；叠加上限和其他提前消失条件尚未确定。",
+            "parameterPending": true,
+            "evidenceStatus": "部分待确认",
+            "effectKind": "status",
+            "statusUid": "235",
+            "statusNameKey": null,
+            "statusKey": "kr:235",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "debuff",
+            "sourceRole": "team",
+            "sourceLabel": "我方触发静电溢出",
+            "targetRole": "boss",
+            "skillId": "75501-r41-status",
+            "skillType": "mechanism"
           }
         ],
         "units": [],
@@ -3874,7 +3918,7 @@
         "detailNotes": [
           {
             "label": "自身强化",
-            "summary": "造成的物理、魔法伤害修正增加75%，不能普通驱散。"
+            "summary": "造成的物理、魔法伤害加成各+75%，无法普通驱散。"
           },
           {
             "label": "感电弱点",
@@ -3908,14 +3952,15 @@
         "lifecycle": {
           "summary": "普通召唤单位；本次召唤没有固定到时回收流程。",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间。"
         },
         "runtimeReferences": {},
         "count": 4,
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+          "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
           "firstTriggerTimeSeconds": 30,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -4001,14 +4046,15 @@
         "lifecycle": {
           "summary": "普通召唤单位；本次召唤没有固定到时回收流程。",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间。"
         },
         "runtimeReferences": {},
         "count": 2,
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战30秒后首次可用，此后按30秒重新准备；轮到召唤时再放出一组无人机，等待出招期间暂停计时。",
+          "summary": "开战30秒后首次召唤一组无人机；之后重复，间隔至少30秒。",
           "firstTriggerTimeSeconds": 30,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -4078,8 +4124,8 @@
     "playerAdvice": [
       "无人机会独立使用普通攻击和SP技能，尽快清理，避免与40秒炮击重叠。",
       "提前保留高连击技能，在10秒窗口内完成250次有效命中；失败反击总倍率很高且带6秒眩晕。",
-      "挑战开始后集中命中Boss，尽快达到180次让它收招；规避循环炮击。",
-      "感电特动造成500%伤害；感电期间受伤修正增加30%。静电达到61层会触发持续6秒的600%易伤。"
+      "循环炮击开始后，用多段攻击尽快累计命中Boss180次，使其结束炮击；同时维持治疗。",
+      "感电特动造成500%伤害。Boss感电时，受到的伤害加成+30%；静电达到61层后，获得持续6秒的600%易伤。"
     ],
     "unresolved": [
       "挑战被特殊打断或受到状态阻挡后，何时恢复、何时再次出招尚不明确。",

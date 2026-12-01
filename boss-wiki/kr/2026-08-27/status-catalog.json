@@ -4817,7 +4817,7 @@
       "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_172.png",
       "removable": false,
       "dataComplete": true,
-      "nameZh": "毁灭的命运",
+      "nameZh": "毁灭命运",
       "descriptionZh": "每秒对所有敌人造成基于其最大 HP 的伤害；处于涅槃状态时效果强化，造成更高伤害。",
       "playerVisible": true,
       "nature": "buff",
@@ -5405,7 +5405,7 @@
       "removable": false,
       "dataComplete": true,
       "bossRelated": true,
-      "nameZh": "交错时间",
+      "nameZh": "缠绕时间",
       "descriptionZh": "叠加 3 层时会移除全部“交错时间”，随后重置所有使徒的高年级技能冷却，并使虚空执行者莉纽娅无法行动且受到的伤害提高。",
       "playerVisible": true,
       "nature": "special",
@@ -5794,6 +5794,24 @@
       "playerVisible": true,
       "nature": "debuff",
       "functionCategory": "special"
+    },
+    {
+      "uid": "579",
+      "category": "debuff",
+      "nameKo": "소소한 반항",
+      "descriptionKo": "기절 효과에 2회 피격되면 스킬이 중단되고, 최대 HP에 비례한 피해를 입는다.",
+      "nameKey": "StateName_Rebellion",
+      "descriptionKey": "StateDesc_Rebellion",
+      "iconKey": "StateIcon_227",
+      "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_227.png",
+      "nameZh": "小小反抗",
+      "descriptionZh": "连续跺脚期间累计受到2次眩晕，会中断技能，并受到与自身最大生命值成比例的伤害。",
+      "dataComplete": true,
+      "playerVisible": true,
+      "bossRelated": true,
+      "nature": "debuff",
+      "functionCategory": "special",
+      "removable": false
     }
   ],
   "newSystemEntries": [

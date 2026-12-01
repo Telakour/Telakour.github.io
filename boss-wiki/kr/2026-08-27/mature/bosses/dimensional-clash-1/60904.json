@@ -1079,14 +1079,14 @@
             "max": 1500
           },
           "scope": "complete-cast",
-          "branchRule": "第二段只作用于第一段成功吞入并在动作结束时吐出的目标"
+          "branchRule": "第二段只命中被吞入后吐出的目标"
         },
         "effects": [
           {
             "type": "特殊动作",
             "name": "吞入",
-            "description": "第一段命中后吞入目标，约1.833333秒后进入吐出结算。",
-            "target": "技能选中的目标",
+            "description": "先命中并吞入目标，约1.83秒后吐出，造成第二段伤害。",
+            "target": "被吞食技能命中的我方使徒",
             "probabilityPercent": 100,
             "durationSeconds": 1.833333,
             "value": null,
@@ -1097,15 +1097,15 @@
             "effectKind": "mechanism-result",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
-            "targetRole": "unknown",
+            "targetRole": "team",
             "skillId": "nependers-60904-sp",
             "skillType": "attack"
           },
           {
             "type": "特殊动作",
             "name": "吐出",
-            "description": "第二段只对前段已吞入的目标结算伤害并释放目标。",
-            "target": "已吞入的目标",
+            "description": "第二段吐出已吞入的目标，并对其造成伤害。",
+            "target": "被吞入的我方使徒",
             "probabilityPercent": 100,
             "durationSeconds": null,
             "value": null,
@@ -1116,7 +1116,7 @@
             "effectKind": "mechanism-result",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
-            "targetRole": "unknown",
+            "targetRole": "team",
             "skillId": "nependers-60904-sp",
             "skillType": "attack"
           }
@@ -1126,7 +1126,7 @@
           "max": 1500
         },
         "hitCount": 2,
-        "playerResult": "先造成750%物理伤害并吞入目标，中间两次咀嚼只是演出；约1.833333秒后吐出目标并再造成750%物理伤害。对完整经历吞入和吐出的同一目标，总倍率1500%。",
+        "playerResult": "吞入目标时造成750%物理伤害，约1.83秒后吐出，再造成750%物理伤害。两段都命中同一目标时合计1500%；中间的咀嚼没有额外伤害。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
         "sortOrder": 30

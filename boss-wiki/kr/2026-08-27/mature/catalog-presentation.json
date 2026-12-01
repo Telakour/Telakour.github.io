@@ -926,6 +926,25 @@
       "attackType": "物理",
       "catalogStageOrder": 5,
       "runtimeReferences": {}
+    },
+    "kr:elias-frontier:77101": {
+      "catalogRole": "boss",
+      "catalogStageOrder": 1,
+      "personality": "无",
+      "attackType": "物理"
+    },
+    "kr:elias-frontier:77103": {
+      "catalogRole": "boss",
+      "catalogStageOrder": 13,
+      "personality": "无",
+      "attackType": "物理"
+    },
+    "kr:dimensional-clash-2:75401": {
+      "catalogRole": "boss",
+      "personality": "냉정",
+      "attackType": "物理",
+      "catalogStageOrder": 1,
+      "runtimeReferences": {}
     }
   },
   "raid1Rows": [
@@ -201552,7 +201571,8 @@
       {
         "personality": "冷静",
         "attackType": "物理",
-        "availability": "unused"
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75401"
       },
       {
         "personality": "狂热",
@@ -201582,7 +201602,8 @@
       {
         "personality": "冷静",
         "attackType": "物理",
-        "availability": "unused"
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75401"
       },
       {
         "personality": "狂热",
@@ -201612,7 +201633,39 @@
       {
         "personality": "冷静",
         "attackType": "物理",
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75401"
+      },
+      {
+        "personality": "狂热",
+        "attackType": "物理",
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75101"
+      },
+      {
+        "personality": "活泼",
+        "attackType": "物理",
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75301"
+      },
+      {
+        "personality": "忧郁",
+        "attackType": "物理",
         "availability": "unused"
+      }
+    ],
+    "kr:dimensional-clash-2:75401": [
+      {
+        "personality": "纯粹",
+        "attackType": "物理",
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75001"
+      },
+      {
+        "personality": "冷静",
+        "attackType": "物理",
+        "availability": "encounter",
+        "routeKey": "kr:dimensional-clash-2:75401"
       },
       {
         "personality": "狂热",
@@ -201647,6 +201700,7 @@
     "kr:dimensional-clash-2:74601": "纯粹、冷静、狂热、活泼、忧郁为魔法型。",
     "kr:dimensional-clash-2:75001": "纯粹、冷静、狂热、活泼、忧郁为物理型。",
     "kr:dimensional-clash-2:75101": "纯粹、冷静、狂热、活泼、忧郁为物理型。",
-    "kr:dimensional-clash-2:75301": "纯粹、冷静、狂热、活泼、忧郁为物理型。"
+    "kr:dimensional-clash-2:75301": "纯粹、冷静、狂热、活泼、忧郁为物理型。",
+    "kr:dimensional-clash-2:75401": "纯粹、冷静、狂热、活泼、忧郁为物理型。"
   }
 }

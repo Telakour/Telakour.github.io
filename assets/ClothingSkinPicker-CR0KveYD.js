@@ -1,0 +1,6 @@
+import{f as h,j as s}from"./index-BVwx8BE1.js";import{ag as k,ah as d,ai as p,aj as m}from"./StableSpinePlayerFixed-CVSombe5.js";import{R as j}from"./rotate-ccw-CxPEtAUi.js";/**
+ * @license lucide-react v1.16.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const u=[["path",{d:"M18 6 7 17l-5-5",key:"116fxf"}],["path",{d:"m22 10-7.5 7.5L13 16",key:"ke71qq"}]],x=h("check-check",u);function b({names:n,value:a,language:l,disabled:o,onChange:c}){const e=k(n,a);if(e===null)return null;const t=d(l);return s.jsxs("fieldset",{className:"clothing-skin-picker",disabled:o,children:[s.jsx("legend",{children:t.title}),s.jsxs("div",{className:"clothing-skin-presets",children:[s.jsxs("button",{type:"button","aria-pressed":e===127,onClick:()=>c("Normal"),children:[s.jsx(x,{size:15}),t.full]}),s.jsxs("button",{type:"button","aria-pressed":e===0,onClick:()=>c("default"),children:[s.jsx(j,{size:15}),t.base]})]}),s.jsx("div",{className:"clothing-skin-parts",children:p.map((r,i)=>s.jsxs("label",{children:[s.jsx("input",{type:"checkbox",checked:!!(e&1<<i),onChange:()=>c(m(e^1<<i))}),s.jsx("span",{children:t.parts[i]})]},r))})]})}export{b as C};

@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+<base href="https://assets.927927927.xyz/unity-webgl/shell/">
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <title>Trickcal Restaurant Shell</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <link rel="stylesheet" href="TemplateData/style.css?v=20261201130241">
+  </head>
+  <body>
+    <div id="unity-container" class="unity-desktop">
+      <canvas id="unity-canvas" width=960 height=540 tabindex="-1"></canvas>
+      <div id="unity-loading-bar">
+        <div id="unity-logo"></div>
+        <div id="unity-progress-bar-empty">
+          <div id="unity-progress-bar-full"></div>
+        </div>
+      </div>
+      <div id="unity-warning"> </div>
+      <div id="codex-loading-screen" style="background-position:center;background-repeat:no-repeat;background-size:cover">
+        <div id="codex-loading-card">
+          <canvas id="codex-loading-spine" class="codex-loading-spine" data-codex-loading-spine aria-hidden="true"></canvas>
+          <div id="codex-loading-content">
+            <img id="codex-loading-leaf" alt="" aria-hidden="true">
+            <div id="codex-loading-title">&#27491;&#22312;&#20934;&#22791;&#35282;&#33394;&#39029;&#38754;</div>
+            <div id="codex-loading-subtitle">&#36164;&#28304;&#21152;&#36733;&#20013;&#65292;&#35831;&#31245;&#20505;</div>
+            <div id="codex-loading-bar">
+              <div id="codex-loading-bar-fill"></div>
+            </div>
+            <div id="codex-loading-percent">0%</div>
+          </div>
+        </div>
+      </div>
+      <div id="unity-footer">
+        <div id="unity-webgl-logo"></div>
+        <div id="unity-fullscreen-button"></div>
+        <div id="unity-build-title">TrickcalRestaurant</div>
+      </div>
+    </div>
+    <script>
+
+      var container = document.querySelector("#unity-container");
+      var canvas = document.querySelector("#unity-canvas");
+      var loadingBar = document.querySelector("#unity-loading-bar");
+      var progressBarFull = document.querySelector("#unity-progress-bar-full");
+      var fullscreenButton = document.querySelector("#unity-fullscreen-button");
+      var warningBanner = document.querySelector("#unity-warning");
+
+      // Shows a temporary message banner/ribbon for a few seconds, or
+      // a permanent error message on top of the canvas if type=='error'.
+      // If type=='warning', a yellow highlight color is used.
+      // Modify or remove this function to customize the visually presented
+      // way that non-critical warnings and error messages are presented to the
+      // user.
+      function unityShowBanner(msg, type) {
+        function updateBannerVisibility() {
+          warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+        }
+        var div = document.createElement('div');
+        div.innerHTML = msg;
+        warningBanner.appendChild(div);
+        if (type == 'error') div.style = 'background: red; padding: 10px;';
+        else {
+          if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+          setTimeout(function() {
+            warningBanner.removeChild(div);
+            updateBannerVisibility();
+          }, 5000);
+        }
+        updateBannerVisibility();
+      }
+
+      var buildUrl = "Build";
+      function codexUnityVersionedUrl(url) {
+        var params = new URLSearchParams(window.location.search);
+        var version = params.get("v");
+        if (!version) return url;
+        return url + (url.indexOf("?") >= 0 ? "&" : "?") + "v=" + encodeURIComponent(version);
+      }
+      var loaderUrl = codexUnityVersionedUrl(buildUrl + "/shell.loader.js");
+            /* codexUnityConfigureShellCanvas */
+      var maxDevicePixelRatio = /iPhone|iPad|iPod|Android/i.test(navigator.userAgent) ? 2 : 1.25;
+      var config = {
+        dataUrl: codexUnityVersionedUrl(buildUrl + "/shell.data"),
+        frameworkUrl: codexUnityVersionedUrl(buildUrl + "/shell.framework.js"),
+        codeUrl: codexUnityVersionedUrl(buildUrl + "/shell.wasm"),
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "DefaultCompany",
+        productName: "TrickcalRestaurant",
+        productVersion: "0.1",
+        showBanner: unityShowBanner,
+      };
+
+      // By default, Unity keeps WebGL canvas render target size matched with
+      // the DOM size of the canvas element (scaled by window.devicePixelRatio)
+      // Set this to false if you want to decouple this synchronization from
+      // happening inside the engine, and you would instead like to size up
+      // the canvas DOM size and WebGL render target sizes yourself.
+      // config.matchWebGLToCanvasSize = false;
+
+      // If you would like all file writes inside Unity Application.persistentDataPath
+      // directory to automatically persist so that the contents are remembered when
+      // the user revisits the site the next time, uncomment the following line:
+      // config.autoSyncPersistentDataPath = true;
+      // This autosyncing is currently not the default behavior to avoid regressing
+      // existing user projects that might rely on the earlier manual
+      // JS_FileSystem_Sync() behavior, but in future Unity version, this will be
+      // expected to change.
+
+      if (/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)) {
+        // Mobile device style: fill the whole browser client area with the game canvas:
+
+        var meta = document.createElement('meta');
+        meta.name = 'viewport';
+        meta.content = 'width=device-width, height=device-height, initial-scale=1.0, user-scalable=no, shrink-to-fit=yes';
+        document.getElementsByTagName('head')[0].appendChild(meta);
+        container.className = "unity-mobile";
+        canvas.className = "unity-mobile";
+
+        // To lower canvas resolution on mobile devices to gain some
+        // performance, uncomment the following line:
+        // config.devicePixelRatio = 1;
+
+
+      } else {
+        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
+
+        canvas.style.width = "960px";
+        canvas.style.height = "540px";
+      }
+
+      loadingBar.style.display = "block";
+
+      var script = document.createElement("script");
+      script.src = loaderUrl;
+      script.onload = () => {
+        createUnityInstance(canvas, config, (progress) => {
+          progressBarFull.style.width = 100 * progress + "%";
+          if (window.codexUnityUpdateLoadingProgress) {
+            window.codexUnityUpdateLoadingProgress(progress * 0.45);
+          }
+              }).then((unityInstance) => {
+                  /* codex-unity-shell-instance-patch */
+                  window.codexUnityInstance = unityInstance;
+                  if (window.codexUnitySetLoadingState) {
+                    window.codexUnitySetLoadingState("\u6B63\u5728\u52A0\u8F7D\u89D2\u8272\u8D44\u6E90\u2026\u2026", 0.46, false);
+                  }
+                  if (window.codexUnityAudioUnlock) {
+                    window.codexUnityAudioUnlock();
+                  }
+                  if (window.codexUnitySyncBgmMuted) {
+                    window.codexUnitySyncBgmMuted();
+                  }
+                loadingBar.style.display = "none";
+                fullscreenButton.onclick = () => {
+                  unityInstance.SetFullscreen(1);
+                };
+              }).catch((message) => {
+                if (window.codexUnitySetLoadingState) {
+                  window.codexUnitySetLoadingState(String(message || "Unity WebGL load failed."), 1, true);
+                } else {
+                  alert(message);
+                }
+              });
+            };
+
+      document.body.appendChild(script);
+
+    </script>
+      <script>
+      /* codex-unity-shell-runtime-patch */
+      (function () {
+        var latestBgmMuted = false;
+        var latestLoadingProgress = 0;
+
+        function initializeLoadingVisuals() {
+          if (window.__codexUnityLoadingVisualsV8) {
+            return;
+          }
+          window.__codexUnityLoadingVisualsV8 = true;
+
+          var loadingScreen = document.getElementById("codex-loading-screen");
+          var loadingCard = document.getElementById("codex-loading-card");
+          var loadingToken = document.getElementById("codex-loading-leaf");
+          var loadingSpine = document.getElementById("codex-loading-spine");
+          if (!loadingScreen || !loadingCard) {
+            return;
+          }
+
+          var pathname = window.location.pathname || "/";
+          var unityRootMarker = "/unity-webgl/";
+          var unityRootIndex = pathname.indexOf(unityRootMarker);
+          var siteRootPath = unityRootIndex >= 0 ? pathname.slice(0, unityRootIndex + 1) : "/";
+          var loadingAssetsRoot;
+          var loadingAssetVersion = new URLSearchParams(window.location.search).get("v") || "";
+          try {
+            loadingAssetsRoot = new URL(siteRootPath + "loading-screen/", window.location.href);
+          } catch (error) {
+            return;
+          }
+
+          function resolveAsset(relativePath) {
+            if (typeof relativePath !== "string" || !relativePath.trim()) {
+              return "";
+            }
+            try {
+              var assetUrl = new URL(relativePath.replace(/^\/+/, ""), loadingAssetsRoot);
+              if (loadingAssetVersion && !assetUrl.searchParams.has("v")) {
+                assetUrl.searchParams.set("v", loadingAssetVersion);
+              }
+              return assetUrl.href;
+            } catch (error) {
+              return "";
+            }
+          }
+
+          function pickRandom(items) {
+            return Array.isArray(items) && items.length
+              ? items[Math.floor(Math.random() * items.length)]
+              : "";
+          }
+
+          function setImageSource(image, relativePath) {
+            var source = resolveAsset(relativePath);
+            if (!image || !source) {
+              return;
+            }
+            image.addEventListener("error", function () {
+              image.classList.add("is-missing");
+              image.removeAttribute("src");
+            }, { once: true });
+            image.src = source;
+          }
+
+          function notifyLoadingBackgroundReady() {
+            if (window.parent && window.parent !== window) {
+              window.parent.postMessage({ type: "codex-unity-loading-background-ready" }, "*");
+            }
+          }
+
+          function setBackground(relativePath) {
+            var source;
+            try {
+              source = resolveAsset(relativePath);
+            } catch (error) {
+              return;
+            }
+            var backgroundProbe = new Image();
+            backgroundProbe.addEventListener("load", function () {
+              loadingScreen.style.backgroundPosition = "center";
+              loadingScreen.style.backgroundRepeat = "no-repeat";
+              loadingScreen.style.backgroundSize = "cover";
+              loadingScreen.style.backgroundImage = 'url("' + source.replace(/"/g, "%22") + '")';
+              notifyLoadingBackgroundReady();
+            }, { once: true });
+            backgroundProbe.src = source;
+          }
+
+
+          function loadScriptOnce(id, relativePath, ready) {
+            if (ready()) {
+              return Promise.resolve();
+            }
+            var existing = document.getElementById(id);
+            if (existing && existing.dataset.codexLoaded === "true") {
+              return ready() ? Promise.resolve() : Promise.reject(new Error("Loading script unavailable."));
+            }
+            return new Promise(function (resolve, reject) {
+              var script = existing || document.createElement("script");
+              function handleLoad() {
+                script.dataset.codexLoaded = "true";
+                ready() ? resolve() : reject(new Error("Loading script did not initialize."));
+              }
+              function handleError() {
+                reject(new Error("Loading script request failed."));
+              }
+              script.addEventListener("load", handleLoad, { once: true });
+              script.addEventListener("error", handleError, { once: true });
+              if (!existing) {
+                script.id = id;
+                script.async = true;
+                script.src = resolveAsset(relativePath);
+                document.head.appendChild(script);
+              }
+            });
+          }
+
+          function startSpineMascots(manifest) {
+            if (!loadingSpine) {
+              return;
+            }
+            loadScriptOnce(
+              "codex-loading-spine-runtime",
+              (manifest && manifest.spineRuntime) || "spine-webgl.min.js",
+              function () { return !!(window.spine && window.spine.SpineCanvas); }
+            ).then(function () {
+              return loadScriptOnce(
+                "codex-loading-spine-loader",
+                (manifest && manifest.spineLoader) || "loading-spine.js",
+                function () { return typeof window.codexRefreshLoadingSpines === "function"; }
+              );
+            }).then(function () {
+              window.codexRefreshLoadingSpines();
+            }).catch(function () {
+              loadingSpine.classList.add("is-unavailable");
+            });
+          }
+
+          loadingCard.style.backgroundImage = 'url("' + resolveAsset("loading-card-pattern.webp") + '")';
+          setImageSource(loadingToken, "loading-token.webp");
+
+          var inheritedBackground = new URLSearchParams(window.location.search).get("loadingBg");
+          if (inheritedBackground) {
+            setBackground(inheritedBackground);
+          } else {
+            setBackground("backgrounds/Fairy_Guestroom2_night.webp");
+          }
+
+          fetch(resolveAsset("assets.json"), { cache: "force-cache" })
+            .then(function (response) {
+              if (!response.ok) {
+                throw new Error("Loading screen manifest request failed.");
+              }
+              return response.json();
+            })
+            .then(function (manifest) {
+              if (!inheritedBackground) setBackground(pickRandom(manifest && manifest.backgrounds));
+              startSpineMascots(manifest);
+            })
+            .catch(function () {
+              // The warm fallback remains visible while Unity continues loading normally.
+            });
+        }
+
+        function applyInitialLocalizedLoadingCopy() {
+          var locale = String(new URLSearchParams(window.location.search).get("locale") || "zh-CN").toLowerCase();
+          var copy = locale.indexOf("ko") === 0
+            ? ["\uD06C\uB808\uD398\uAC00 \uAD50\uB2E8\uC744 \uCCAD\uC18C\uD558\uACE0 \uC788\uC5B4\uC694", "\uB9AC\uC18C\uC2A4\uB97C \uBD88\uB7EC\uC624\uB294 \uC911\uC785\uB2C8\uB2E4"]
+            : locale.indexOf("ja") === 0
+              ? ["\u30AF\u30EC\u30FC\u30D7\u304C\u6559\u56E3\u3092\u6383\u9664\u3057\u3066\u3044\u307E\u3059", "\u30EA\u30BD\u30FC\u30B9\u3092\u8AAD\u307F\u8FBC\u3093\u3067\u3044\u307E\u3059"]
+              : locale.indexOf("en") === 0
+                ? ["Crepe is tidying up the Order", "Loading resources, please wait"]
+                : ["\u53EF\u4E3D\u997C\u6B63\u5728\u6253\u626B\u6559\u56E2", "\u8D44\u6E90\u52A0\u8F7D\u4E2D\uFF0C\u8BF7\u7A0D\u5019"];
+          var title = document.getElementById("codex-loading-title");
+          var subtitle = document.getElementById("codex-loading-subtitle");
+          if (title) title.textContent = copy[0];
+          if (subtitle) subtitle.textContent = copy[1];
+        }
+
+        applyInitialLocalizedLoadingCopy();
+        initializeLoadingVisuals();
+        function updateLoadingProgress(progress) {
+          var normalizedProgress = Math.max(latestLoadingProgress, Math.max(0, Math.min(1, Number(progress) || 0)));
+          latestLoadingProgress = normalizedProgress;
+          var percent = Math.round(normalizedProgress * 100);
+          var fill = document.getElementById("codex-loading-bar-fill");
+          var label = document.getElementById("codex-loading-percent");
+          if (fill) {
+            fill.style.transform = "scaleX(" + normalizedProgress + ")";
+          }
+          if (label) {
+            label.textContent = percent + "%";
+          }
+        }
+
+        function setLoadingState(message, progress, isError) {
+          var loadingScreen = document.getElementById("codex-loading-screen");
+          if (loadingScreen) {
+            loadingScreen.classList.remove("is-hidden");
+          }
+
+          updateLoadingProgress(progress);
+          var title = document.getElementById("codex-loading-title");
+          var subtitle = document.getElementById("codex-loading-subtitle");
+          if (title && message && isError) {
+            title.textContent = message;
+            title.style.color = "#ff9f7d";
+          }
+          if (subtitle && isError) {
+            var locale = String(new URLSearchParams(window.location.search).get("locale") || "zh-CN").toLowerCase();
+            subtitle.textContent = locale.indexOf("ko") === 0
+              ? "\uC774\uC804 \uBC88\uB4E4\uB85C \uB418\uB3CC\uC544\uAC11\uB2C8\uB2E4"
+              : locale.indexOf("ja") === 0
+                ? "\u4EE5\u524D\u306E\u30D0\u30F3\u30C9\u30EB\u306B\u623B\u3057\u307E\u3059"
+                : locale.indexOf("en") === 0
+                  ? "Falling back to the previous bundle"
+                  : "\u5373\u5c06\u56de\u9000\u5230\u65e7\u5305";
+          }
+        }
+
+        window.codexUnityUpdateLoadingProgress = updateLoadingProgress;
+        window.codexUnitySetLoadingState = setLoadingState;
+        window.codexUnityHideLoadingScreen = function () {
+          updateLoadingProgress(1);
+          if (window.parent && window.parent !== window) {
+            window.parent.postMessage({ type: "codex-unity-loading-screen-hidden" }, "*");
+          }
+          var loadingScreen = document.getElementById("codex-loading-screen");
+          var loadingSpine = document.getElementById("codex-loading-spine");
+          if (loadingSpine && window.codexStopLoadingSpine) {
+            window.codexStopLoadingSpine(loadingSpine);
+          }
+          if (!loadingScreen) {
+            return;
+          }
+
+          loadingScreen.classList.add("is-hidden");
+          setTimeout(function () {
+            if (loadingScreen && loadingScreen.parentNode) {
+              loadingScreen.parentNode.removeChild(loadingScreen);
+            }
+          }, 260);
+        };
+
+        setLoadingState("\u6b63\u5728\u51c6\u5907\u89d2\u8272\u9875\u9762", 0, false);
+
+        function notifyUnityBgmMuted(muted) {
+          latestBgmMuted = !!muted;
+          var instance = window.codexUnityInstance;
+          if (!instance || typeof instance.SendMessage !== "function") {
+            return;
+          }
+
+          try {
+            instance.SendMessage("WebGLBgmMute", "SetMutedFromBrowser", latestBgmMuted ? "1" : "0");
+          } catch (error) {
+            // Unity may still be loading; the parent resends this state on iframe load.
+          }
+        }
+
+        window.codexUnitySetBgmMuted = notifyUnityBgmMuted;
+        window.codexUnitySyncBgmMuted = function () {
+          notifyUnityBgmMuted(latestBgmMuted);
+        };
+
+        if (typeof config !== "undefined") {
+          config.matchWebGLToCanvasSize = true;
+        }
+
+        if (window.__codexUnityAudioUnlockInstalled) {
+          return;
+        }
+        window.__codexUnityAudioUnlockInstalled = true;
+
+        var audioContexts = [];
+
+        function rememberAudioContext(context) {
+          if (context && audioContexts.indexOf(context) < 0) {
+            audioContexts.push(context);
+          }
+        }
+
+        function patchAudioContext(constructorName) {
+          var NativeAudioContext = window[constructorName];
+          if (typeof NativeAudioContext !== "function" || NativeAudioContext.__codexPatched) {
+            return;
+          }
+
+          function PatchedAudioContext() {
+            var args = Array.prototype.slice.call(arguments);
+            var context = Reflect.construct(NativeAudioContext, args, PatchedAudioContext);
+            rememberAudioContext(context);
+            return context;
+          }
+
+          PatchedAudioContext.prototype = NativeAudioContext.prototype;
+          Object.setPrototypeOf(PatchedAudioContext, NativeAudioContext);
+          PatchedAudioContext.__codexPatched = true;
+          window[constructorName] = PatchedAudioContext;
+        }
+
+        function rememberUnityModuleAudioContexts() {
+          var instance = window.codexUnityInstance;
+          var module = instance && instance.Module;
+          [
+            module && module.audioContext,
+            module && module.webAudioContext,
+            module && module.WEBAudio && module.WEBAudio.audioContext,
+            module && module.SDL2 && module.SDL2.audioContext
+          ].forEach(rememberAudioContext);
+        }
+
+        function resumeAudioContext(context) {
+          if (!context || typeof context.resume !== "function") {
+            return;
+          }
+
+          if (context.state === "suspended") {
+            context.resume().catch(function () {});
+          }
+        }
+
+        function notifyUnityAudioUnlocker() {
+          var instance = window.codexUnityInstance;
+          if (!instance || typeof instance.SendMessage !== "function") {
+            return;
+          }
+
+          try {
+            instance.SendMessage("WebGLAudioUnlock", "UnlockFromBrowser");
+          } catch (error) {
+            // Unity may still be loading; the parent retries this request.
+          }
+        }
+
+        window.codexUnityAudioUnlock = function () {
+          rememberUnityModuleAudioContexts();
+          audioContexts.forEach(resumeAudioContext);
+          notifyUnityAudioUnlocker();
+        };
+
+        patchAudioContext("AudioContext");
+        patchAudioContext("webkitAudioContext");
+
+        ["pointerdown", "touchend", "keydown"].forEach(function (eventName) {
+          window.addEventListener(eventName, window.codexUnityAudioUnlock, { passive: true });
+        });
+
+        window.addEventListener("message", function (event) {
+          var data = event.data || {};
+          if (data.type === "codex-unity-unlock-audio") {
+            window.codexUnityAudioUnlock();
+          }
+          if (data.type === "codex-unity-set-bgm-muted") {
+            notifyUnityBgmMuted(!!data.muted);
+          }
+        });
+      })();
+    </script>
+  </body>
+</html>

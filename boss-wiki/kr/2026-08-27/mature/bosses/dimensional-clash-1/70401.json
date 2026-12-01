@@ -1654,7 +1654,7 @@
     "battleTimeline": [
       {
         "atSeconds": 20,
-        "condition": "登场20秒后首次可用，此后重复准备，每轮准备20秒；50%和20%血量特动启动时重新计时。其他动作可能延后出招。",
+        "condition": "登场20秒后首次可用，之后会重复，间隔至少20秒。50%或20%血量特动开始时，这招重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "20秒特动",
@@ -1942,7 +1942,8 @@
             }
           }
         ],
-        "playerResult": "普通攻击累计3次后，下一次改为强化踩踏：275%伤害，1次。"
+        "playerResult": "普通攻击累计3次后，下一次改为强化踩踏：275%伤害，1次。",
+        "playerResponse": "把减伤或护盾留给强化踩踏，落脚前补好血量。"
       },
       {
         "id": "curburus-sp",
@@ -2202,7 +2203,8 @@
             }
           }
         ],
-        "playerResult": "SP满200时发动9次连续打击，每次造成13.75%和125%两段伤害，合计1248.75%。125%伤害段命中时附加6秒沉默。"
+        "playerResult": "SP满200时发动9次连续打击，每次造成13.75%和125%两段伤害，合计1248.75%。125%伤害段命中时附加6秒沉默。",
+        "playerResponse": "SP会沉默6秒，治疗和防护尽量在沉默前开好。"
       },
       {
         "id": "curburus-time-20",
@@ -2211,7 +2213,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "登场20秒后首次可用，此后重复准备，每轮准备20秒；50%和20%血量特动启动时重新计时。其他动作可能延后出招。",
+          "summary": "登场20秒后首次可用，之后会重复，间隔至少20秒。50%或20%血量特动开始时，这招重新计时。",
           "firstTriggerTimeSeconds": 20,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": 5,
@@ -2323,7 +2325,7 @@
             }
           }
         ],
-        "playerResult": "登场20秒后可发动，造成3段伤害，每段24.75%，合计74.25%。50%和20%血量特动开始时会重置它的计时，不能当作固定每5秒释放。"
+        "playerResult": "最早登场20秒后发动，连续3段，每段24.75%，合计74.25%。50%或20%血量特动开始时，这招会重新计时。"
       },
       {
         "id": "curburus-hp-50-stomp",
@@ -2661,7 +2663,7 @@
         "effects": [],
         "confirmedTotalMultiplier": null,
         "hitCount": null,
-        "playerResult": "先踩踏一轮，再接第二轮，每次命中造成70%伤害。生命降至50%时首次发动，之后仍会再次使用；两轮共有16次伤害判定，不是每名使徒都会全部吃到。",
+        "playerResult": "连续踩踏两轮，每次命中造成70%伤害。生命降至50%时首次发动，之后会重复；两轮共16次攻击，每名使徒的受击次数取决于踩踏范围。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
         "sortOrder": 40,
@@ -2672,7 +2674,8 @@
             "timerCycleSeconds": 50,
             "repeatMode": "preparation-loop"
           }
-        ]
+        ],
+        "playerResponse": "压到50%血量前补足队伍生命。踩踏会连续进行两轮，减伤和治疗要覆盖后续攻击。"
       }
     ],
     "mechanisms": [
@@ -2701,9 +2704,9 @@
           }
         ],
         "guideTriggerSummary": "登场满25秒后，生命降至20%时发动吞食；从这次吞食开始计时，最早40秒后可再次使用，之后还会重复，其他招式可能使出招延后。",
-        "summary": "先吸入目标，持续约5秒，再吞下并吐出；这是同一套连续动作，不会吞下后等待40秒才吐出。",
+        "summary": "先吸入约5秒，每次命中造成25%伤害；随后吞下造成200%伤害，再吐出造成250%伤害。吸入期间的总命中次数不固定。",
         "playerResponse": "吸入开始前稳住队伍血量，吞下和吐出还会各造成一次伤害，不要在吸入结束后就停止治疗。",
-        "caution": "持续吸入每轮造成4次25%伤害；整个吸入过程的总次数暂不标注。吞下造成200%伤害，吐出再造成250%伤害。",
+        "caution": "吸入会循环进行，每轮4次、每次25%；吞下造成200%，吐出再造成250%伤害。吸入的总命中次数不固定。",
         "actionSequence": [
           {
             "order": 1,
@@ -2911,7 +2914,7 @@
             "type": "吞食",
             "name": "吞入",
             "description": "吞下目标。",
-            "target": "被吞目标",
+            "target": "被吞食技能命中的我方使徒",
             "probabilityPercent": 100,
             "durationSeconds": null,
             "value": null,
@@ -2922,7 +2925,7 @@
             "effectKind": "mechanism-result",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
-            "targetRole": "unknown",
+            "targetRole": "team",
             "skillId": "curburus-devour",
             "skillType": "mechanism"
           },
@@ -2930,7 +2933,7 @@
             "type": "释放",
             "name": "吐出",
             "description": "将被吞目标吐出。",
-            "target": "被吞目标",
+            "target": "被吞入的我方使徒",
             "probabilityPercent": 100,
             "durationSeconds": null,
             "value": null,
@@ -2941,7 +2944,7 @@
             "effectKind": "mechanism-result",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
-            "targetRole": "unknown",
+            "targetRole": "team",
             "skillId": "curburus-devour",
             "skillType": "mechanism"
           }
@@ -2971,10 +2974,10 @@
     ],
     "units": [],
     "playerAdvice": [
-      "平时按“3次普攻后接强化”准备承伤：普攻每次合计150%，强化275%。",
+      "每3次普攻后接一次强化攻击：普攻每次合计150%，强化攻击275%。",
       "SP命中会附带6秒沉默。阵容需要能承受这段技能受限期，不要只关注伤害倍率。",
-      "50%和20%血量特动都有登场至少25秒的条件；血量提前达到阈值，不代表当场发动。",
-      "踩踏是先一段、再一段，不是二选一。个人受击次数看区域覆盖，不能把16个事件当成必吃16次。",
+      "50%和20%血量特动都要等登场满25秒才可发动，提前压到对应血量也不会立即出招。",
+      "踩踏会连续进行两轮，共16次攻击；每名使徒实际受到几次伤害，取决于踩踏范围，不一定吃满16次。",
       "吞食收尾仍有200%的吞入和250%的吐出伤害；循环结束后也要继续留意血量。"
     ],
     "unresolved": [],

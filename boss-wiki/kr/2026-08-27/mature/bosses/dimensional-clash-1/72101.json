@@ -3255,20 +3255,20 @@
     ],
     "battleTimeline": [
       {
-        "atSeconds": 25,
-        "condition": "开战至少25秒后，生命降至10%时发动。",
+        "atSeconds": null,
+        "condition": "登场满25秒、生命降至10%后进入连续投掷。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
-        "event": "血量特动：二连随机效果",
+        "event": "血量特动：连续投掷",
         "category": "hp-trigger",
         "targetType": "attack",
         "targetId": "lil1li-72101-low-hp",
-        "timeOrigin": null,
-        "earliestAvailabilitySeconds": null
+        "timeOrigin": "battle-start",
+        "earliestAvailabilitySeconds": 25
       },
       {
         "atSeconds": 25,
-        "condition": "登场25秒后可首次喷火，之后仍会重复使用；每轮间隔以25秒为基准，等待出招时暂停计时，其他动作可能使喷火延后。",
+        "condition": "登场25秒后就要留意喷火。之后还会重复，两次至少间隔25秒。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "定时喷火",
@@ -3647,11 +3647,11 @@
       {
         "id": "lil1li-72101-low-hp",
         "category": "hp-trigger",
-        "title": "血量特动：二连随机效果",
+        "title": "血量特动：连续投掷",
         "phase": "全阶段",
         "trigger": {
           "type": "生命值",
-          "summary": "开战至少25秒后，生命降至10%时发动。",
+          "summary": "登场满25秒、生命降至10%后进入连续投掷。",
           "firstTriggerTimeSeconds": 25,
           "firstEligibleTimeSeconds": 25,
           "repeatIntervalSeconds": null,
@@ -3791,7 +3791,7 @@
         "previewOptions": [
           {
             "id": "lil1li-72101-low-hp-complete",
-            "label": "完整血量特动",
+            "label": "起手＋单轮投掷",
             "sequenceDurationsSeconds": [
               1.4000000953674316,
               0.6000000238418579
@@ -3857,19 +3857,19 @@
           }
         ],
         "damageSummary": {
-          "display": "连续触发2次，每次随机选一种效果，可以重复。",
+          "display": "循环投掷，每轮独立抽取2次道具，可以重复。",
           "perHit": [],
           "hitCount": null,
           "confirmedTotalMultiplier": null,
-          "scope": "two-independent-random-rolls",
-          "branchRule": "每次只触发一种效果，两次结果可能相同。"
+          "scope": "looped-independent-random-rolls",
+          "branchRule": "每次只用一种道具，同一轮可以连续抽到相同道具。"
         },
         "effects": [
           {
             "type": "随机恢复",
             "name": "恢复分支",
-            "description": "每次抽取有10%概率按目标最大HP恢复200%。",
-            "target": "随机效果选中的目标",
+            "description": "每次抽取有10%概率出现恢复道具，为命中的我方使徒提供相当于其最大生命值200%的基础治疗量。",
+            "target": "被治疗道具命中的我方使徒",
             "probabilityPercent": 10,
             "durationSeconds": null,
             "value": 200,
@@ -3880,7 +3880,7 @@
             "effectKind": "instant",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
-            "targetRole": "unknown",
+            "targetRole": "team",
             "skillId": "lil1li-72101-low-hp",
             "skillType": "attack"
           }
@@ -3912,7 +3912,7 @@
               "multiplierPercent": 120
             },
             {
-              "label": "按目标最大HP恢复200%",
+              "label": "治疗命中的使徒：最大生命值200%",
               "probabilityPercent": 10,
               "resultType": "recovery",
               "targetMaxHpPercent": 200
@@ -3927,11 +3927,12 @@
         },
         "confirmedTotalMultiplier": null,
         "hitCount": null,
-        "playerResult": null,
+        "playerResult": "进入连续投掷状态，每轮独立抽取2次道具，可以重复。攻击道具造成伤害，恢复道具治疗命中的我方使徒；整段投掷没有固定总倍率。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
         "sortOrder": 30,
-        "sequenceSummary": "先做起手动作，再连续触发两次随机攻击或恢复；两次结果独立，可以相同。"
+        "sequenceSummary": "起手后循环投掷，每轮独立抽取两次攻击或恢复道具，可以抽到相同道具。",
+        "playerResponse": "先补足生命再压到10%，并预留爆发尽快收尾。连续投掷会反复进行，治疗需要持续覆盖。"
       },
       {
         "id": "lil1li-72101-time25",
@@ -3940,7 +3941,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "定时",
-          "summary": "登场25秒后可首次喷火，之后仍会重复使用；每轮间隔以25秒为基准，等待出招时暂停计时，其他动作可能使喷火延后。",
+          "summary": "登场25秒后就要留意喷火。之后还会重复，两次至少间隔25秒。",
           "firstTriggerTimeSeconds": 25,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": 25,
@@ -4063,7 +4064,7 @@
     "mechanisms": [],
     "units": [],
     "playerAdvice": [
-      "登场25秒后留意定时喷火。生命降至10%且登场已满25秒时，会连续触发两次随机效果，可能攻击，也可能恢复。"
+      "登场25秒后留意定时喷火。生命降至10%且登场满25秒后，会进入连续投掷，每轮随机抽取两次道具。压低血量前备好治疗和爆发。"
     ],
     "unresolved": [
       "SP有2%不启动新动作；此时先前已经发出的攻击是否继续造成伤害、后续如何收招尚不明确。"

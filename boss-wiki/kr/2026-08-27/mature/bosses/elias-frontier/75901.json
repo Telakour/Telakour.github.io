@@ -1754,7 +1754,7 @@
       },
       {
         "atSeconds": 16,
-        "condition": "开战16秒后首次可用，之后会再次使用；实际出招会因当前动作而延后。",
+        "condition": "开战16秒后首次可用，之后会再次使用；实际出招会因当前动作而延后。只延长正在冷却的高年级技能，已就绪的技能不受影响。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "高年级技能干扰",
@@ -1766,7 +1766,7 @@
       },
       {
         "atSeconds": 25,
-        "condition": "开战25秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
+        "condition": "开战25秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
         "repeatIntervalSeconds": null,
         "phase": "全阶段",
         "event": "连续炮击",
@@ -1790,7 +1790,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "开战10秒后开始补充无人机，之后重复准备；每次最多补1架，最多同时3架。击破不会立刻补机。",
+        "condition": "血条耗尽前，开战10秒后可首次补充无人机，之后会重复；每次最多补1架，场上最多3架。击破后不会立即补机。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "后置无人机：过载与击破奖励",
@@ -1802,7 +1802,7 @@
       },
       {
         "atSeconds": 45,
-        "condition": "开战45秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。球出现后10秒内击破，可让Boss倒地10秒。",
+        "condition": "开战45秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。球出现后10秒内击破，可让Boss倒地10秒。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "能量球：限时击破",
@@ -1814,7 +1814,7 @@
       },
       {
         "atSeconds": 50,
-        "condition": "开战50秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。减伤持续25秒。",
+        "condition": "开战50秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。减伤持续25秒。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "防护：减伤30%",
@@ -1826,7 +1826,7 @@
       },
       {
         "atSeconds": 60,
-        "condition": "开战60秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。每次召唤10台无人机。",
+        "condition": "开战60秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。每次召唤10台无人机。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "时间停止无人机",
@@ -1859,6 +1859,16 @@
         "targetId": "exr41-five-bar-field",
         "timeOrigin": null,
         "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "condition": "第13、14关的6条血全部打空后进入。",
+        "repeatIntervalSeconds": null,
+        "phase": "血条耗尽后",
+        "event": "血条耗尽后的木桩阶段",
+        "category": "hp-trigger",
+        "targetType": "mechanism",
+        "targetId": "exr41-target-dummy"
       },
       {
         "atSeconds": null,
@@ -2400,7 +2410,8 @@
             "label": "应对",
             "summary": "不要只靠可被移除的护盾承受这招；提前准备减伤。"
           }
-        ]
+        ],
+        "playerResponse": "这招会先移除可被移除的护盾，提前准备减伤。强化版的破坏不会自然消失，层数高时及时净化。"
       },
       {
         "id": "exr41-sp",
@@ -2846,7 +2857,8 @@
             ],
             "evidenceStatus": "已核对"
           }
-        ]
+        ],
+        "playerResponse": "这招会先移除可被移除的护盾，提前准备减伤。强化版的破坏不会自然消失，层数高时及时净化。"
       },
       {
         "id": "exr41-time-16",
@@ -2923,7 +2935,7 @@
               {
                 "timeSeconds": 2.666667,
                 "type": "effect",
-                "label": "高年级技能冷却+10秒"
+                "label": "延长冷却中的高年级技能"
               }
             ],
             "runtimeReferences": {
@@ -2959,8 +2971,8 @@
           {
             "type": "冷却增加",
             "name": "高年级技能延迟",
-            "description": "所有使徒的高年级技能冷却增加10秒。",
-            "target": "我方全队",
+            "description": "使正在冷却的高年级技能最多延后10秒；已就绪的技能不受影响。",
+            "target": "高年级技能正在冷却的使徒",
             "probabilityPercent": 100,
             "durationSeconds": null,
             "value": 10,
@@ -2975,10 +2987,11 @@
             "skillType": "attack"
           }
         ],
-        "playerResult": "轮到本招时造成1750%×1，并让所有使徒的高年级技能冷却增加10秒。",
+        "playerResult": "回旋斩造成1750%伤害（1次），同时使我方正在冷却的高年级技能最多延后10秒；已就绪的技能不受影响。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 40
+        "sortOrder": 40,
+        "playerResponse": "可将已就绪的高年级技能留到这招结束后使用，避免刚进入冷却就被延长；同时准备减伤承受回旋斩。"
       },
       {
         "id": "exr41-time-25",
@@ -2987,7 +3000,7 @@
         "phase": "全阶段",
         "trigger": {
           "type": "计时",
-          "summary": "开战25秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
+          "summary": "开战25秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
           "firstTriggerTimeSeconds": 25,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -3189,7 +3202,8 @@
         "playerResult": "Boss先造成300%伤害，再连续炮击5次、每次400%，自身合计2300%。连续炮击时，仍在场的后置无人机会一同使用强化射击：每架造成100%伤害，命中有30%概率附加5秒灼烧。无人机伤害按各自属性计算，不计入Boss倍率。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 30
+        "sortOrder": 30,
+        "playerResponse": "连续炮击前先处理高层破坏，并提前开启减伤、护盾或治疗；后置无人机仍在场时还会协同射击。"
       },
       {
         "id": "exr41-time-28",
@@ -3423,7 +3437,7 @@
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
         "sortOrder": 50,
-        "playerResponse": "尽早集中火力打破护盾，争取在炮击触发前完成收招；不要把护盾自然消失当作成功打断。",
+        "playerResponse": "Boss的护盾不能直接移除，要用伤害打破。尽早集火，在炮击前打断蓄力；护盾自然消失不算成功。来不及打破时，提前准备减伤和治疗，别只靠护盾硬接。",
         "detailNotes": [
           {
             "label": "应对",
@@ -3499,7 +3513,7 @@
         "effects": [
           {
             "type": "灼烧",
-            "name": "持续灼烧",
+            "name": "灼烧",
             "description": "每2秒的场地攻击命中后附加灼烧5秒；灼烧期间每秒受到一次30%倍率的持续伤害。",
             "target": "被该招命中的使徒",
             "probabilityPercent": 100,
@@ -3569,13 +3583,44 @@
         ]
       },
       {
+        "id": "exr41-target-dummy",
+        "category": "phase-form",
+        "title": "血条耗尽后的木桩阶段",
+        "triggers": [
+          {
+            "type": "血量阶段",
+            "summary": "第13、14关的6条血全部打空后进入。",
+            "firstTriggerTimeSeconds": null,
+            "repeatIntervalSeconds": null,
+            "hpThresholdRaw": null,
+            "hpLine": 0,
+            "approxTotalHpPercent": null
+          }
+        ],
+        "guideTriggerSummary": "第13、14关的6条血全部打空后进入。",
+        "summary": "莉纽阿停手后，已开启的场地陨石仍每2秒落一轮。被砸中的使徒受到250%倍率伤害，并灼烧5秒，期间每秒受到30%倍率伤害。",
+        "playerResponse": "刷分时继续维持治疗和防护，用范围技兼顾莉纽阿和后置无人机。",
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "detailNotes": [
+          {
+            "label": "木桩阶段的后置无人机",
+            "summary": "每20秒尝试补1架后置无人机，场上最多3架。无人机继续普通射击，每发50%倍率。"
+          }
+        ]
+      },
+      {
         "id": "exr41-energy-challenge",
         "category": "summon",
         "title": "能量球：限时击破",
         "triggers": [
           {
             "type": "计时",
-            "summary": "开战45秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
+            "summary": "开战45秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
             "firstTriggerTimeSeconds": 45,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -3592,10 +3637,10 @@
             "repeatMode": "preparation-loop"
           }
         ],
-        "guideTriggerSummary": "开战45秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
-        "summary": "召唤1个有独立生命条的能量球。出现后10秒内击破，可让Boss倒地；超时则会反击全队，随后能量球退场。",
-        "playerResponse": "球出现后优先集火，在10秒内击破；成功后利用Boss倒地的10秒集中输出。若未能击破，提前准备全队治疗和防护。",
-        "caution": "10秒从球实际出现时开始，不是从开战45秒开始。球的持续攻击与Boss超时反击分开计算；灼烧的后续伤害不包含在这里标出的反击倍率中。",
+        "guideTriggerSummary": "开战45秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
+        "summary": "召唤1个有独立生命条的能量球。出现后10秒内击破，Boss倒地10秒；超时则由Boss引爆，对范围内的使徒造成伤害、眩晕和灼烧。",
+        "playerResponse": "出球就集火，10秒内打破后趁Boss倒地输出。来不及打破时，先开防护、补好血；超时后球会无敌3秒。",
+        "caution": "限时10秒从能量球出现时开始算。球的持续攻击、超时爆炸和灼烧分别造成伤害，能否命中还取决于使徒位置。",
         "actionSequence": [
           {
             "order": 1,
@@ -3719,8 +3764,8 @@
               {
                 "type": "眩晕",
                 "name": "眩晕",
-                "description": "全队眩晕10秒。",
-                "target": "我方全队",
+                "description": "命中的使徒眩晕10秒。",
+                "target": "反击范围内命中的使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 10,
                 "value": null,
@@ -3744,8 +3789,8 @@
               {
                 "type": "灼烧",
                 "name": "灼烧",
-                "description": "超时反击附加灼烧5秒；灼烧期间每秒受到一次30%倍率的持续伤害。",
-                "target": "我方全队",
+                "description": "反击命中时附加灼烧5秒；灼烧期间每秒受到一次30%倍率的持续伤害。",
+                "target": "反击范围内命中的使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 5,
                 "value": null,
@@ -3791,9 +3836,34 @@
                 "skillId": "exr41-energy-challenge",
                 "skillType": "mechanism",
                 "formLabel": "超时未击破：3750%反击＋眩晕10秒"
+              },
+              {
+                "type": "免疫",
+                "name": "无敌",
+                "description": "超时后，能量球获得3秒无敌。",
+                "target": "能量球",
+                "probabilityPercent": 100,
+                "durationSeconds": 3,
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "effectKind": "status",
+                "statusKey": "kr:174",
+                "iconUrl": null,
+                "iconState": "no-independent-icon",
+                "nature": "buff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "summon",
+                "skillId": "exr41-energy-challenge",
+                "skillType": "mechanism",
+                "statusUid": "174",
+                "statusNameKey": null,
+                "formLabel": "超时未击破：3750%反击＋眩晕10秒"
               }
             ],
-            "condition": "能量球出现后10秒仍未击破：Boss蓄力后反击全队。",
+            "condition": "能量球出现后10秒仍未击破：Boss蓄力后引爆能量球，攻击范围内的使徒。",
             "previewOptions": [
               {
                 "id": "exr41-energy-challenge-failure",
@@ -3872,8 +3942,8 @@
           {
             "type": "眩晕",
             "name": "眩晕",
-            "description": "全队眩晕10秒。",
-            "target": "我方全队",
+            "description": "命中的使徒眩晕10秒。",
+            "target": "反击范围内命中的使徒",
             "probabilityPercent": 100,
             "durationSeconds": 10,
             "value": null,
@@ -3896,8 +3966,8 @@
           {
             "type": "灼烧",
             "name": "灼烧",
-            "description": "超时反击附加灼烧5秒；灼烧期间每秒受到一次30%倍率的持续伤害。",
-            "target": "我方全队",
+            "description": "反击命中时附加灼烧5秒；灼烧期间每秒受到一次30%倍率的持续伤害。",
+            "target": "反击范围内命中的使徒",
             "probabilityPercent": 100,
             "durationSeconds": 5,
             "value": null,
@@ -3941,6 +4011,30 @@
             "targetRole": "summon",
             "skillId": "exr41-energy-challenge",
             "skillType": "mechanism"
+          },
+          {
+            "type": "免疫",
+            "name": "无敌",
+            "description": "超时后，能量球获得3秒无敌。",
+            "target": "能量球",
+            "probabilityPercent": 100,
+            "durationSeconds": 3,
+            "value": null,
+            "valueUnit": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusKey": "kr:174",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "summon",
+            "skillId": "exr41-energy-challenge",
+            "skillType": "mechanism",
+            "statusUid": "174",
+            "statusNameKey": null
           }
         ],
         "units": [
@@ -3967,10 +4061,11 @@
               "battleEndDeath": true,
               "immuneStatusEffect": false,
               "skillOwner": "Self",
-              "summary": "有独立生命条；10秒内击破可使Boss倒地10秒，超时则引发Boss反击并退场。",
+              "summary": "有独立生命条；10秒内击破使Boss倒地10秒。超时后获得3秒无敌，随后由Boss引爆退场。",
               "fixedLifetimeSeconds": null,
               "deathAction": "Die",
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "出现后10秒内击破，可让Boss倒地10秒；超时后进入无敌，随后被Boss引爆退场。"
             },
             "runtimeReferences": {},
             "count": 1,
@@ -3978,7 +4073,7 @@
             "encounterRole": "Boss召唤物",
             "trigger": {
               "type": "计时",
-              "summary": "开战45秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。球出现后有10秒击破时间。",
+              "summary": "开战45秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。球出现后有10秒击破时间。",
               "firstTriggerTimeSeconds": 45,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4132,6 +4227,12 @@
               ]
             }
           }
+        ],
+        "detailNotes": [
+          {
+            "label": "球的攻击",
+            "summary": "能量球每3秒攻击一次，每次50%伤害，并附加5秒灼烧。球的伤害使用自身属性，Boss的超时反击另算。"
+          }
         ]
       },
       {
@@ -4147,7 +4248,7 @@
           },
           {
             "type": "计时",
-            "summary": "开战10秒后开始补充无人机，之后重复准备；每次最多补1架，最多同时3架。击破不会立刻补机。",
+            "summary": "血条耗尽前，开战10秒后可首次补充无人机，之后会重复；每次最多补1架，场上最多3架。击破后不会立即补机。",
             "firstTriggerTimeSeconds": null,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -4162,10 +4263,10 @@
             "runtimeReferences": {}
           }
         ],
-        "guideTriggerSummary": "开战10秒后开始补充无人机，之后重复准备；每次最多补1架，最多同时3架。击破不会立刻补机。",
+        "guideTriggerSummary": "血条耗尽前，开战10秒后可首次补充无人机，之后会重复；每次最多补1架，场上最多3架。击破后不会立即补机。",
         "summary": "后置无人机提供过载；击破无人机既能削血，也能积累缠绕时间，创造输出机会。",
         "playerResponse": "优先击破无人机：每架都能削减Boss生命，第三架还会带来大幅易伤窗口；届时使用刚重置冷却的高年级技能集中输出。",
-        "caution": "10秒是准备间隔，不保证每隔10秒出现一架；其他动作或状态阻挡时会延后，异常取消后的恢复时间仍未确认。",
+        "caution": "补机最快间隔10秒，可能被其他动作或状态推迟。召唤若被异常取消，何时恢复仍不清楚。",
         "actionSequence": [
           {
             "order": 1,
@@ -4350,7 +4451,8 @@
               "fixedLifetimeSeconds": null,
               "deathAction": "Die",
               "evidenceStatus": "已核对",
-              "refillSummary": "最多3架，每次补充1架；补机请求被取出后，下一轮恢复累计10秒，不另等召唤动画。3架存活时不增加；击破不会立刻补机，实际出现还受当前动作和状态限制。"
+              "refillSummary": "最多3架，每次补充1架；补机请求被取出后，下一轮恢复累计10秒，不另等召唤动画。3架存活时不增加；击破不会立刻补机，实际出现还受当前动作和状态限制。",
+              "playerSummary": "击破使Boss损失最大生命值的13%，并增加1层缠绕时间。若此时还剩至少2架同类无人机，补机计时会重新开始，不会立刻补机。"
             },
             "runtimeReferences": {},
             "count": 1,
@@ -4515,7 +4617,7 @@
           },
           {
             "label": "过载强化",
-            "summary": "达到3层时，强化攻击和SP切换为强化版本；过载还会加快连续炮击、能量球、防护、时间停止无人机的后续准备。"
+            "summary": "过载达到3层时，强化攻击和SP变为过载版本；过载还会让连续炮击、能量球、防护和时间停止无人机更频繁。"
           },
           {
             "label": "击破1架",
@@ -4538,15 +4640,15 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "开战50秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
+            "summary": "开战50秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
             "firstTriggerTimeSeconds": 50,
             "repeatIntervalSeconds": null,
             "timerCycleSeconds": 50,
             "repeatMode": "preparation-loop"
           }
         ],
-        "guideTriggerSummary": "开战50秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
-        "summary": "Boss获得30%减伤，持续25秒。",
+        "guideTriggerSummary": "开战50秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
+        "summary": "防护持续25秒，物理、魔法承伤加成各−30%，与其他增减伤一起计算。",
         "playerResponse": "尽量把爆发留到减伤结束后。",
         "caution": null,
         "actionSequence": [
@@ -4562,12 +4664,12 @@
           {
             "type": "受到伤害降低",
             "name": "减伤",
-            "description": "Boss受到的伤害降低30%，持续25秒。",
+            "description": "防护持续25秒，物理、魔法承伤加成各−30%，与其他增减伤一起计算。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": 25,
-            "value": 30,
-            "valueUnit": "percent",
+            "value": -30,
+            "valueUnit": "damage-received-modifier-percent",
             "parameterPending": false,
             "evidenceStatus": "已核对",
             "effectKind": "status",
@@ -4581,7 +4683,12 @@
             "sourceLabel": "Boss",
             "targetRole": "boss",
             "skillId": "exr41-protection",
-            "skillType": "mechanism"
+            "skillType": "mechanism",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -30,
+              "magicPercent": -30,
+              "standaloneFinalDamageMultiplier": false
+            }
           }
         ],
         "units": [],
@@ -4595,7 +4702,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "开战60秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
+            "summary": "开战60秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
             "firstTriggerTimeSeconds": 60,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -4612,10 +4719,10 @@
             "repeatMode": "preparation-loop"
           }
         ],
-        "guideTriggerSummary": "开战60秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。",
+        "guideTriggerSummary": "开战60秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。",
         "summary": "依次召唤10台无人机。每台攻击一次，命中造成50%物理伤害，并使目标停止行动3秒，随后自毁。",
         "playerResponse": "保护被无人机锁定的使徒；可预留免控、护盾或减伤。",
-        "caution": "每台无人机各攻击一次；个人实际受击次数按命中情况计算，不能把10台的伤害合并为每人固定承受的伤害。",
+        "caution": "10台无人机各攻击一次，各使徒受到的伤害取决于被几台命中。",
         "actionSequence": [
           {
             "order": 1,
@@ -4688,7 +4795,8 @@
               "summary": "完成一次时间停止攻击后自毁。",
               "fixedLifetimeSeconds": null,
               "deathAction": "自毁",
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "发动一次时间停止攻击后自毁，不会留场连续攻击。"
             },
             "runtimeReferences": {},
             "count": 10,
@@ -4696,7 +4804,7 @@
             "encounterRole": "Boss召唤物",
             "trigger": {
               "type": "计时",
-              "summary": "开战60秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。每次召唤10台，攻击后自毁。",
+              "summary": "开战60秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。每次召唤10台，攻击后自毁。",
               "firstTriggerTimeSeconds": 60,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4836,10 +4944,11 @@
           "battleEndDeath": true,
           "immuneStatusEffect": false,
           "skillOwner": "Self",
-          "summary": "有独立生命条；10秒内击破可使Boss倒地10秒，超时则引发Boss反击并退场。",
+          "summary": "有独立生命条；10秒内击破使Boss倒地10秒。超时后获得3秒无敌，随后由Boss引爆退场。",
           "fixedLifetimeSeconds": null,
           "deathAction": "Die",
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "出现后10秒内击破，可让Boss倒地10秒；超时后进入无敌，随后被Boss引爆退场。"
         },
         "runtimeReferences": {},
         "count": 1,
@@ -4847,7 +4956,7 @@
         "encounterRole": "Boss召唤物",
         "trigger": {
           "type": "计时",
-          "summary": "开战45秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。球出现后有10秒击破时间。",
+          "summary": "开战45秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。球出现后有10秒击破时间。",
           "firstTriggerTimeSeconds": 45,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -4971,7 +5080,8 @@
           "fixedLifetimeSeconds": null,
           "deathAction": "Die",
           "evidenceStatus": "已核对",
-          "refillSummary": "最多3架，每次补充1架；补机请求被取出后，下一轮恢复累计10秒，不另等召唤动画。3架存活时不增加；击破不会立刻补机，实际出现还受当前动作和状态限制。"
+          "refillSummary": "最多3架，每次补充1架；补机请求被取出后，下一轮恢复累计10秒，不另等召唤动画。3架存活时不增加；击破不会立刻补机，实际出现还受当前动作和状态限制。",
+          "playerSummary": "击破使Boss损失最大生命值的13%，并增加1层缠绕时间。若此时还剩至少2架同类无人机，补机计时会重新开始，不会立刻补机。"
         },
         "runtimeReferences": {},
         "count": 1,
@@ -5146,7 +5256,8 @@
           "summary": "完成一次时间停止攻击后自毁。",
           "fixedLifetimeSeconds": null,
           "deathAction": "自毁",
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "发动一次时间停止攻击后自毁，不会留场连续攻击。"
         },
         "runtimeReferences": {},
         "count": 10,
@@ -5154,7 +5265,7 @@
         "encounterRole": "Boss召唤物",
         "trigger": {
           "type": "计时",
-          "summary": "开战60秒后首次可用，之后会再次使用；过载会加快后续准备，实际出招会因当前动作而延后。每次召唤10台，攻击后自毁。",
+          "summary": "开战60秒后可首次使用，之后会重复；过载会缩短等待时间，正在出其他招时会延后。每次召唤10台，攻击后自毁。",
           "firstTriggerTimeSeconds": 60,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -5258,7 +5369,8 @@
       "进入最后一条血时播放阶段演出，之后反复施加灼烧，提前准备持续治疗和防护。",
       "球出现后立刻集火，击破后利用Boss倒地的10秒集中输出。来不及击破时，提前准备减伤和免控。",
       "优先击破后置无人机；累计3层缠绕时间后，趁Boss无法行动且易伤时，用刚重置冷却的高年级技能集中输出。",
-      "时间停止无人机首次在60秒后可用，此后会重复；保护被锁定的使徒，每个人的实际受击次数不固定。"
+      "时间停止无人机首次在60秒后可用，此后会重复；保护被锁定的使徒，每个人的实际受击次数不固定。",
+      "强化版的破坏不会随时间自行消失。层数高时及时净化，并为连续炮击和回旋斩预留减伤、治疗。"
     ],
     "unresolved": [
       "后置无人机补机受到状态阻挡或动作被打断时，实际登场时间尚不明确。"
@@ -5290,6 +5402,11 @@
       {
         "type": "mechanism",
         "id": "exr41-five-bar-field",
+        "category": "hp-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "exr41-target-dummy",
         "category": "hp-trigger"
       },
       {

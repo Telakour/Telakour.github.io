@@ -3138,7 +3138,7 @@
           {
             "type": "持续伤害",
             "name": "中毒",
-            "description": "施加中毒5秒：每秒受到一次15%倍率的持续伤害。",
+            "description": "施加中毒5秒：每秒受到一次15%倍率的持续伤害，同时攻击力降低30%。",
             "target": "命中的使徒",
             "probabilityPercent": 100,
             "durationSeconds": 5,
@@ -3166,32 +3166,15 @@
             "sourceLabel": "Boss",
             "targetRole": "team",
             "skillId": "hatsnail-161304-sp",
-            "skillType": "attack"
-          },
-          {
-            "type": "减益",
-            "name": "攻击力降低",
-            "description": "中毒期间攻击力降低30%，持续5秒。",
-            "target": "命中的使徒",
-            "probabilityPercent": 100,
-            "durationSeconds": 5,
-            "value": 30,
-            "valueUnit": "percent-reduction",
-            "stacking": null,
-            "parameterPending": false,
-            "evidenceStatus": "已核对",
-            "effectKind": "status",
-            "statusKey": "kr:58",
-            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_4.png",
-            "iconState": "bound",
-            "nature": "debuff",
-            "sourceRole": "boss",
-            "sourceLabel": "Boss",
-            "targetRole": "team",
-            "skillId": "hatsnail-161304-sp",
             "skillType": "attack",
-            "statusUid": "58",
-            "statusNameKey": "StateName_Poison"
+            "linkedModifiers": [
+              {
+                "statusUid": "58",
+                "name": "攻击力降低",
+                "value": 30,
+                "valueUnit": "percent-reduction"
+              }
+            ]
           }
         ],
         "confirmedTotalMultiplier": {
@@ -3199,7 +3182,7 @@
           "max": 300
         },
         "hitCount": 1,
-        "playerResult": "命中1次，造成300%魔法伤害，并必定附加5秒中毒；中毒每秒造成15%基础伤害，同时使目标攻击力降低30%。中毒伤害受伤害修正影响，不是最大生命值伤害。",
+        "playerResult": "命中造成1次300%魔法伤害，附加5秒中毒。中毒每秒造成15%基础伤害，期间目标攻击力降低30%；实际中毒伤害还受增减伤影响。",
         "evidenceStatus": "部分待确认",
         "runtimeReferences": {},
         "sortOrder": 30

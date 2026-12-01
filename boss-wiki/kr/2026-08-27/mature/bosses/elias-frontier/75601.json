@@ -1790,7 +1790,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+        "condition": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
         "repeatIntervalSeconds": null,
         "phase": "第二形态",
         "event": "莉莉助战：喷火2次",
@@ -1802,7 +1802,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+        "condition": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
         "repeatIntervalSeconds": null,
         "phase": "第二形态",
         "event": "刻耳柏洛斯助战：连击",
@@ -1814,7 +1814,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "进入任一形态20秒后首次可用；技能冷却10秒，实际释放受当前动作和状态影响",
+        "condition": "每次进入形态后，最早20秒使用。之后重复，间隔至少20秒，技能本身冷却10秒；变身后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "第一/第二形态",
         "event": "周期攻速强化",
@@ -1826,7 +1826,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "受击挑战成功后开始30秒准备，轮到该动作时召出供应兵；恢复挑战流程时停止这组计时，变身后按当前状态重新准备，并非固定每30秒召出。",
+        "condition": "受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
         "repeatIntervalSeconds": null,
         "phase": "第一/第二形态",
         "event": "供应兵",
@@ -1838,7 +1838,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "同一形态内会重复出车。进入形态后先准备30秒；到点后等待出招，等待期间暂停计时，开始出招后继续下一轮30秒准备。变身后重新计时，并非准点每30秒出车。",
+        "condition": "每次进入形态后，最早30秒出现卡车，之后还会重复。两次至少间隔30秒，从卡车开始出招时算起；变身后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "第一/第二形态",
         "event": "裂隙爆发/卡车",
@@ -1850,7 +1850,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+        "condition": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "第一形态",
         "event": "战斗兵：第一形态",
@@ -1862,7 +1862,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+        "condition": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "第二形态",
         "event": "战斗兵：第二形态",
@@ -1874,7 +1874,7 @@
       },
       {
         "atSeconds": 60,
-        "condition": "进入第一形态满60秒后可首次发动；技能冷却25秒，之后仍可再次使用，实际出招受当前动作和状态影响",
+        "condition": "进入第一形态满60秒后首次可用；后续仍按60秒计时条件准备，另受25秒技能冷却及当前动作限制。",
         "repeatIntervalSeconds": null,
         "phase": "第一形态",
         "event": "受击计数与状态切换",
@@ -1886,7 +1886,7 @@
       },
       {
         "atSeconds": 75,
-        "condition": "进入第二形态满75秒后可首次发动；技能冷却25秒，之后仍可再次使用，实际出招受当前动作和状态影响",
+        "condition": "进入第二形态满75秒后首次可用；后续仍按75秒计时条件准备，另受25秒技能冷却及当前动作限制。",
         "repeatIntervalSeconds": null,
         "phase": "第二形态",
         "event": "受击计数与状态切换",
@@ -1898,7 +1898,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "剩余3条血、当前血条满血时触发（本关共6条血，约为总HP 50%）",
+        "condition": "剩余3条血、当前血条满血时触发",
         "repeatIntervalSeconds": null,
         "phase": "第一形态→第二形态",
         "event": "变身特动",
@@ -1935,7 +1935,7 @@
       {
         "id": "transform",
         "name": "变身",
-        "activationCondition": "剩余3条血、当前血条满血时触发（约总HP 50%）",
+        "activationCondition": "剩余3条血、当前血条满血时触发",
         "attackIds": [
           "hp-trigger-transform-7560115"
         ],
@@ -2763,7 +2763,8 @@
         "hitCount": null,
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 20
+        "sortOrder": 20,
+        "playerResponse": "SP命中会眩晕4秒，治疗和防护提前开。"
       },
       {
         "id": "hp-trigger-transform-7560115",
@@ -2772,14 +2773,14 @@
         "phase": "第一形态→第二形态",
         "trigger": {
           "type": "血条阶段",
-          "summary": "剩余3条血、当前血条满血时触发（本关共6条血，约为总HP 50%）",
+          "summary": "剩余3条血、当前血条满血时触发",
           "firstTriggerTimeSeconds": null,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
           "hpThresholdRaw": null,
           "hpThresholdPercent": null,
           "hpLine": 3,
-          "approxTotalHpPercent": 50,
+          "approxTotalHpPercent": null,
           "stackThreshold": null,
           "spMaxValues": [],
           "spRecoveryValues": [],
@@ -2882,7 +2883,7 @@
           {
             "type": "强化",
             "name": "攻击速度提升",
-            "description": "进入第二形态后攻击速度提升。",
+            "description": "进入第二形态后，攻击速度提高50%。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": 999,
@@ -2907,7 +2908,7 @@
           {
             "type": "强化",
             "name": "造成伤害提升",
-            "description": "进入第二形态后造成伤害提升。",
+            "description": "进入第二形态后，造成伤害提高25%。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": 999,
@@ -2930,14 +2931,14 @@
             "statusNameKey": null
           },
           {
-            "type": "强化",
-            "name": "受到伤害降低",
-            "description": "进入第二形态后受到的伤害降低。",
+            "type": "受到伤害增加",
+            "name": "受到伤害增加",
+            "description": "变身后，受到的物理、魔法伤害增加50%，与其他增减伤合并计算。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": 999,
             "value": 50,
-            "valueUnit": "percent",
+            "valueUnit": "damage-received-modifier-percent",
             "stacking": null,
             "parameterPending": false,
             "evidenceStatus": "已核对",
@@ -2945,7 +2946,7 @@
             "statusKey": "kr:152",
             "iconUrl": null,
             "iconState": "no-independent-icon",
-            "nature": "buff",
+            "nature": "debuff",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
             "targetRole": "boss",
@@ -2963,7 +2964,7 @@
           {
             "atSeconds": 1.733333,
             "latestAtSeconds": 1.833333,
-            "summary": "发光后获得攻击速度+50%、造成伤害+25%、受到伤害降低50%。"
+            "summary": "发光后，攻击速度+50%、造成伤害+25%，同时受到伤害增加50%。"
           },
           {
             "atSeconds": 4.533334,
@@ -2978,7 +2979,8 @@
         "playerResult": "变身动作结束后进入第二形态，之后使用第二形态攻击组。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
-        "sortOrder": 30
+        "sortOrder": 30,
+        "playerResponse": "变身演出期间先保留爆发技能，等Boss恢复可受伤后再集中输出。第二形态攻速和伤害更高，提前补好队伍血量。"
       }
     ],
     "mechanisms": [
@@ -2989,7 +2991,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "进入第一形态满60秒后可首次发动；技能冷却25秒，之后仍可再次使用，实际出招受当前动作和状态影响",
+            "summary": "进入第一形态满60秒后首次可用；后续仍按60秒计时条件准备，另受25秒技能冷却及当前动作限制。",
             "firstTriggerTimeSeconds": 60,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": 25,
@@ -3023,7 +3025,7 @@
           },
           {
             "type": "计时",
-            "summary": "进入第二形态满75秒后可首次发动；技能冷却25秒，之后仍可再次使用，实际出招受当前动作和状态影响",
+            "summary": "进入第二形态满75秒后首次可用；后续仍按75秒计时条件准备，另受25秒技能冷却及当前动作限制。",
             "firstTriggerTimeSeconds": 75,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": 25,
@@ -3043,7 +3045,7 @@
         "guideTriggerSummary": "两种形态分别计时；首次出招时间与挑战要求见下方。",
         "summary": "挑战期间Boss大幅减伤：第一形态最长30秒，第二形态最长40秒；达标或超时解除，达标后进入易伤状态。普通物理、魔法伤害在减伤计算中保留至少25%的基础伤害，实际扣血仍受护盾等影响。",
         "playerResponse": "使用多段攻击或提高攻速，尽快达到命中次数；成功后趁易伤集中输出。",
-        "caution": "挑战成功后趁易伤集中输出；Boss之后的解除动作会清除自身施加的挑战易伤，不能按永久叠加安排爆发。解除动作的具体触发时间暂未确认。",
+        "caution": "第一形态的供应兵送到盾牌后，会清除挑战易伤。第二形态何时清除、最多能叠加多少次，尚未确定。",
         "actionSequence": [
           {
             "order": 1,
@@ -3426,12 +3428,12 @@
           {
             "type": "受到伤害降低",
             "name": "减伤保护",
-            "description": "挑战期间大幅减伤，最长30秒；达标或超时解除。普通物理、魔法伤害在减伤计算中的下限为基础伤害的25%，护盾、免疫和后续伤害修正仍会影响实际扣血。",
+            "description": "挑战期间受到的物理、魔法伤害修正−1000%，达标或超时解除，最长30秒。与其他增减伤合并计算后，普通物理、魔法伤害至少保留基础伤害的25%；实际扣血仍受护盾等影响。",
             "target": "Boss自身",
             "probabilityPercent": null,
             "durationSeconds": 30,
-            "value": null,
-            "valueUnit": null,
+            "value": -1000,
+            "valueUnit": "damage-received-modifier-percent",
             "stacking": null,
             "parameterPending": false,
             "evidenceStatus": "已核对",
@@ -3447,7 +3449,12 @@
             "sourceLabel": "Boss",
             "targetRole": "boss",
             "skillId": "crayon-1",
-            "skillType": "mechanism"
+            "skillType": "mechanism",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -1000,
+              "magicPercent": -1000,
+              "standaloneFinalDamageMultiplier": false
+            }
           },
           {
             "type": "调用内部自定义技能",
@@ -3495,12 +3502,12 @@
           {
             "type": "受到伤害降低",
             "name": "减伤保护",
-            "description": "挑战期间大幅减伤，最长40秒；达标或超时解除。普通物理、魔法伤害在减伤计算中的下限为基础伤害的25%，护盾、免疫和后续伤害修正仍会影响实际扣血。",
+            "description": "挑战期间受到的物理、魔法伤害修正−1000%，达标或超时解除，最长40秒。与其他增减伤合并计算后，普通物理、魔法伤害至少保留基础伤害的25%；实际扣血仍受护盾等影响。",
             "target": "Boss自身",
             "probabilityPercent": null,
             "durationSeconds": 40,
-            "value": null,
-            "valueUnit": null,
+            "value": -1000,
+            "valueUnit": "damage-received-modifier-percent",
             "stacking": null,
             "parameterPending": false,
             "evidenceStatus": "已核对",
@@ -3516,17 +3523,22 @@
             "sourceLabel": "Boss",
             "targetRole": "boss",
             "skillId": "crayon-1",
-            "skillType": "mechanism"
+            "skillType": "mechanism",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -1000,
+              "magicPercent": -1000,
+              "standaloneFinalDamageMultiplier": false
+            }
           },
           {
             "type": "受到伤害变化",
-            "name": "受到伤害提高（说明名）",
-            "description": "挑战成功后，Boss受到的物理、魔法伤害修正各提高125%，与其他增减伤一起计算。有效期间可追加；Boss自身的解除动作会清除这项技能施加的易伤。",
+            "name": "受到伤害提高",
+            "description": "挑战成功后，Boss的物理、魔法承伤加成各+125%，与其他增减伤一起计算。效果持续期间可再次施加；Boss的解除动作会清除这招施加的易伤。",
             "target": "Boss自身",
             "value": 125,
             "valueUnit": "damage-received-modifier-percent",
             "durationSeconds": null,
-            "stacking": "已有易伤仍生效时可追加，各份分别计时；Boss自身的解除动作可以清除，不能视为永久叠加。",
+            "stacking": "易伤未结束时可以继续叠加，每次单独计时；Boss也会通过自身动作清除易伤。",
             "parameterPending": true,
             "evidenceStatus": "部分待确认",
             "runtimeReferences": {},
@@ -3626,24 +3638,24 @@
           },
           {
             "label": "再次发动",
-            "summary": "技能冷却25秒；冷却结束后仍需等待当前动作和状态允许，不保证固定每25秒出招。"
+            "summary": "第一形态按60秒、第二形态按75秒计时条件再次准备；另有25秒技能冷却，实际出手可能延后。"
           }
         ],
         "outcomes": [
           {
             "id": "success",
             "label": "挑战成功",
-            "condition": "限时内达到对应形态的命中次数：解除Boss本次减伤保护，Boss获得易伤。",
+            "condition": "规定时间内打够次数，Boss的本次减伤结束，并进入易伤。",
             "effects": [
               {
                 "type": "受到伤害变化",
-                "name": "受到伤害提高（说明名）",
-                "description": "挑战成功后，Boss受到的物理、魔法伤害修正各提高125%，与其他增减伤一起计算。有效期间可追加；Boss自身的解除动作会清除这项技能施加的易伤。",
+                "name": "受到伤害提高",
+                "description": "挑战成功后，Boss的物理、魔法承伤加成各+125%，与其他增减伤一起计算。效果持续期间可再次施加；Boss的解除动作会清除这招施加的易伤。",
                 "target": "Boss自身",
                 "value": 125,
                 "valueUnit": "damage-received-modifier-percent",
                 "durationSeconds": null,
-                "stacking": "已有易伤仍生效时可追加，各份分别计时；Boss自身的解除动作可以清除，不能视为永久叠加。",
+                "stacking": "易伤未结束时可以继续叠加，每次单独计时；Boss也会通过自身动作清除易伤。",
                 "parameterPending": true,
                 "evidenceStatus": "部分待确认",
                 "runtimeReferences": {},
@@ -3705,7 +3717,7 @@
           {
             "id": "failure",
             "label": "挑战超时",
-            "condition": "限时内未达标：结束本次减伤保护，不追加挑战成功的易伤。已有易伤由Boss自身的解除动作清除，不把超时和解除动作当成同一时点。",
+            "condition": "挑战超时只会结束本次减伤，不新增易伤。已有易伤由Boss的专门动作清除，不能据此判断会在超时那一刻消失。",
             "effects": [],
             "previewOptions": [
               {
@@ -3865,7 +3877,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "受击挑战成功后开始30秒准备，轮到该动作时召出供应兵；恢复挑战流程时停止这组计时，变身后按当前状态重新准备，并非固定每30秒召出。",
+            "summary": "受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
             "firstTriggerTimeSeconds": 30,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -3885,7 +3897,7 @@
           },
           {
             "type": "计时",
-            "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+            "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
             "firstTriggerTimeSeconds": 45,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -3905,7 +3917,7 @@
           },
           {
             "type": "计时",
-            "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+            "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
             "firstTriggerTimeSeconds": 25,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -3924,9 +3936,9 @@
             "repeatMode": "preparation-loop"
           }
         ],
-        "guideTriggerSummary": "供应兵：受击挑战成功后启用30秒准备，恢复挑战流程时停止这组计时；变身后按当前状态重新准备。战斗兵：第一形态45秒、第二形态25秒重复准备，等待出招会延后登场。",
-        "summary": "第一形态召1名供应兵、2名战士、2名盾兵、2名弓兵；第二形态为1/2/3/3。三类战斗兵普通攻击350%，特殊攻击1750%，均命中1次；供应兵不造成伤害。",
-        "playerResponse": "优先处理供应兵可改变Boss状态处理时机；战斗兵数量在第二形态增加。",
+        "guideTriggerSummary": "供应兵在挑战成功后才开始倒数30秒；Boss恢复挑战时停止倒数。战斗兵会反复召唤，第一形态间隔至少45秒，第二形态至少25秒。变身后重新计时，供应兵仍须满足挑战条件。",
+        "summary": "第一形态召唤1名供应兵、2名战士、2名盾兵、2名弓兵；第二形态则是1名供应兵、2名战士、3名盾兵、3名弓兵。战士、盾兵、弓兵的普攻均为350%，特殊攻击1750%，各攻击1次；供应兵不造成伤害。",
+        "playerResponse": "第一形态优先击倒供应兵，阻止送盾，尽量保留挑战成功后的输出机会。",
         "caution": null,
         "actionSequence": [
           {
@@ -3977,17 +3989,18 @@
             "spineActionSuffix": "None",
             "officialTable": "MonsterInfo",
             "lifecycle": {
-              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
-              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+              "exitCondition": "发起送盾、生命归零，或战斗结束",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
             },
             "runtimeReferences": {},
             "count": 1,
             "phase": "P1",
             "trigger": {
               "type": "计时",
-              "summary": "第一形态：受击挑战成功后开始30秒准备，轮到该动作时召出供应兵；恢复挑战流程时停止这组计时，变身后按当前状态重新准备，并非固定每30秒召出。",
+              "summary": "第一形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
               "firstTriggerTimeSeconds": 30,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4007,7 +4020,7 @@
             "prescribedSkillSequence": [],
             "skills": [
               {
-                "name": "일반공격",
+                "name": "普通攻击",
                 "trigger": {
                   "cooldownSeconds": null,
                   "firstTriggerSeconds": null
@@ -4030,7 +4043,7 @@
                 "runtimeReferences": {}
               },
               {
-                "name": "官方未提供技能名",
+                "name": "送盾",
                 "trigger": {
                   "cooldownSeconds": null,
                   "firstTriggerSeconds": null
@@ -4089,14 +4102,15 @@
               "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
               "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
             },
             "runtimeReferences": {},
             "count": 2,
             "phase": "P1",
             "trigger": {
               "type": "计时",
-              "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+              "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
               "firstTriggerTimeSeconds": 45,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4185,14 +4199,15 @@
               "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
               "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
             },
             "runtimeReferences": {},
             "count": 2,
             "phase": "P1",
             "trigger": {
               "type": "计时",
-              "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+              "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
               "firstTriggerTimeSeconds": 45,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4281,14 +4296,15 @@
               "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
               "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
             },
             "runtimeReferences": {},
             "count": 2,
             "phase": "P1",
             "trigger": {
               "type": "计时",
-              "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+              "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
               "firstTriggerTimeSeconds": 45,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4374,17 +4390,18 @@
             "spineActionSuffix": "None",
             "officialTable": "MonsterInfo",
             "lifecycle": {
-              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
-              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+              "exitCondition": "发起送盾、生命归零，或战斗结束",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
             },
             "runtimeReferences": {},
             "count": 1,
             "phase": "P2",
             "trigger": {
               "type": "计时",
-              "summary": "第二形态：受击挑战成功后开始30秒准备，轮到该动作时召出供应兵；恢复挑战流程时停止这组计时，变身后按当前状态重新准备，并非固定每30秒召出。",
+              "summary": "第二形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
               "firstTriggerTimeSeconds": 30,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4404,7 +4421,7 @@
             "prescribedSkillSequence": [],
             "skills": [
               {
-                "name": "일반공격",
+                "name": "普通攻击",
                 "trigger": {
                   "cooldownSeconds": null,
                   "firstTriggerSeconds": null
@@ -4427,7 +4444,7 @@
                 "runtimeReferences": {}
               },
               {
-                "name": "官方未提供技能名",
+                "name": "送盾",
                 "trigger": {
                   "cooldownSeconds": null,
                   "firstTriggerSeconds": null
@@ -4486,14 +4503,15 @@
               "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
               "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
             },
             "runtimeReferences": {},
             "count": 2,
             "phase": "P2",
             "trigger": {
               "type": "计时",
-              "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+              "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
               "firstTriggerTimeSeconds": 25,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4582,14 +4600,15 @@
               "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
               "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
             },
             "runtimeReferences": {},
             "count": 3,
             "phase": "P2",
             "trigger": {
               "type": "计时",
-              "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+              "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
               "firstTriggerTimeSeconds": 25,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4678,14 +4697,15 @@
               "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
               "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
             },
             "runtimeReferences": {},
             "count": 3,
             "phase": "P2",
             "trigger": {
               "type": "计时",
-              "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+              "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
               "firstTriggerTimeSeconds": 25,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -4755,7 +4775,13 @@
           }
         ],
         "evidenceStatus": "已核对",
-        "runtimeReferences": {}
+        "runtimeReferences": {},
+        "detailNotes": [
+          {
+            "label": "送盾",
+            "summary": "第一形态：供应兵送盾时自行退场，Boss随后在接盾动作中清除受击挑战带来的易伤。"
+          }
+        ]
       },
       {
         "id": "crayon-3",
@@ -4764,7 +4790,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "进入任一形态20秒后首次可用；技能冷却10秒，实际释放受当前动作和状态影响",
+            "summary": "每次进入形态后，最早20秒使用。之后重复，间隔至少20秒，技能本身冷却10秒；变身后重新计时。",
             "firstTriggerTimeSeconds": 20,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": 10,
@@ -4778,11 +4804,13 @@
             "evidenceStatus": "已核对",
             "runtimeReferences": {},
             "phase": "第一/第二形态",
-            "timeOrigin": "current-phase-registration"
+            "timeOrigin": "current-phase-registration",
+            "timerCycleSeconds": 20,
+            "repeatMode": "preparation-loop"
           }
         ],
-        "guideTriggerSummary": "进入任一形态20秒后首次可用；技能冷却10秒，实际释放受当前动作和状态影响",
-        "summary": "每次固定强化自己：攻击速度提升100%，持续20秒。不随机选择恢复或伤害增益。",
+        "guideTriggerSummary": "每次进入形态后，最早20秒使用。之后重复，间隔至少20秒，技能本身冷却10秒；变身后重新计时。",
+        "summary": "Boss攻击速度提高100%，持续20秒。这招只加攻速。",
         "playerResponse": null,
         "caution": null,
         "actionSequence": [
@@ -5042,7 +5070,7 @@
           }
         ],
         "guideTriggerSummary": "常驻机制；物理、魔法直接命中分别累计。",
-        "summary": "每累计受到27次物理或魔法直接命中，分别判定一次红裂隙或蓝裂隙。",
+        "summary": "物理和魔法直接命中分别累计，每满27次触发对应颜色的裂隙效果。",
         "playerResponse": "想积累一种颜色的裂隙时，尽量集中对应伤害类型；另一种类型凑满27次直接命中会先抵消已有裂隙。",
         "caution": null,
         "actionSequence": [
@@ -5095,7 +5123,7 @@
         "effects": [
           {
             "type": "造成伤害提升",
-            "name": "蜡笔勇士常驻增伤（说明名）",
+            "name": "使用蜡笔的勇者",
             "description": "开战时，Boss的物理、魔法伤害修正增加75%，不能普通驱散。同来源、同数值再次施加会替换旧效果，不反复叠加75%；提前解除和重新生效的条件待确认。",
             "target": "Boss自身",
             "probabilityPercent": null,
@@ -5105,7 +5133,7 @@
             "stacking": "同来源、同数值的重复效果替换匹配旧效果，不按每次再加75%计算。",
             "parameterPending": false,
             "evidenceStatus": "部分待确认",
-            "durationLabel": "长期配置；实际解除时机尚未确认",
+            "durationLabel": "结束时间尚未确定",
             "runtimeReferences": {},
             "removalSummary": "普通驱散无法清除；自然到期或机制强制解除仍可使其消失。",
             "effectKind": "status",
@@ -5159,7 +5187,7 @@
             "type": "移除自身状态",
             "name": "抵消相反颜色裂隙",
             "description": "只移除Boss自身1层相反颜色裂隙，不移除队伍状态，也不同时新增本色。",
-            "target": "以官方技能目标字段为准",
+            "target": "Boss自身",
             "probabilityPercent": null,
             "durationSeconds": null,
             "value": null,
@@ -5171,7 +5199,7 @@
             "effectKind": "instant",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
-            "targetRole": "unknown",
+            "targetRole": "boss",
             "skillId": "crayon-4",
             "skillType": "mechanism"
           },
@@ -5260,7 +5288,7 @@
           },
           {
             "label": "两色抵消",
-            "summary": "判定时若已有相反颜色，先抵消其1层，本次不新增裂隙；没有相反颜色时才增加1层本色裂隙。"
+            "summary": "触发裂隙时，若Boss已有另一种颜色，先抵消那种颜色1层，本次不增加新裂隙；否则增加1层对应颜色。"
           }
         ]
       },
@@ -5271,7 +5299,7 @@
         "triggers": [
           {
             "type": "计时",
-            "summary": "同一形态内会重复出车。进入形态后先准备30秒；到点后等待出招，等待期间暂停计时，开始出招后继续下一轮30秒准备。变身后重新计时，并非准点每30秒出车。",
+            "summary": "每次进入形态后，最早30秒出现卡车，之后还会重复。两次至少间隔30秒，从卡车开始出招时算起；变身后重新计时。",
             "firstTriggerTimeSeconds": 30,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -5290,10 +5318,10 @@
             "timerCycleSeconds": 30
           }
         ],
-        "guideTriggerSummary": "同一形态内会重复出车。进入形态后先准备30秒；到点后等待出招，等待期间暂停计时，开始出招后继续下一轮30秒准备。变身后重新计时，并非准点每30秒出车。",
+        "guideTriggerSummary": "每次进入形态后，最早30秒出现卡车，之后还会重复。两次至少间隔30秒，从卡车开始出招时算起；变身后重新计时。",
         "summary": "卡车撞击2次，每次2000%；另按红、蓝裂隙中较高的层数造成生命值伤害，随后清除两种裂隙。",
-        "playerResponse": "留意红、蓝裂隙层数；层数越高，这次生命值伤害越大。提前维持队伍血量，别把没有裂隙当作卡车不造成伤害。",
-        "caution": "4000%攻击倍率与最大HP动态伤害分开结算，不能相加；四种外观动作也不能合并命中次数。",
+        "playerResponse": "卡车出现前先补好血量。裂隙层数越高，额外的生命值伤害越高；即使没有裂隙，也要承受撞击伤害。",
+        "caution": "卡车撞击的总倍率为4000%，裂隙另按最大生命值造成伤害。四种外观是不同演出，不是四次攻击。",
         "actionSequence": [
           {
             "order": null,
@@ -5634,7 +5662,7 @@
           {
             "type": "裂隙清除",
             "name": "清除红蓝裂隙",
-            "description": "裂隙伤害结算后移除Boss自身的红、蓝裂隙；没有裂隙时跳过。",
+            "description": "裂隙伤害发生后，清除Boss身上的红、蓝裂隙；没有裂隙时不造成这部分伤害。",
             "target": "Boss自身",
             "value": null,
             "durationSeconds": null,
@@ -5771,7 +5799,7 @@
             "summary": "两次各2000%，合计4000%；没有裂隙时仍会造成这部分伤害。"
           },
           {
-            "label": "结算之后",
+            "label": "攻击结束后",
             "summary": "移除Boss身上的红、蓝裂隙。"
           }
         ]
@@ -5855,7 +5883,7 @@
           },
           {
             "type": "计时",
-            "summary": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+            "summary": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
             "firstTriggerTimeSeconds": 20,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -5873,7 +5901,7 @@
           },
           {
             "type": "计时",
-            "summary": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+            "summary": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
             "firstTriggerTimeSeconds": 20,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -5890,9 +5918,9 @@
             "timeOrigin": "phase-registration"
           }
         ],
-        "guideTriggerSummary": "第一形态：开战至少20、40、60、80秒后依次可召出助战，各组只触发一次。第二形态：变身后20秒开始可召出莉莉和刻耳柏洛斯，此后各自重复准备20秒，轮到对应助战时登场，并非每20秒准时出现。",
-        "summary": "临时召出莉莉或刻耳柏洛斯，随登场时机和形态使用不同的招式顺序；具体见下方各次登场。完成规定出招并等待倒地状态结束后离场，不是每次都使用单位的全部招式。",
-        "playerResponse": null,
+        "guideTriggerSummary": "第一形态：四组助战最早在开战20、40、60、80秒各登场一次，不会重复。第二形态：变身20秒后可召出莉莉和刻耳柏洛斯，两者各自重复召唤，间隔至少20秒。",
+        "summary": "临时召出莉莉或刻耳柏洛斯，按本次登场的招式顺序攻击，倒地结束后离场。每次登场的招式不同，见下方说明。",
+        "playerResponse": "第一形态首次召出的刻耳柏洛斯会先普攻，再用沉默攻击，命中后沉默16秒。它出招前先补血，并开启持续治疗或防护。",
         "caution": "没有固定的存活时间；若中途被移出战场，后续演出也会跳过。",
         "actionSequence": [
           {
@@ -5939,7 +5967,8 @@
               ],
               "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
             },
             "runtimeReferences": {},
             "count": 1,
@@ -6284,7 +6313,8 @@
               ],
               "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
             },
             "runtimeReferences": {},
             "count": 1,
@@ -6809,7 +6839,8 @@
               ],
               "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
             },
             "runtimeReferences": {},
             "count": 1,
@@ -7152,7 +7183,8 @@
               ],
               "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
             },
             "runtimeReferences": {},
             "count": 1,
@@ -7677,14 +7709,15 @@
               ],
               "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
             },
             "runtimeReferences": {},
             "count": 1,
             "phase": "P2",
             "trigger": {
               "type": "计时",
-              "summary": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+              "summary": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
               "firstTriggerTimeSeconds": 20,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -8021,14 +8054,15 @@
               ],
               "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
               "fixedLifetimeSeconds": null,
-              "evidenceStatus": "已核对"
+              "evidenceStatus": "已核对",
+              "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
             },
             "runtimeReferences": {},
             "count": 1,
             "phase": "P2",
             "trigger": {
               "type": "计时",
-              "summary": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+              "summary": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
               "firstTriggerTimeSeconds": 20,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -8540,17 +8574,18 @@
         "spineActionSuffix": "None",
         "officialTable": "MonsterInfo",
         "lifecycle": {
-          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
-          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+          "exitCondition": "发起送盾、生命归零，或战斗结束",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
         },
         "runtimeReferences": {},
         "count": 1,
         "phase": "P1",
         "trigger": {
           "type": "计时",
-          "summary": "第一形态：受击挑战成功后开始30秒准备，轮到该动作时召出供应兵；恢复挑战流程时停止这组计时，变身后按当前状态重新准备，并非固定每30秒召出。",
+          "summary": "第一形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
           "firstTriggerTimeSeconds": 30,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -8570,7 +8605,7 @@
         "prescribedSkillSequence": [],
         "skills": [
           {
-            "name": "일반공격",
+            "name": "普通攻击",
             "trigger": {
               "cooldownSeconds": null,
               "firstTriggerSeconds": null
@@ -8593,7 +8628,7 @@
             "runtimeReferences": {}
           },
           {
-            "name": "官方未提供技能名",
+            "name": "送盾",
             "trigger": {
               "cooldownSeconds": null,
               "firstTriggerSeconds": null
@@ -8652,14 +8687,15 @@
           "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
           "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
         },
         "runtimeReferences": {},
         "count": 2,
         "phase": "P1",
         "trigger": {
           "type": "计时",
-          "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+          "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
           "firstTriggerTimeSeconds": 45,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -8748,14 +8784,15 @@
           "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
           "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
         },
         "runtimeReferences": {},
         "count": 2,
         "phase": "P1",
         "trigger": {
           "type": "计时",
-          "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+          "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
           "firstTriggerTimeSeconds": 45,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -8844,14 +8881,15 @@
           "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
           "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
         },
         "runtimeReferences": {},
         "count": 2,
         "phase": "P1",
         "trigger": {
           "type": "计时",
-          "summary": "进入第一形态后45秒开始可用，此后在该形态内重复准备，每轮45秒；等待召唤时暂停计时，变身后重新计时。",
+          "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
           "firstTriggerTimeSeconds": 45,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -8937,17 +8975,18 @@
         "spineActionSuffix": "None",
         "officialTable": "MonsterInfo",
         "lifecycle": {
-          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
-          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+          "exitCondition": "发起送盾、生命归零，或战斗结束",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
         },
         "runtimeReferences": {},
         "count": 1,
         "phase": "P2",
         "trigger": {
           "type": "计时",
-          "summary": "第二形态：受击挑战成功后开始30秒准备，轮到该动作时召出供应兵；恢复挑战流程时停止这组计时，变身后按当前状态重新准备，并非固定每30秒召出。",
+          "summary": "第二形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
           "firstTriggerTimeSeconds": 30,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -8967,7 +9006,7 @@
         "prescribedSkillSequence": [],
         "skills": [
           {
-            "name": "일반공격",
+            "name": "普通攻击",
             "trigger": {
               "cooldownSeconds": null,
               "firstTriggerSeconds": null
@@ -8990,7 +9029,7 @@
             "runtimeReferences": {}
           },
           {
-            "name": "官方未提供技能名",
+            "name": "送盾",
             "trigger": {
               "cooldownSeconds": null,
               "firstTriggerSeconds": null
@@ -9049,14 +9088,15 @@
           "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
           "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
         },
         "runtimeReferences": {},
         "count": 2,
         "phase": "P2",
         "trigger": {
           "type": "计时",
-          "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+          "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
           "firstTriggerTimeSeconds": 25,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -9145,14 +9185,15 @@
           "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
           "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
         },
         "runtimeReferences": {},
         "count": 3,
         "phase": "P2",
         "trigger": {
           "type": "计时",
-          "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+          "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
           "firstTriggerTimeSeconds": 25,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -9241,14 +9282,15 @@
           "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
           "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
         },
         "runtimeReferences": {},
         "count": 3,
         "phase": "P2",
         "trigger": {
           "type": "计时",
-          "summary": "进入第二形态后25秒开始可用，此后在该形态内重复准备，每轮25秒；等待召唤时暂停计时，变身后重新计时。",
+          "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
           "firstTriggerTimeSeconds": 25,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -9345,7 +9387,8 @@
           ],
           "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
         },
         "runtimeReferences": {},
         "count": 1,
@@ -9690,7 +9733,8 @@
           ],
           "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
         },
         "runtimeReferences": {},
         "count": 1,
@@ -10215,7 +10259,8 @@
           ],
           "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
         },
         "runtimeReferences": {},
         "count": 1,
@@ -10558,7 +10603,8 @@
           ],
           "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
         },
         "runtimeReferences": {},
         "count": 1,
@@ -11083,14 +11129,15 @@
           ],
           "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
         },
         "runtimeReferences": {},
         "count": 1,
         "phase": "P2",
         "trigger": {
           "type": "计时",
-          "summary": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+          "summary": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
           "firstTriggerTimeSeconds": 20,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11427,14 +11474,15 @@
           ],
           "interrupted": "中途失效时跳过剩余演出，直接注销并回收",
           "fixedLifetimeSeconds": null,
-          "evidenceStatus": "已核对"
+          "evidenceStatus": "已核对",
+          "playerSummary": "按本次的出招顺序攻击，倒地结束后离场。"
         },
         "runtimeReferences": {},
         "count": 1,
         "phase": "P2",
         "trigger": {
           "type": "计时",
-          "summary": "变身后20秒开始可用，此后重复准备；每轮准备20秒，轮到助战时登场。",
+          "summary": "变身20秒后可首次召出助战，之后反复召唤，间隔至少20秒。",
           "firstTriggerTimeSeconds": 20,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11924,13 +11972,14 @@
       }
     ],
     "playerAdvice": [
-      "优先处理供应兵可改变Boss状态处理时机；战斗兵数量在第二形态增加。",
-      "尽量统一队伍伤害类型，避免红蓝裂隙互相抵消。"
+      "第一形态优先击倒供应兵，防止送盾清除Boss易伤；第二形态要应对更多战斗兵。",
+      "尽量统一队伍伤害类型，避免红蓝裂隙互相抵消。",
+      "变身演出期间先保留爆发技能，等Boss恢复可受伤后再集中输出。第二形态攻速和伤害更高，提前补好队伍血量。"
     ],
     "unresolved": [
       "常驻增伤是否还会提前结束，以及结束后能否重新启用，尚不明确。",
       "受击挑战另有一项效果暂不明确。",
-      "受击挑战的易伤可被Boss解除；解除动作何时触发、实战最多能叠多少层尚不明确。"
+      "第一形态已确认由供应兵送盾触发易伤清除；第二形态的清除时机及实战最多叠加层数仍待核实。"
     ],
     "presentationRules": {
       "rawEntryCount": 44,

@@ -10192,7 +10192,7 @@
     "battleTimeline": [
       {
         "atSeconds": null,
-        "condition": "进入常态或涅槃后准备18秒，此后在该形态内重复准备，每轮18秒；切换形态时重新计时。等待出招时暂停计时，当前形态决定动作。",
+        "condition": "常态和涅槃都会使用，动作各不相同。进入当前形态18秒后首次可用，之后重复，间隔至少18秒；切换形态后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "按当前状态",
         "event": "18秒震击",
@@ -10204,7 +10204,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "进入常态或涅槃后准备26秒，此后在该形态内重复准备，每轮26秒；切换形态时重新计时。等待出招时暂停计时，当前形态决定动作。",
+        "condition": "常态和涅槃都会使用，动作各不相同。进入当前形态26秒后首次可用，之后重复，间隔至少26秒；切换形态后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "按当前状态",
         "event": "26秒重击",
@@ -10216,10 +10216,10 @@
       },
       {
         "atSeconds": null,
-        "condition": "进入涅槃后准备45秒，之后在涅槃期间重复准备，每轮45秒；切换形态时重新计时。等待出招时暂停计时，不是开战45秒必放。",
+        "condition": "只在涅槃中使用：进入涅槃45秒后首次可用，之后重复，间隔至少45秒；切换形态后重新计时。",
         "repeatIntervalSeconds": null,
         "phase": "涅槃",
-        "event": "45秒涅槃大招",
+        "event": "涅槃大招",
         "category": "time-trigger",
         "targetType": "attack",
         "targetId": "uros-time-45",
@@ -10228,7 +10228,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "开战后在常态准备50秒；返回常态时重新准备50秒，此后在常态期间重复。等待出招时暂停计时，切换涅槃后停用这招。",
+        "condition": "只在常态使用：开战或返回常态后，最早50秒出招，之后重复，间隔至少50秒。进入涅槃后停用。",
         "repeatIntervalSeconds": null,
         "phase": "常态",
         "event": "50秒常态特动",
@@ -10240,7 +10240,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "累计3层后替换本次普通攻击；当前状态决定动作版本",
+        "condition": "累计3层时，普攻改为强化攻击；常态和涅槃使用各自的动作",
         "repeatIntervalSeconds": null,
         "phase": "按当前状态",
         "event": "强化攻击",
@@ -10252,7 +10252,7 @@
       },
       {
         "atSeconds": null,
-        "condition": "常态充能满后进入涅槃；涅槃量表耗尽后准备退出，退出动作须等待尚未结束的位移处理完成。",
+        "condition": "涅槃条充满后变身，清空后退出；若Boss还在被击退，会等位移结束后再退出。",
         "repeatIntervalSeconds": null,
         "phase": "满足对应条件时",
         "event": "充能与涅槃切换",
@@ -10293,7 +10293,7 @@
       {
         "id": "nirvana-state",
         "name": "涅槃",
-        "activationCondition": "常态量表充满后开始变身；正常变身动作约1.67秒涅槃状态生效，前2秒无敌。不是血量百分比或固定受击次数。",
+        "activationCondition": "涅槃条充满后开始变身，变身时短暂无敌。",
         "attackIds": [
           "uros-normal",
           "uros-enhanced",
@@ -10303,7 +10303,7 @@
           "uros-time-45"
         ],
         "evidenceStatus": "部分待确认",
-        "deactivationCondition": "涅槃量表耗尽后准备退出；若尚有位移未结束，先等待其完成。退出动作开始时撤掉涅槃状态，同时获得技能易伤+200%。",
+        "deactivationCondition": "涅槃条清空后，Boss退出涅槃并获得200%技能易伤。若Boss还在被击退，会等位移结束后再退出。",
         "runtimeReferences": {}
       }
     ],
@@ -10315,7 +10315,7 @@
         "phase": "按当前状态",
         "trigger": {
           "type": "无",
-          "summary": "按Boss普通攻击循环使用；当前状态决定动作版本",
+          "summary": "随普攻循环使用，常态和涅槃使用各自的动作",
           "firstTriggerTimeSeconds": null,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -10477,7 +10477,7 @@
           "hitCount": null,
           "confirmedTotalMultiplier": null,
           "scope": "each-state-version",
-          "branchRule": "只使用Boss当前状态对应的一种动作，两种状态不能相加。"
+          "branchRule": "常态和涅槃各用一套攻击，分别看对应形态的伤害。"
         },
         "confirmedTotalMultiplier": null,
         "hitCount": null,
@@ -10494,7 +10494,7 @@
         "phase": "按当前状态",
         "trigger": {
           "type": "堆叠",
-          "summary": "累计3层后替换本次普通攻击；当前状态决定动作版本",
+          "summary": "累计3层时，普攻改为强化攻击；常态和涅槃使用各自的动作",
           "firstTriggerTimeSeconds": null,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -10784,12 +10784,12 @@
           "hitCount": null,
           "confirmedTotalMultiplier": null,
           "scope": "dynamic-object-hits",
-          "branchRule": "生成数量不等于同一目标的命中次数，不计算固定总倍率。"
+          "branchRule": "单个使徒受到几次伤害，取决于被多少个轰炸落点命中。"
         },
         "confirmedTotalMultiplier": null,
         "hitCount": null,
         "effects": [],
-        "playerResult": "每个轰炸落点命中时造成300%伤害，并施加持续6秒的技能伤害、攻击速度和SP恢复降低：常态各降低5%，涅槃各降低75%。个人受击次数随站位而变。",
+        "playerResult": "每个轰炸落点命中时造成300%伤害。区域内按职业施加减益：坦克降低技能伤害，输出降低攻击速度，辅助降低SP恢复。常态降低5%，涅槃降低75%，均持续6秒；个人受击次数随站位而变。",
         "evidenceStatus": "已核对",
         "runtimeReferences": {},
         "sortOrder": 20,
@@ -10829,14 +10829,14 @@
               "hitCount": null,
               "confirmedTotalMultiplier": null,
               "scope": "dynamic-object-hits",
-              "branchRule": "生成数量不等于同一目标的命中次数，不计算固定总倍率。"
+              "branchRule": "单个使徒受到几次伤害，取决于被多少个轰炸落点命中。"
             },
             "effects": [
               {
                 "type": "造成技能伤害降低",
                 "name": "技能伤害降低",
-                "description": "命中的使徒技能伤害降低5%，持续6秒。",
-                "target": "命中的使徒",
+                "description": "命中的坦克使徒技能伤害降低5%，持续6秒。",
+                "target": "命中的坦克使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 6,
                 "value": 5,
@@ -10862,8 +10862,8 @@
               {
                 "type": "攻击速度降低",
                 "name": "攻击速度降低",
-                "description": "命中的使徒攻击速度降低5%，持续6秒。",
-                "target": "命中的使徒",
+                "description": "命中的输出使徒攻击速度降低5%，持续6秒。",
+                "target": "命中的输出使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 6,
                 "value": 5,
@@ -10889,8 +10889,8 @@
               {
                 "type": "SP恢复降低",
                 "name": "SP恢复降低",
-                "description": "命中的使徒SP恢复降低5%，持续6秒。",
-                "target": "命中的使徒",
+                "description": "命中的辅助使徒SP恢复降低5%，持续6秒。",
+                "target": "命中的辅助使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 6,
                 "value": 5,
@@ -10969,14 +10969,14 @@
               "hitCount": null,
               "confirmedTotalMultiplier": null,
               "scope": "dynamic-object-hits",
-              "branchRule": "生成数量不等于同一目标的命中次数，不计算固定总倍率。"
+              "branchRule": "单个使徒受到几次伤害，取决于被多少个轰炸落点命中。"
             },
             "effects": [
               {
                 "type": "造成技能伤害降低",
                 "name": "技能伤害降低",
-                "description": "命中的使徒技能伤害降低75%，持续6秒。",
-                "target": "命中的使徒",
+                "description": "命中的坦克使徒技能伤害降低75%，持续6秒。",
+                "target": "命中的坦克使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 6,
                 "value": 75,
@@ -11002,8 +11002,8 @@
               {
                 "type": "攻击速度降低",
                 "name": "攻击速度降低",
-                "description": "命中的使徒攻击速度降低75%，持续6秒。",
-                "target": "命中的使徒",
+                "description": "命中的输出使徒攻击速度降低75%，持续6秒。",
+                "target": "命中的输出使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 6,
                 "value": 75,
@@ -11029,8 +11029,8 @@
               {
                 "type": "SP恢复降低",
                 "name": "SP恢复降低",
-                "description": "命中的使徒SP恢复降低75%，持续6秒。",
-                "target": "命中的使徒",
+                "description": "命中的辅助使徒SP恢复降低75%，持续6秒。",
+                "target": "命中的辅助使徒",
                 "probabilityPercent": 100,
                 "durationSeconds": 6,
                 "value": 75,
@@ -11074,7 +11074,8 @@
             ],
             "evidenceStatus": "已核对"
           }
-        ]
+        ],
+        "playerResponse": "提前留好治疗技能。轰炸命中的辅助会降低SP恢复，涅槃时持续掉血又更快，注意衔接治疗。"
       },
       {
         "id": "uros-time-18",
@@ -11083,7 +11084,7 @@
         "phase": "按当前状态",
         "trigger": {
           "type": "计时",
-          "summary": "进入常态或涅槃后准备18秒，此后在该形态内重复准备，每轮18秒；切换形态时重新计时。等待出招时暂停计时，当前形态决定动作。",
+          "summary": "常态和涅槃都会使用，动作各不相同。进入当前形态18秒后首次可用，之后重复，间隔至少18秒；切换形态后重新计时。",
           "firstTriggerTimeSeconds": 18,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11214,7 +11215,7 @@
           "hitCount": null,
           "confirmedTotalMultiplier": null,
           "scope": "each-state-version",
-          "branchRule": "只使用Boss当前状态对应的一种动作，两种状态不能相加。"
+          "branchRule": "常态和涅槃各用一套攻击，分别看对应形态的伤害。"
         },
         "confirmedTotalMultiplier": null,
         "hitCount": null,
@@ -11229,7 +11230,7 @@
             "label": "常态",
             "trigger": {
               "type": "计时",
-              "summary": "进入常态或涅槃后准备18秒，此后在该形态内重复准备，每轮18秒；切换形态时重新计时。等待出招时暂停计时，当前形态决定动作。",
+              "summary": "常态和涅槃都会使用，动作各不相同。进入当前形态18秒后首次可用，之后重复，间隔至少18秒；切换形态后重新计时。",
               "firstTriggerTimeSeconds": 18,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -11283,7 +11284,7 @@
                 "evidenceStatus": "已核对",
                 "effectKind": "status",
                 "statusNameKey": "StateName_Stun",
-                "statusKey": "kr-text:StateName_Stun",
+                "statusKey": "kr:60",
                 "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_0.png",
                 "iconState": "bound",
                 "nature": "debuff",
@@ -11292,7 +11293,8 @@
                 "targetRole": "team",
                 "skillId": "uros-time-18",
                 "skillType": "attack",
-                "formLabel": "常态"
+                "formLabel": "常态",
+                "statusUid": "60"
               }
             ],
             "previewOptions": [
@@ -11320,7 +11322,7 @@
             "label": "涅槃",
             "trigger": {
               "type": "计时",
-              "summary": "进入常态或涅槃后准备18秒，此后在该形态内重复准备，每轮18秒；切换形态时重新计时。等待出招时暂停计时，当前形态决定动作。",
+              "summary": "常态和涅槃都会使用，动作各不相同。进入当前形态18秒后首次可用，之后重复，间隔至少18秒；切换形态后重新计时。",
               "firstTriggerTimeSeconds": 18,
               "repeatIntervalSeconds": null,
               "cooldownSeconds": null,
@@ -11374,7 +11376,7 @@
                 "evidenceStatus": "已核对",
                 "effectKind": "status",
                 "statusNameKey": "StateName_Stun",
-                "statusKey": "kr-text:StateName_Stun",
+                "statusKey": "kr:60",
                 "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_0.png",
                 "iconState": "bound",
                 "nature": "debuff",
@@ -11383,7 +11385,8 @@
                 "targetRole": "team",
                 "skillId": "uros-time-18",
                 "skillType": "attack",
-                "formLabel": "涅槃"
+                "formLabel": "涅槃",
+                "statusUid": "60"
               }
             ],
             "previewOptions": [
@@ -11406,7 +11409,8 @@
             ],
             "evidenceStatus": "已核对"
           }
-        ]
+        ],
+        "playerResponse": "涅槃时眩晕长达10秒，提前给可能受击的使徒准备减伤、免控或其他保命手段。"
       },
       {
         "id": "uros-time-26",
@@ -11415,7 +11419,7 @@
         "phase": "按当前状态",
         "trigger": {
           "type": "计时",
-          "summary": "进入常态或涅槃后准备26秒，此后在该形态内重复准备，每轮26秒；切换形态时重新计时。等待出招时暂停计时，当前形态决定动作。",
+          "summary": "常态和涅槃都会使用，动作各不相同。进入当前形态26秒后首次可用，之后重复，间隔至少26秒；切换形态后重新计时。",
           "firstTriggerTimeSeconds": 26,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11546,7 +11550,7 @@
           "hitCount": null,
           "confirmedTotalMultiplier": null,
           "scope": "each-state-version",
-          "branchRule": "只使用Boss当前状态对应的一种动作，两种状态不能相加。"
+          "branchRule": "常态和涅槃各用一套攻击，分别看对应形态的伤害。"
         },
         "confirmedTotalMultiplier": null,
         "hitCount": null,
@@ -11563,7 +11567,7 @@
         "phase": "常态",
         "trigger": {
           "type": "计时",
-          "summary": "开战后在常态准备50秒；返回常态时重新准备50秒，此后在常态期间重复。等待出招时暂停计时，切换涅槃后停用这招。",
+          "summary": "只在常态使用：开战或返回常态后，最早50秒出招，之后重复，间隔至少50秒。进入涅槃后停用。",
           "firstTriggerTimeSeconds": 50,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11667,11 +11671,11 @@
       {
         "id": "uros-time-45",
         "category": "time-trigger",
-        "title": "45秒涅槃大招",
+        "title": "涅槃大招",
         "phase": "涅槃",
         "trigger": {
           "type": "计时",
-          "summary": "进入涅槃后准备45秒，之后在涅槃期间重复准备，每轮45秒；切换形态时重新计时。等待出招时暂停计时，不是开战45秒必放。",
+          "summary": "只在涅槃中使用：进入涅槃45秒后首次可用，之后重复，间隔至少45秒；切换形态后重新计时。",
           "firstTriggerTimeSeconds": 45,
           "repeatIntervalSeconds": null,
           "cooldownSeconds": null,
@@ -11810,49 +11814,19 @@
             "label": "45秒涅槃大招",
             "eventMarkers": [
               {
-                "timeSeconds": 0,
-                "type": "effect",
-                "label": "大招事件"
-              },
-              {
-                "timeSeconds": 1,
-                "type": "effect",
-                "label": "大招事件"
-              },
-              {
                 "timeSeconds": 7.2,
                 "type": "effect",
-                "label": "大招事件"
-              },
-              {
-                "timeSeconds": 10.166667,
-                "type": "effect",
-                "label": "大招事件"
-              },
-              {
-                "timeSeconds": 10.200001,
-                "type": "effect",
-                "label": "大招事件"
-              },
-              {
-                "timeSeconds": 10.700001,
-                "type": "effect",
-                "label": "大招事件"
+                "label": "进入无敌"
               },
               {
                 "timeSeconds": 11.833334,
                 "type": "effect",
-                "label": "大招事件"
-              },
-              {
-                "timeSeconds": 13.033334,
-                "type": "effect",
-                "label": "大招事件"
+                "label": "准备点名"
               },
               {
                 "timeSeconds": 13.866668,
                 "type": "effect",
-                "label": "大招事件"
+                "label": "无敌结束"
               }
             ],
             "runtimeReferences": {
@@ -11868,43 +11842,15 @@
           "hitCount": null,
           "confirmedTotalMultiplier": null,
           "scope": "conditional-single-segment",
-          "branchRule": "只按本次目标的猎物状态选一种伤害，不相加，不波及旁观者。"
+          "branchRule": "伤害取决于被点名目标是否带有“猎物”标记。"
         },
         "confirmedTotalMultiplier": null,
         "hitCount": null,
         "effects": [
           {
-            "type": "受到伤害增加",
-            "name": "猎物",
-            "description": "剩余血量低于75%时，物理、魔法受到伤害的修正增加30%；恢复至75%及以上后移除这项增伤。每秒检查一次。",
-            "target": "被该招命中的使徒",
-            "probabilityPercent": null,
-            "durationSeconds": null,
-            "value": 30,
-            "valueUnit": "damage-received-percent",
-            "parameterPending": false,
-            "evidenceStatus": "已核对",
-            "activationHpBelowPercent": 75,
-            "removalHpAtLeastPercent": 75,
-            "checkIntervalSeconds": 1,
-            "runtimeReferences": {},
-            "effectKind": "status",
-            "statusUid": "510",
-            "statusNameKey": "StateName_PreyDamageReceiveUpPercent_E0",
-            "statusKey": "kr:510",
-            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_173.png",
-            "iconState": "bound",
-            "nature": "debuff",
-            "sourceRole": "boss",
-            "sourceLabel": "Boss",
-            "targetRole": "team",
-            "skillId": "uros-time-45",
-            "skillType": "attack"
-          },
-          {
             "type": "无敌",
             "name": "大招保护",
-            "description": "大招演出约7.20秒时进入无敌，约13.87秒时解除，保护覆盖约6.67秒的动作长度。这里按演出进度计时，实际战斗秒数随播放速度变化；不是固定无敌20秒。",
+            "description": "大招中段进入无敌，收招前解除。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": null,
@@ -11935,7 +11881,7 @@
             "statusNameKey": null
           }
         ],
-        "playerResult": "涅槃大招演出约12.23秒后开始点名不同目标，最多15轮。每名有效目标只结算本次对应分支：无猎物5000%一次，有猎物10000%一次，不波及旁边的人；不是同一人连打15次。中断或取消对整套动作的影响仍未确认。",
+        "playerResult": "Boss蓄力后会逐个点名攻击，最多选择15个不同目标。带“猎物”标记的目标受到10000%伤害，其他目标受到5000%；每名被选中的目标承受一次。大招前先抬血清除标记，无敌结束后再集中输出。",
         "evidenceStatus": "部分待确认",
         "runtimeReferences": {},
         "sortOrder": 60,
@@ -11944,12 +11890,13 @@
           "reselectProcessedTarget": false,
           "initialDelaySeconds": 0.4000000059604645,
           "repeatWaitSeconds": 0,
-          "firstSelectionAnimationOffsetSeconds": 12.233333975076675,
+          "firstSelectionAnimationOffsetSeconds": null,
           "requiresEligibleTarget": true,
           "hitScope": "selected-target-only",
           "hitCountPerSelectedValidTarget": 1,
           "bystanderOverlapDamage": false
-        }
+        },
+        "playerResponse": "进入涅槃后轮流削条，尽量在大招前让Boss退出涅槃。来不及时，先把队伍生命抬至75%及以上，清除“猎物”并准备保命技能。"
       }
     ],
     "mechanisms": [
@@ -11959,8 +11906,8 @@
         "title": "充能与涅槃切换",
         "triggers": [
           {
-            "type": "量表充能",
-            "summary": "常态充能满后触发涅槃；涅槃量表耗尽后触发退出",
+            "type": "涅槃条",
+            "summary": "涅槃条充满后变身，清空后退出涅槃。",
             "firstTriggerTimeSeconds": null,
             "repeatIntervalSeconds": null,
             "cooldownSeconds": null,
@@ -11968,10 +11915,10 @@
             "evidenceStatus": "部分待确认"
           }
         ],
-        "guideTriggerSummary": "常态量表充满后进入涅槃；涅槃量表耗尽后退出。不是血量触发，也不是固定受击次数。",
-        "summary": "常态充能以30秒为基准；充满后进入涅槃。涅槃量表初始240点，耗尽后恢复常态。",
-        "playerResponse": "涅槃期间利用能够生效的控制消耗量表；退出后用技能集中输出，普通攻击和强化普攻不享受这项技能易伤。",
-        "caution": "量表消耗增幅会先按比例增加扣量，再舍去小数。普通受击是否扣量、退出时的保护时长，以及技能易伤的最大层数和提前解除条件尚不明确。",
+        "guideTriggerSummary": "涅槃条充满后变身，清空后退出涅槃。",
+        "summary": "涅槃条充满后，Boss进入涅槃，攻击和持续伤害增强。涅槃条清空后，Boss退出涅槃并获得技能易伤。",
+        "playerResponse": "用不同使徒轮流控制、削涅槃条；退回常态、出现技能易伤后，再交爆发。",
+        "caution": null,
         "actionSequence": [
           {
             "order": 1,
@@ -11986,8 +11933,8 @@
           },
           {
             "order": 3,
-            "action": "涅槃量表耗尽",
-            "summary": "量表耗尽后恢复常态技能组。退出动作会等尚未结束的位移处理完成后再开始，没有固定多等几秒的规则；这段等待不代表无敌，退出保护仍未确认。退出动作开始时解除涅槃状态，并获得受技能伤害修正+200%。",
+            "action": "清空涅槃条",
+            "summary": "涅槃条清空后，Boss退出涅槃并获得200%技能易伤。若Boss还在被击退，会等位移结束后再退出。",
             "spineAnimation": "Skill6_1"
           }
         ],
@@ -11996,7 +11943,7 @@
           {
             "type": "无敌",
             "name": "进入涅槃保护",
-            "description": "正常变身动作开始时无敌，动作2秒时解除；约1.67秒涅槃状态生效。退出时的保护尚未确认。",
+            "description": "变身时获得短暂无敌。",
             "target": "Boss自身",
             "probabilityPercent": 100,
             "durationSeconds": null,
@@ -12028,7 +11975,7 @@
           },
           {
             "type": "受到技能伤害增加",
-            "name": "退出涅槃后的技能易伤（说明名）",
+            "name": "受到技能伤害增加",
             "description": "退出涅槃的动作开始时，Boss获得200%的技能易伤，与其他增减伤一起计算；普通攻击和强化普攻不享受这项易伤。",
             "target": "Boss自身",
             "value": 200,
@@ -12037,7 +11984,7 @@
             "durationLabel": "本场战斗内不会自然到期；提前解除条件暂不明确",
             "probabilityPercent": null,
             "parameterPending": false,
-            "stacking": "重复施加会再追加一份；实战最多能叠几份、是否会提前消失尚不明确。",
+            "stacking": "再次获得时会继续叠加，每次单独生效；叠加上限和提前消失条件尚未确定。",
             "evidenceStatus": "部分待确认",
             "runtimeReferences": {},
             "effectKind": "status",
@@ -12047,6 +11994,32 @@
             "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_179.png",
             "iconState": "bound",
             "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "uros-gauge",
+            "skillType": "mechanism"
+          },
+          {
+            "type": "受到伤害降低",
+            "name": "涅槃减伤",
+            "description": "涅槃期间，物理、魔法承伤加成各−100%，与其他增减伤一起计算；退出涅槃后移除。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": null,
+            "durationLabel": "涅槃期间",
+            "value": -100,
+            "valueUnit": "damage-received-modifier-percent",
+            "stacking": "随涅槃形态生效，退出时移除。",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusUid": "152",
+            "statusNameKey": null,
+            "statusKey": "kr:152",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "buff",
             "sourceRole": "boss",
             "sourceLabel": "Boss",
             "targetRole": "boss",
@@ -12080,23 +12053,23 @@
           }
         ],
         "controlDrainCondition": "仅在涅槃期间且控制事件被机制接收时扣量；有额外消耗修正时先修正，再舍去小数。配置时长不等于Boss实际被控时间。",
-        "pauseRule": "量表锁定期间暂停自然消耗，但仍可接收控制带来的额外扣量。具体锁定起止尚未确认。",
+        "pauseRule": "大招无敌期间，涅槃条暂时不再自己减少；这时用控制削掉的部分，会在无敌结束后一起扣掉。",
         "detailNotes": [
           {
-            "label": "进入涅槃",
-            "summary": "正常变身动作前2秒无敌，约1.67秒时涅槃生效。"
-          },
-          {
             "label": "退出涅槃",
-            "summary": "退出动作开始时失去涅槃，并获得200%技能易伤，本场战斗内不会自然到期。普通攻击和强化普攻不享受这项易伤。"
+            "summary": "涅槃条清空后，Boss退出涅槃并获得200%技能易伤。若Boss还在被击退，会等位移结束后再退出。"
           },
           {
-            "label": "控制消耗",
-            "summary": "涅槃期间，有效眩晕或失衡每秒消耗5点量表，变形每秒3点，击退每次36点；时长按技能标注计算。"
+            "label": "控制削条",
+            "summary": "按控制时长削条：眩晕、失衡每秒算5点，变形每秒算3点；击退每次削36点。涅槃条共240点。"
           },
           {
-            "label": "量表暂停",
-            "summary": "量表锁定时暂停自然消耗，但有效控制仍可消耗量表；锁定的具体时机尚不明确。"
+            "label": "控制轮换",
+            "summary": "同一使徒成功削条后，要等30秒才能再次用控制削条。换其他使徒继续控。"
+          },
+          {
+            "label": "大招期间",
+            "summary": "大招无敌期间，涅槃条暂时不再自己减少；这时用控制削掉的部分，会在无敌结束后一起扣掉。"
           }
         ]
       },
@@ -12114,7 +12087,7 @@
           }
         ],
         "guideTriggerSummary": "Boss对我方全队施加毁灭命运，持续造成伤害。",
-        "summary": "每秒伤害按目标最大生命值计算：常态以1%为基数，涅槃以2%为基数。",
+        "summary": "按目标最大生命值计算每秒基础伤害：常态1%，涅槃2%。",
         "playerResponse": "保持全队持续治疗，进入涅槃后加强防护。",
         "caution": "演出被异常中断后的恢复时机尚不明确。",
         "actionSequence": [
@@ -12155,7 +12128,7 @@
           {
             "type": "持续伤害",
             "name": "毁灭命运",
-            "description": "每秒的伤害基数为受影响单位最大生命值：常态1%，涅槃2%。大招进入特写演出时暂停扣血；演出正常结束后恢复后续结算，暂停期间跳过的伤害不会补扣。不是整个涅槃形态都停止扣血。演出被打断后的恢复时机仍未确认。",
+            "description": "毁灭命运每秒造成相当于各使徒最大生命值1%的基础伤害，涅槃时为2%。大招特写期间停止掉血，正常结束后恢复，不补扣暂停期间的伤害；特写被异常中断后何时恢复，尚不清楚。",
             "target": "我方全队",
             "probabilityPercent": 100,
             "durationSeconds": null,
@@ -12193,27 +12166,110 @@
             "targetRole": "team",
             "skillId": "uros-doom",
             "skillType": "mechanism"
+          },
+          {
+            "type": "持续伤害来源",
+            "name": "毁灭命运",
+            "description": "Boss持续向我方施加毁灭命运，每秒按受影响单位的最大生命值造成伤害；涅槃时伤害提高，各形态数值见本技能。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusUid": "495",
+            "statusNameKey": "StateName_DoomOfFate_E0",
+            "statusKey": "kr:495",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_172.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "uros-doom",
+            "skillType": "mechanism"
           }
         ],
         "units": [],
         "evidenceStatus": "部分待确认",
         "runtimeReferences": {},
-        "pauseRule": "持续伤害有独立的暂停条件，不等于量表锁定；完整暂停起止尚未确认。",
+        "pauseRule": "大招特写期间暂停全队掉血，特写结束后恢复。",
         "detailNotes": [
           {
             "label": "大招特写",
-            "summary": "正常特写期间暂停扣血，结束后恢复；暂停期间跳过的伤害不会补扣。"
+            "summary": "大招特写期间暂停持续掉血，特写结束后恢复；暂停时的伤害不会补上。"
+          }
+        ]
+      },
+      {
+        "id": "uros-prey",
+        "category": "boss-mechanic",
+        "title": "猎物：低血量标记",
+        "triggers": [
+          {
+            "type": "状态机制",
+            "summary": "战斗中每秒检查我方使徒的生命比例，低于75%时触发。",
+            "firstTriggerTimeSeconds": null,
+            "repeatIntervalSeconds": 1,
+            "cooldownSeconds": null
+          }
+        ],
+        "guideTriggerSummary": "战斗中每秒检查我方使徒的生命比例，低于75%时触发。",
+        "summary": "生命低于75%的使徒会成为猎物，受到的物理、魔法伤害增加30%。恢复至75%及以上后移除；每秒检查一次。",
+        "playerResponse": "优先把低血量使徒治疗到75%及以上，尤其要在涅槃大招点名前补足生命。",
+        "caution": null,
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [
+          {
+            "type": "受到伤害增加",
+            "name": "猎物",
+            "description": "生命低于75%的使徒会成为猎物，受到的物理、魔法伤害增加30%。恢复至75%及以上后移除；每秒检查一次。",
+            "target": "生命低于75%的使徒",
+            "probabilityPercent": null,
+            "durationSeconds": null,
+            "value": 30,
+            "valueUnit": "damage-received-percent",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "activationHpBelowPercent": 75,
+            "removalHpAtLeastPercent": 75,
+            "checkIntervalSeconds": 1,
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusUid": "510",
+            "statusNameKey": "StateName_PreyDamageReceiveUpPercent_E0",
+            "statusKey": "kr:510",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_173.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "skillId": "uros-prey",
+            "skillType": "mechanism"
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "detailNotes": [
+          {
+            "label": "涅槃大招联动",
+            "summary": "涅槃大招对带“猎物”标记的目标造成10000%伤害，对其他目标造成5000%伤害。"
           }
         ]
       }
     ],
     "units": [],
     "playerAdvice": [
-      "观察Boss量表和发光演出；进入涅槃后，普通攻击、18秒/26秒特动及SP都会换成更强版本。",
-      "这是覆盖全场的持续伤害，进入涅槃后压力更高；需要预留治疗、护盾或减伤。"
+      "轮流用控制削涅槃条，清空后趁技能易伤集中输出。",
+      "大招前把低血量使徒抬到75%及以上，清除“猎物”标记；Boss无敌时先保命，等无敌结束再交爆发。",
+      "全队会持续掉血，治疗要覆盖整场；涅槃阶段预留更多治疗、护盾或减伤。"
     ],
     "unresolved": [
-      "普通攻击是否削减量表、退出变身时的完整保护时长及其他暂停条件尚不明确；退出后的易伤实际叠加上限与提前消失条件也未确定。",
+      "普通攻击是否削减量表、退出变身时的完整保护时长及大招锁定以外的暂停条件尚不明确；退出后的易伤实际叠加上限与提前消失条件也未确定。",
       "45秒大招被打断或取消后的后续伤害、收招方式尚不明确。",
       "毁灭命运在大招演出正常结束后恢复扣血；演出被异常打断时是否恢复，以及其他暂停条件尚不明确。"
     ],

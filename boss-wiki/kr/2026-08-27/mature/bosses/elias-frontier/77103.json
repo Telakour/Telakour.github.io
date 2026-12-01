@@ -1,0 +1,4158 @@
+{
+  "schemaVersion": 8,
+  "server": "kr",
+  "dataDate": "2026-11-12",
+  "routeKey": "kr:elias-frontier:77103",
+  "mode": "艾利亚斯边境",
+  "modeCode": 15,
+  "modeKey": "elias-frontier",
+  "identity": {
+    "uid": "77103",
+    "name": "超越一切的死亡",
+    "displayName": "超越一切的死亡",
+    "role": "boss",
+    "context": "Boss索引对象",
+    "spine": "ExDeath",
+    "personalityCode": -1,
+    "personality": "无",
+    "attackTypeCode": 1,
+    "attackType": "物理",
+    "iconKey": "Icon_ExW46_Death",
+    "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/elias-frontier/77103.png",
+    "runtimeReferences": {}
+  },
+  "runtimeMonsterUids": [
+    "77103"
+  ],
+  "bossName": "超越一切的死亡",
+  "familyKey": "death",
+  "familyOrder": 5,
+  "encounterOrder": 8,
+  "variantOrder": 1,
+  "firstFormalAppearance": 13,
+  "stageRecords": [
+    {
+      "stageUid": "15410134",
+      "name": "第13关",
+      "world": "艾利亚斯边境",
+      "worldInfoUid": 1541,
+      "stageOrder": 13,
+      "difficulty": 4,
+      "battleTimeSeconds": 240,
+      "stageStructure": "six-hp-bars",
+      "hpBarCount": 6,
+      "hpBars": [
+        {
+          "hpBar": 1,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 7050,
+          "attributes": {
+            "hp": 17366038172,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 567798,
+            "magicAttack": 0,
+            "physicalDefense": 282137,
+            "magicDefense": 204548,
+            "criticalRate": 98749,
+            "criticalMultiplier": 98749,
+            "criticalResist": 98749,
+            "criticalMultiplierResist": 98749,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1000000,
+              "percent": 10000
+            },
+            "AttackPhysicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "AttackMagicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "EndDamageMagicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9000,
+              "percent": -90
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9000,
+              "percent": -90
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 2,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 7800,
+          "attributes": {
+            "hp": 19212595922,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 628173,
+            "magicAttack": 0,
+            "physicalDefense": 312137,
+            "magicDefense": 226298,
+            "criticalRate": 109249,
+            "criticalMultiplier": 109249,
+            "criticalResist": 109249,
+            "criticalMultiplierResist": 109249,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1000000,
+              "percent": 10000
+            },
+            "AttackPhysicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "AttackMagicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "EndDamageMagicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9000,
+              "percent": -90
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9000,
+              "percent": -90
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 3,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 8550,
+          "attributes": {
+            "hp": 21059153672,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 688548,
+            "magicAttack": 0,
+            "physicalDefense": 342137,
+            "magicDefense": 248048,
+            "criticalRate": 119749,
+            "criticalMultiplier": 119749,
+            "criticalResist": 119749,
+            "criticalMultiplierResist": 119749,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1000000,
+              "percent": 10000
+            },
+            "AttackPhysicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "AttackMagicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "EndDamageMagicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9000,
+              "percent": -90
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9000,
+              "percent": -90
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 4,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 9300,
+          "attributes": {
+            "hp": 22905711422,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 748923,
+            "magicAttack": 0,
+            "physicalDefense": 372137,
+            "magicDefense": 269798,
+            "criticalRate": 130249,
+            "criticalMultiplier": 130249,
+            "criticalResist": 130249,
+            "criticalMultiplierResist": 130249,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1000000,
+              "percent": 10000
+            },
+            "AttackPhysicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "AttackMagicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "EndDamageMagicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9000,
+              "percent": -90
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9000,
+              "percent": -90
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 5,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 10050,
+          "attributes": {
+            "hp": 24752269172,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 809298,
+            "magicAttack": 0,
+            "physicalDefense": 402137,
+            "magicDefense": 291548,
+            "criticalRate": 140749,
+            "criticalMultiplier": 140749,
+            "criticalResist": 140749,
+            "criticalMultiplierResist": 140749,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1000000,
+              "percent": 10000
+            },
+            "AttackPhysicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "AttackMagicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "EndDamageMagicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9000,
+              "percent": -90
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9000,
+              "percent": -90
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 6,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 10800,
+          "attributes": {
+            "hp": 26598826922,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 869673,
+            "magicAttack": 0,
+            "physicalDefense": 432137,
+            "magicDefense": 313298,
+            "criticalRate": 151249,
+            "criticalMultiplier": 151249,
+            "criticalResist": 151249,
+            "criticalMultiplierResist": 151249,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1000000,
+              "percent": 10000
+            },
+            "AttackPhysicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "AttackMagicPercent": {
+              "raw": 25000,
+              "percent": 250
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "EndDamageMagicPercent": {
+              "raw": 82500,
+              "percent": 825
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9000,
+              "percent": -90
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9000,
+              "percent": -90
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "15410144",
+      "name": "第14关",
+      "world": "艾利亚斯边境",
+      "worldInfoUid": 1541,
+      "stageOrder": 14,
+      "difficulty": 4,
+      "battleTimeSeconds": 240,
+      "stageStructure": "six-hp-bars",
+      "hpBarCount": 6,
+      "hpBars": [
+        {
+          "hpBar": 1,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 9300,
+          "attributes": {
+            "hp": 29709388082,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 802417.5,
+            "magicAttack": 0,
+            "physicalDefense": 372137,
+            "magicDefense": 269798,
+            "criticalRate": 130249,
+            "criticalMultiplier": 130249,
+            "criticalResist": 130249,
+            "criticalMultiplierResist": 130249,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1300000,
+              "percent": 13000
+            },
+            "AttackPhysicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "AttackMagicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "EndDamageMagicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 2,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 10250,
+          "attributes": {
+            "hp": 32743105732,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 884355,
+            "magicAttack": 0,
+            "physicalDefense": 410137,
+            "magicDefense": 297348,
+            "criticalRate": 143549,
+            "criticalMultiplier": 143549,
+            "criticalResist": 143549,
+            "criticalMultiplierResist": 143549,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1300000,
+              "percent": 13000
+            },
+            "AttackPhysicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "AttackMagicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "EndDamageMagicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 3,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 11200,
+          "attributes": {
+            "hp": 35776823382,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 966292.5,
+            "magicAttack": 0,
+            "physicalDefense": 448137,
+            "magicDefense": 324898,
+            "criticalRate": 156849,
+            "criticalMultiplier": 156849,
+            "criticalResist": 156849,
+            "criticalMultiplierResist": 156849,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1300000,
+              "percent": 13000
+            },
+            "AttackPhysicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "AttackMagicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "EndDamageMagicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 4,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 12150,
+          "attributes": {
+            "hp": 38810541032,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 1048230,
+            "magicAttack": 0,
+            "physicalDefense": 486137,
+            "magicDefense": 352448,
+            "criticalRate": 170149,
+            "criticalMultiplier": 170149,
+            "criticalResist": 170149,
+            "criticalMultiplierResist": 170149,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1300000,
+              "percent": 13000
+            },
+            "AttackPhysicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "AttackMagicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "EndDamageMagicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 5,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 13100,
+          "attributes": {
+            "hp": 41844258682,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 1130167.5,
+            "magicAttack": 0,
+            "physicalDefense": 524137,
+            "magicDefense": 379998,
+            "criticalRate": 183449,
+            "criticalMultiplier": 183449,
+            "criticalResist": 183449,
+            "criticalMultiplierResist": 183449,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1300000,
+              "percent": 13000
+            },
+            "AttackPhysicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "AttackMagicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "EndDamageMagicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        },
+        {
+          "hpBar": 6,
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "reason": null,
+          "officialLevel": null,
+          "growthTimes": 14050,
+          "attributes": {
+            "hp": 44877976332,
+            "sp": 810,
+            "recoverySp": 30,
+            "healing": 0,
+            "physicalAttack": 1212105,
+            "magicAttack": 0,
+            "physicalDefense": 562137,
+            "magicDefense": 407548,
+            "criticalRate": 196749,
+            "criticalMultiplier": 196749,
+            "criticalResist": 196749,
+            "criticalMultiplierResist": 196749,
+            "pushResist": 10,
+            "moveSpeed": 0,
+            "attackRange": 0,
+            "attackSpeed": 120
+          },
+          "stageModifiers": {
+            "HpPercent": {
+              "raw": 1300000,
+              "percent": 13000
+            },
+            "AttackPhysicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "AttackMagicPercent": {
+              "raw": 27500,
+              "percent": 275
+            },
+            "DefensePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DefenseMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalRatePercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "CriticalMultResistPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HealingUpPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "HpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "SpRecoveryPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "ShieldPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamagePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamagePhysicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "EndDamageMagicPercent": {
+              "raw": 105000,
+              "percent": 1050
+            },
+            "DamageReducePhysicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "DamageReduceMagicPercent": {
+              "raw": 0,
+              "percent": 0
+            },
+            "EndDamageReducePhysicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            },
+            "EndDamageReduceMagicPercent": {
+              "raw": -9250,
+              "percent": -92.5
+            }
+          },
+          "combatRules": {
+            "defaultSp": 0,
+            "toleranceGroggy": -100,
+            "immuneStiffen": true,
+            "immunePush": true,
+            "immuneKnockBack": true
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    }
+  ],
+  "stageRosters": [
+    {
+      "stageUid": "15410134",
+      "modeKey": "elias-frontier",
+      "stage": "第13关",
+      "worldInfoUid": 1541,
+      "stageOrder": 13,
+      "battleTimeSeconds": 240,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "77103",
+              "name": "超越一切的死亡",
+              "role": "boss",
+              "context": "关卡出场",
+              "spine": "ExDeath",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "stageUid": "15410144",
+      "modeKey": "elias-frontier",
+      "stage": "第14关",
+      "worldInfoUid": 1541,
+      "stageOrder": 14,
+      "battleTimeSeconds": 240,
+      "waves": [
+        {
+          "order": 1,
+          "units": [
+            {
+              "uid": "77103",
+              "name": "超越一切的死亡",
+              "role": "boss",
+              "context": "关卡出场",
+              "spine": "ExDeath",
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "encounterGuide": {
+    "status": "已核对",
+    "battleTimeLimitSeconds": 240,
+    "battleTimeline": [
+      {
+        "atSeconds": 0,
+        "earliestAvailabilitySeconds": 0,
+        "repeatIntervalSeconds": 30,
+        "timeOrigin": "phase-start",
+        "phase": "第一形态",
+        "event": "生命削减领域",
+        "condition": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少30秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-hp-area",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 0,
+        "earliestAvailabilitySeconds": 0,
+        "repeatIntervalSeconds": 20,
+        "timeOrigin": "phase-start",
+        "phase": "第一形态",
+        "event": "迫近的死亡",
+        "condition": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少20秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-death-mark",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 12.5,
+        "earliestAvailabilitySeconds": 12.5,
+        "repeatIntervalSeconds": 50,
+        "timeOrigin": "phase-start",
+        "phase": "第一形态",
+        "event": "召唤花朵",
+        "condition": "本形态开始12.5秒后首次可用；每次开始施放后重新计时50秒，SP或其他动作可能延后出招。",
+        "targetType": "attack",
+        "targetId": "death-77103-summon",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 25,
+        "earliestAvailabilitySeconds": 25,
+        "repeatIntervalSeconds": 50,
+        "timeOrigin": "phase-start",
+        "phase": "第一形态",
+        "event": "重击",
+        "condition": "本形态开始25秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-heavy",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 37.5,
+        "earliestAvailabilitySeconds": 37.5,
+        "repeatIntervalSeconds": 50,
+        "timeOrigin": "phase-start",
+        "phase": "第一形态",
+        "event": "削减SP",
+        "condition": "本形态开始37.5秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-sp-drain",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 0,
+        "earliestAvailabilitySeconds": 0,
+        "repeatIntervalSeconds": 30,
+        "timeOrigin": "phase-start",
+        "phase": "第二形态",
+        "event": "生命削减领域",
+        "condition": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少30秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-hp-area",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 0,
+        "earliestAvailabilitySeconds": 0,
+        "repeatIntervalSeconds": 15,
+        "timeOrigin": "phase-start",
+        "phase": "第二形态",
+        "event": "迫近的死亡",
+        "condition": "进入本形态即可使用；每次开始施放后重新计时15秒，SP或其他动作可能延后出招。",
+        "targetType": "attack",
+        "targetId": "death-77103-death-mark",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 0,
+        "timeOrigin": "phase-transition-end",
+        "phase": "第二形态",
+        "event": "永恒安眠",
+        "condition": "第二形态变身结束时施加永恒安眠。",
+        "targetType": "attack",
+        "targetId": "death-77103-eternal-slumber",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 12.5,
+        "earliestAvailabilitySeconds": 12.5,
+        "repeatIntervalSeconds": 50,
+        "timeOrigin": "phase-start",
+        "phase": "第二形态",
+        "event": "召唤花朵",
+        "condition": "本形态开始12.5秒后首次可用；每次开始施放后重新计时50秒，SP或其他动作可能延后出招。",
+        "targetType": "attack",
+        "targetId": "death-77103-summon",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 25,
+        "earliestAvailabilitySeconds": 25,
+        "repeatIntervalSeconds": 50,
+        "timeOrigin": "phase-start",
+        "phase": "第二形态",
+        "event": "重击",
+        "condition": "本形态开始25秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-heavy",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 37.5,
+        "earliestAvailabilitySeconds": 37.5,
+        "repeatIntervalSeconds": 50,
+        "timeOrigin": "phase-start",
+        "phase": "第二形态",
+        "event": "削减SP",
+        "condition": "本形态开始37.5秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。",
+        "targetType": "attack",
+        "targetId": "death-77103-sp-drain",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": 60,
+        "earliestAvailabilitySeconds": 60,
+        "repeatIntervalSeconds": 60,
+        "timeOrigin": "phase-start",
+        "phase": "第二形态",
+        "event": "永恒安眠",
+        "condition": "第二形态开始60秒后施加，此后每60秒再次施加。",
+        "targetType": "attack",
+        "targetId": "death-77103-eternal-slumber",
+        "category": "time-trigger"
+      },
+      {
+        "atSeconds": null,
+        "phase": "血条耗尽后",
+        "event": "血条耗尽后的追加阶段",
+        "condition": "在血条打空后仍可继续累计伤害的关卡，六条血全部耗尽后触发。",
+        "targetType": "attack",
+        "targetId": "death-77103-after-hp-bars",
+        "category": "hp-trigger"
+      }
+    ],
+    "phases": [
+      {
+        "id": "p1",
+        "name": "第一形态",
+        "activationCondition": "剩余3条血前",
+        "attackIds": [
+          "death-77103-normal",
+          "death-77103-enhanced",
+          "death-77103-sp",
+          "death-77103-hp-area",
+          "death-77103-heavy",
+          "death-77103-sp-drain",
+          "death-77103-death-mark",
+          "death-77103-summon"
+        ],
+        "evidenceStatus": "已核对"
+      },
+      {
+        "id": "p2",
+        "name": "第二形态",
+        "activationCondition": "剩余3条血时进入。",
+        "attackIds": [
+          "death-77103-normal",
+          "death-77103-enhanced",
+          "death-77103-sp",
+          "death-77103-hp-area",
+          "death-77103-heavy",
+          "death-77103-sp-drain",
+          "death-77103-death-mark",
+          "death-77103-summon",
+          "death-77103-eternal-slumber"
+        ],
+        "evidenceStatus": "已核对"
+      },
+      {
+        "id": "after-hp-bars",
+        "name": "血条耗尽后",
+        "activationCondition": "在血条打空后仍可继续累计伤害的关卡，六条血全部耗尽后触发。",
+        "attackIds": [
+          "death-77103-after-hp-bars"
+        ],
+        "evidenceStatus": "已核对"
+      }
+    ],
+    "attacks": [
+      {
+        "id": "death-77103-normal",
+        "category": "normal",
+        "title": "普通攻击",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "按普通攻击循环使用",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": {
+          "display": "100%",
+          "perHit": [
+            {
+              "label": "伤害",
+              "multiplierMin": 100,
+              "multiplierMax": 100,
+              "hitCount": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 100,
+            "max": 100
+          },
+          "scope": "direct-hit-segment",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 100,
+          "max": 100
+        },
+        "hitCount": 1,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 1,
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "普通攻击随机选择一名使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "100%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 100,
+                  "multiplierMax": 100,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 100,
+                "max": 100
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Attack1_1",
+                "label": "动作1",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.733333,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_1"
+                  ]
+                }
+              },
+              {
+                "id": "ExDeath:Attack1_2",
+                "label": "动作2",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.766667,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_2"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "普通攻击选择距离Boss最近的使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "150%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 150,
+                  "multiplierMax": 150,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 150,
+                "max": 150
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Attack1_1",
+                "label": "动作1",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.966667,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_1"
+                  ]
+                }
+              },
+              {
+                "id": "ExDeath2:Attack1_2",
+                "label": "动作2",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.966667,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_2"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ]
+      },
+      {
+        "id": "death-77103-enhanced",
+        "category": "enhanced",
+        "title": "强化攻击",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "第一形态累计2次普通攻击后可用；第二形态累计1次后可用。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": {
+          "display": "250%",
+          "perHit": [
+            {
+              "label": "伤害",
+              "multiplierMin": 250,
+              "multiplierMax": 250,
+              "hitCount": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 250,
+            "max": 250
+          },
+          "scope": "direct-hit-segment",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 250,
+          "max": 250
+        },
+        "hitCount": 1,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 2,
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "完成2次普通攻击后准备强化攻击。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "250%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 250,
+                  "multiplierMax": 250,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 250,
+                "max": 250
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "痛苦",
+                "statusUid": "53",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_6.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "痛苦",
+                "name": "痛苦",
+                "description": "每秒造成10%倍率的物理伤害，受到的生命回复加成−50%，持续5秒。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 5,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "damagePerTick": {
+                  "multiplierPercent": 10,
+                  "damageType": "physical",
+                  "intervalSeconds": 1
+                },
+                "receivedHpRecoveryModifierPoints": -50
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Skill_HpLimitPercent",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "恢复限制",
+                "type": "恢复限制",
+                "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。变身时清除第一形态留下的层数。可被净化；单项净化每次成功解除1层。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "叠加",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "stacksApplied": 1,
+                "applicationLabel": "命中时施加1层。",
+                "formLabel": "第一形态",
+                "durationLabel": "持续至变身"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Attack2_1",
+                "label": "强化攻击",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 2.8,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack2_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "完成1次普通攻击后准备强化攻击，选择最近的使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "1400%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 700,
+                  "multiplierMax": 700,
+                  "hitCount": 2
+                }
+              ],
+              "hitCount": 2,
+              "confirmedTotalMultiplier": {
+                "min": 1400,
+                "max": 1400
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "痛苦",
+                "statusUid": "53",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_6.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "痛苦",
+                "name": "痛苦",
+                "description": "每秒造成10%倍率的物理伤害，受到的生命回复加成−50%，持续5秒。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 5,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "damagePerTick": {
+                  "multiplierPercent": 10,
+                  "damageType": "physical",
+                  "intervalSeconds": 1
+                },
+                "receivedHpRecoveryModifierPoints": -50,
+                "applicationLabel": "仅第二击命中时施加。"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Skill_HpLimitPercent",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "恢复限制",
+                "type": "恢复限制",
+                "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。变身时清除第一形态留下的层数。可被净化；单项净化每次成功解除1层。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "叠加",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "stacksApplied": 1,
+                "applicationLabel": "仅第二击命中时施加。",
+                "formLabel": "第二形态",
+                "durationLabel": "持续至战斗结束"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Attack2_1",
+                "label": "强化攻击",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.833333,
+                    "type": "damage",
+                    "label": "伤害"
+                  },
+                  {
+                    "timeSeconds": 2.9,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack2_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ]
+      },
+      {
+        "id": "death-77103-sp",
+        "category": "sp",
+        "title": "SP技能",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "SP达到810后准备施放，自然回复为每秒30点；出手时机还受当前动作和SP变化影响。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "spMaxValues": [
+            810
+          ],
+          "spRecoveryValues": [
+            30
+          ]
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": {
+          "display": "10000%",
+          "perHit": [
+            {
+              "label": "伤害",
+              "multiplierMin": 10000,
+              "multiplierMax": 10000,
+              "hitCount": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 10000,
+            "max": 10000
+          },
+          "scope": "direct-hit-segment",
+          "branchRule": null
+        },
+        "effects": [
+          {
+            "effectKind": "status",
+            "statusKey": "伤害免疫",
+            "statusUid": "589",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_239.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "type": "伤害免疫",
+            "name": "伤害免疫",
+            "description": "施放SP技能期间免疫伤害。",
+            "target": "Boss自身",
+            "probabilityPercent": null,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "confirmedTotalMultiplier": {
+          "min": 10000,
+          "max": 10000
+        },
+        "hitCount": 1,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 3,
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "SP达到810后准备施放，自然回复为每秒30点；出手时机还受当前动作和SP变化影响。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "spMaxValues": [
+                810
+              ],
+              "spRecoveryValues": [
+                30
+              ]
+            },
+            "damageSummary": {
+              "display": "10000%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 10000,
+                  "multiplierMax": 10000,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 10000,
+                "max": 10000
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "眩晕",
+                "statusUid": "60",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_0.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "眩晕",
+                "name": "眩晕",
+                "description": "命中后眩晕5秒。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 5,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "清除护盾",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "清除护盾",
+                "name": "清除护盾",
+                "description": "伤害发生前清除目标护盾。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "伤害免疫",
+                "statusUid": "589",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_239.png",
+                "iconState": "bound",
+                "nature": "buff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "type": "伤害免疫",
+                "name": "伤害免疫",
+                "description": "施放SP技能期间免疫伤害。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Highlight_AttackUp",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_222.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "nature": "buff",
+                "name": "攻击提升",
+                "type": "攻击提升",
+                "description": "每次开始施放SP技能，Boss物理攻击加成+100%，可叠加，持续至战斗结束。普通驱散无法移除。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "每次施放SP技能叠加1层，最多99层。",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "durationLabel": "持续至战斗结束",
+                "maxStacks": 99
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "Death_ClearExistingArea",
+                "name": "清除旧领域",
+                "type": "清除旧领域",
+                "description": "SP开始施放时，清除Boss先前生成的生命削减领域及其伴随特效。",
+                "target": "Boss自身",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "nature": "special",
+                "iconUrl": null,
+                "iconState": "no-independent-icon",
+                "probabilityPercent": 100,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Skill1_1",
+                "label": "SP技能",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 8,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill1_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "SP达到810后准备施放，自然回复为每秒30点；出手时机还受当前动作和SP变化影响。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "spMaxValues": [
+                810
+              ],
+              "spRecoveryValues": [
+                30
+              ]
+            },
+            "damageSummary": {
+              "display": "30000%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 30000,
+                  "multiplierMax": 30000,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 30000,
+                "max": 30000
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "眩晕",
+                "statusUid": "60",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_0.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "眩晕",
+                "name": "眩晕",
+                "description": "命中后眩晕5秒。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 5,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "清除护盾",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "清除护盾",
+                "name": "清除护盾",
+                "description": "伤害发生前清除目标护盾。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "伤害免疫",
+                "statusUid": "589",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_239.png",
+                "iconState": "bound",
+                "nature": "buff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "type": "伤害免疫",
+                "name": "伤害免疫",
+                "description": "施放SP技能期间免疫伤害。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Highlight_AttackUp",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_222.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "nature": "buff",
+                "name": "攻击提升",
+                "type": "攻击提升",
+                "description": "每次开始施放SP技能，Boss物理攻击加成+100%，可叠加，持续至战斗结束。普通驱散无法移除。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "每次施放SP技能叠加1层，最多99层。",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "durationLabel": "持续至战斗结束",
+                "maxStacks": 99
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "Death_ClearExistingArea",
+                "name": "清除旧领域",
+                "type": "清除旧领域",
+                "description": "SP开始施放时，清除Boss先前生成的生命削减领域及其伴随特效。",
+                "target": "Boss自身",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "nature": "special",
+                "iconUrl": null,
+                "iconState": "no-independent-icon",
+                "probabilityPercent": 100,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Skill1_1",
+                "label": "SP技能",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 7.8,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill1_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "playerResponse": "全队血量尽量保持在70%及以上，为世界树充能。争取在Boss开SP前触发第三次破花，清空SP并趁9秒易伤交爆发。Boss开出SP后会获得持续到本场结束的物攻增益。"
+      },
+      {
+        "id": "death-77103-phase-change",
+        "category": "hp-trigger",
+        "title": "形态切换",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "剩余3条血时进入。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [
+          {
+            "id": "ExDeath:PhaseChange1_1",
+            "label": "变身",
+            "eventMarkers": [],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "PhaseChange1_1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": null,
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 4,
+        "actionTimeline": [
+          {
+            "atSeconds": 0,
+            "timing": "Boss状态",
+            "summary": "清空Boss的SP，并清除世界树造成的易伤和无法行动效果。"
+          },
+          {
+            "atSeconds": 0,
+            "timing": "场地清理",
+            "summary": "第一形态花朵退场，清除旧领域。"
+          },
+          {
+            "atSeconds": 0,
+            "timing": "我方状态",
+            "summary": "清除我方死亡印记、第一形态气息和累积的恢复限制；未到期的印记不会因此造成伤害。"
+          },
+          {
+            "atSeconds": null,
+            "timing": "变身结束",
+            "summary": "进入第二形态，各定时招式从头准备。"
+          }
+        ],
+        "damageNote": "形态切换 · 无直接伤害"
+      },
+      {
+        "id": "death-77103-hp-area",
+        "category": "time-trigger",
+        "title": "生命削减领域",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少30秒。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": null,
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 5,
+        "playerResult": "按命中者的生命上限造成伤害，并清除护盾；实际受击次数取决于是否持续处在攻击范围内。",
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少30秒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "每次造成目标生命上限4%的伤害",
+              "perHit": [],
+              "hitCount": null,
+              "confirmedTotalMultiplier": null,
+              "scope": "target-max-hp-per-event",
+              "branchRule": null,
+              "displayMetrics": [
+                {
+                  "label": "每次伤害",
+                  "value": "4%",
+                  "note": "目标生命上限"
+                },
+                {
+                  "label": "伤害间隔",
+                  "value": "1秒"
+                },
+                {
+                  "label": "领域持续",
+                  "value": "19秒"
+                }
+              ],
+              "coveredEffectKeys": [
+                "领域"
+              ]
+            },
+            "effects": [
+              {
+                "effectKind": "instant",
+                "statusKey": "清除护盾",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "清除护盾",
+                "name": "清除护盾",
+                "description": "命中时清除护盾。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "mechanism-result",
+                "type": "领域",
+                "name": "领域",
+                "description": "领域持续19秒，每1秒造成一次目标生命上限4%的伤害，并清除护盾。",
+                "target": "范围内的使徒",
+                "sourceRole": "boss",
+                "targetRole": "team",
+                "probabilityPercent": null,
+                "durationSeconds": 19,
+                "value": 1,
+                "valueUnit": "秒",
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Skill2_1",
+                "label": "生命削减领域",
+                "eventMarkers": [],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill2_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少30秒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "每次造成目标生命上限7.5%的伤害",
+              "perHit": [],
+              "hitCount": null,
+              "confirmedTotalMultiplier": null,
+              "scope": "target-max-hp-per-event",
+              "branchRule": null,
+              "displayMetrics": [
+                {
+                  "label": "每次伤害",
+                  "value": "7.5%",
+                  "note": "目标生命上限"
+                },
+                {
+                  "label": "伤害间隔",
+                  "value": "0.5秒"
+                },
+                {
+                  "label": "领域持续",
+                  "value": "29秒"
+                }
+              ],
+              "coveredEffectKeys": [
+                "领域"
+              ]
+            },
+            "effects": [
+              {
+                "effectKind": "instant",
+                "statusKey": "清除护盾",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "清除护盾",
+                "name": "清除护盾",
+                "description": "命中时清除护盾。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "mechanism-result",
+                "type": "领域",
+                "name": "领域",
+                "description": "领域持续29秒，每0.5秒造成一次目标生命上限7.5%的伤害，并清除护盾。",
+                "target": "范围内的使徒",
+                "sourceRole": "boss",
+                "targetRole": "team",
+                "probabilityPercent": null,
+                "durationSeconds": 29,
+                "value": 0.5,
+                "valueUnit": "秒",
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Skill2_1",
+                "label": "生命削减领域",
+                "eventMarkers": [],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill2_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "playerResponse": "领域会反复清除护盾，提前准备持续治疗。第二形态每0.5秒造成一次伤害，转阶段前先补好队伍血量。"
+      },
+      {
+        "id": "death-77103-death-mark",
+        "category": "time-trigger",
+        "title": "迫近的死亡",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "进入本形态即可使用，之后重复；从每次出招开始计算，间隔至少20秒。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": null,
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 6,
+        "playerResult": "Boss变身会清掉尚未到期的印记，这些印记不会再造成到期伤害。",
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "进入本形态即可使用；每次开始施放后重新计时20秒，SP或其他动作可能延后出招。 选择攻击最高的使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "到期时已损失生命值的100%",
+              "perHit": [],
+              "hitCount": null,
+              "confirmedTotalMultiplier": null,
+              "scope": "snapshot-target-lost-hp",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "迫近的死亡",
+                "statusUid": "574",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_233.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "迫近的死亡",
+                "name": "迫近的死亡",
+                "description": "印记持续10秒，受到的生命回复加成−50%。印记结束时，以目标已损失生命值的100%计算伤害，在0.9秒后造成伤害。无法普通净化。",
+                "target": "被选中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 10,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "formLabel": "第一形态"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Skill6_1",
+                "label": "迫近的死亡",
+                "eventMarkers": [],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill6_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "进入本形态即可使用；每次开始施放后重新计时15秒，SP或其他动作可能延后出招。 依次选择攻击最高的使徒、剩余使徒中生命上限最高的使徒，再选择剩余使徒中物理防御与魔法防御合计最高的使徒；三人不重复。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "到期时已损失生命值的100%",
+              "perHit": [],
+              "hitCount": null,
+              "confirmedTotalMultiplier": null,
+              "scope": "snapshot-target-lost-hp",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "迫近的死亡",
+                "statusUid": "574",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_233.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "迫近的死亡",
+                "name": "迫近的死亡",
+                "description": "印记持续10秒，受到的生命回复加成−50%。印记结束时，立即受到相当于当时已损失生命值100%的伤害。无法普通净化。",
+                "target": "被选中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 10,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "formLabel": "第二形态"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Skill6_1",
+                "label": "迫近的死亡",
+                "eventMarkers": [],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill6_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "playerResponse": "在印记到期前补足被标记者的生命。普通净化无法解除印记。"
+      },
+      {
+        "id": "death-77103-summon",
+        "category": "time-trigger",
+        "title": "召唤花朵",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "本形态开始12.5秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。在横向距离Boss最远的使徒附近召花。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [
+          {
+            "id": "ExDeath:Skill3_1",
+            "label": "第一形态",
+            "eventMarkers": [
+              {
+                "timeSeconds": 4.1,
+                "type": "summon",
+                "label": "召唤"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1"
+              ]
+            }
+          },
+          {
+            "id": "ExDeath2:Skill3_1",
+            "label": "第二形态",
+            "eventMarkers": [
+              {
+                "timeSeconds": 3.1,
+                "type": "summon",
+                "label": "召唤"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": null,
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 7,
+        "playerResult": "两种形态每次完整施放均召出1朵花。花朵登场时生成伤害区域，未及时击破还会爆发并眩晕。",
+        "damageNote": "召唤技能 · 花朵伤害见召唤物",
+        "playerResponse": "花朵出现后尽快击破，避免持续伤害和10秒后的爆发眩晕。"
+      },
+      {
+        "id": "death-77103-heavy",
+        "category": "time-trigger",
+        "title": "重击",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "本形态开始25秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": {
+          "display": "750%",
+          "perHit": [
+            {
+              "label": "伤害",
+              "multiplierMin": 750,
+              "multiplierMax": 750,
+              "hitCount": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 750,
+            "max": 750
+          },
+          "scope": "direct-hit-segment",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 750,
+          "max": 750
+        },
+        "hitCount": 1,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 8,
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "本形态开始25秒后首次可用；每次开始施放后重新计时50秒，SP或其他动作可能延后出招。选择我方队伍横向中央的目标。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "750%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 750,
+                  "multiplierMax": 750,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 750,
+                "max": 750
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Skill_HpLimitPercent",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "恢复限制",
+                "type": "恢复限制",
+                "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。变身时清除第一形态留下的层数。可被净化；单项净化每次成功解除1层。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "叠加",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "stacksApplied": 1,
+                "applicationLabel": "命中时施加1层。",
+                "formLabel": "第一形态",
+                "durationLabel": "持续至变身"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Skill4_1",
+                "label": "重击",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 3.1,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill4_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "本形态开始25秒后首次可用；每次开始施放后重新计时50秒，SP或其他动作可能延后出招。选择距离Boss最近的使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "4000%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 4000,
+                  "multiplierMax": 4000,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 4000,
+                "max": 4000
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Skill_HpLimitPercent",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "恢复限制",
+                "type": "恢复限制",
+                "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。变身时清除第一形态留下的层数。可被净化；单项净化每次成功解除1层。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "叠加",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "stacksApplied": 1,
+                "applicationLabel": "命中时施加1层。",
+                "formLabel": "第二形态",
+                "durationLabel": "持续至战斗结束"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Skill4_1",
+                "label": "重击",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 2.833333,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill4_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "playerResponse": "第二形态重击伤害很高，提前开启减伤或保命技能。命中还会叠加恢复限制，及时净化。"
+      },
+      {
+        "id": "death-77103-sp-drain",
+        "category": "time-trigger",
+        "title": "削减SP",
+        "phase": null,
+        "trigger": {
+          "type": "自动",
+          "summary": "本形态开始37.5秒后首次可用，之后重复，间隔从每次出招开始算，至少50秒。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": {
+          "display": "250%",
+          "perHit": [
+            {
+              "label": "伤害",
+              "multiplierMin": 250,
+              "multiplierMax": 250,
+              "hitCount": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 250,
+            "max": 250
+          },
+          "scope": "direct-hit-segment",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 250,
+          "max": 250
+        },
+        "hitCount": 1,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 9,
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "本形态开始37.5秒后首次可用；每次开始施放后重新计时50秒，SP或其他动作可能延后出招。选择横向距离Boss最远的使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "250%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 250,
+                  "multiplierMax": 250,
+                  "hitCount": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 250,
+                "max": 250
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "instant",
+                "statusKey": "削减SP",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "削减SP",
+                "name": "削减SP",
+                "description": "命中后削减50点SP。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Skill_HpLimitPercent",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "恢复限制",
+                "type": "恢复限制",
+                "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。变身时清除第一形态留下的层数。可被净化；单项净化每次成功解除1层。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "叠加",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "stacksApplied": 1,
+                "applicationLabel": "命中时施加1层。",
+                "formLabel": "第一形态",
+                "durationLabel": "持续至变身"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath:Skill5_1",
+                "label": "削减SP",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 3.433333,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill5_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "自动",
+              "summary": "本形态开始37.5秒后首次可用；每次开始施放后重新计时50秒，SP或其他动作可能延后出招。选择横向距离Boss最远的使徒。",
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "1200%",
+              "perHit": [
+                {
+                  "label": "伤害",
+                  "multiplierMin": 600,
+                  "multiplierMax": 600,
+                  "hitCount": 2
+                }
+              ],
+              "hitCount": 2,
+              "confirmedTotalMultiplier": {
+                "min": 1200,
+                "max": 1200
+              },
+              "scope": "direct-hit-segment",
+              "branchRule": null
+            },
+            "effects": [
+              {
+                "effectKind": "instant",
+                "statusKey": "削减SP",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "type": "削减SP",
+                "name": "削减SP",
+                "description": "每次命中削减100点SP。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Skill_HpLimitPercent",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+                "iconState": "bound",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "恢复限制",
+                "type": "恢复限制",
+                "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。变身时清除第一形态留下的层数。可被净化；单项净化每次成功解除1层。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 9999,
+                "stacking": "叠加",
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "stacksApplied": 1,
+                "applicationLabel": "两击各施加1层；两击全部命中时共叠加2层。",
+                "formLabel": "第二形态",
+                "durationLabel": "持续至战斗结束"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "ExDeath2:Skill5_1",
+                "label": "削减SP",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 2.166667,
+                    "type": "damage",
+                    "label": "伤害"
+                  },
+                  {
+                    "timeSeconds": 3.766667,
+                    "type": "damage",
+                    "label": "伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill5_1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "playerResult": "第一形态命中一次削减50点SP，并施加1层恢复限制。第二形态每次命中削减100点SP、施加1层恢复限制；两段全中共削减200点SP、施加2层。"
+      },
+      {
+        "id": "death-77103-eternal-slumber",
+        "category": "time-trigger",
+        "title": "永恒安眠",
+        "phase": "第二形态",
+        "trigger": {
+          "type": "定时",
+          "summary": "第二形态变身结束时施加；此外，第二形态每满60秒再次施加。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": null,
+        "effects": [
+          {
+            "effectKind": "status",
+            "statusKey": "Death_Skill_ExecutionPercent",
+            "name": "永恒安眠",
+            "type": "永恒安眠",
+            "description": "处于永恒安眠时，受击后剩余生命值不高于10%的使徒会被立即击倒。无法被普通净化解除。",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_231.png",
+            "iconState": "bound",
+            "sourceRole": "boss",
+            "targetRole": "team",
+            "sourceLabel": "Boss",
+            "target": "我方全队",
+            "nature": "debuff",
+            "probabilityPercent": null,
+            "durationSeconds": 9999,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "durationLabel": "持续生效"
+          }
+        ],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 10,
+        "playerResult": "第二形态尽量维持血量，避免使徒受击后跌至10%或更低。",
+        "damageNote": "状态技能 · 无直接伤害"
+      },
+      {
+        "id": "death-77103-after-hp-bars",
+        "category": "hp-trigger",
+        "title": "血条耗尽后的追加阶段",
+        "phase": "血条耗尽后",
+        "trigger": {
+          "type": "血条耗尽",
+          "summary": "在血条打空后仍可继续累计伤害的关卡，六条血全部耗尽后触发。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [],
+        "previewOptions": [],
+        "damageSummary": {
+          "display": "每1秒300%",
+          "perHit": [
+            {
+              "label": "伤害",
+              "multiplierMin": 300,
+              "multiplierMax": 300,
+              "hitCount": null
+            }
+          ],
+          "hitCount": null,
+          "confirmedTotalMultiplier": null,
+          "scope": "per-tick",
+          "intervalSeconds": 1
+        },
+        "effects": [
+          {
+            "effectKind": "status",
+            "statusKey": "Death_Skill_HpLimitPercent",
+            "name": "恢复限制",
+            "type": "恢复限制",
+            "description": "每层使可恢复生命上限减少最大生命值的8%，攻击加成−10%，最多10层。可被净化；单项净化每次成功解除1层。",
+            "applicationLabel": "进入此阶段7.5秒后首次增加2层，此后每7.5秒再增加2层，最多10层。",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "target": "受影响的使徒",
+            "nature": "debuff",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_235.png",
+            "iconState": "bound",
+            "durationSeconds": 9999,
+            "durationLabel": "持续至战斗结束",
+            "probabilityPercent": 100,
+            "value": null,
+            "valueUnit": null,
+            "stacking": "叠加",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "applicationRules": [
+              {
+                "firstAvailableSeconds": 7.5,
+                "repeatIntervalSeconds": 7.5,
+                "stacksApplied": 1
+              },
+              {
+                "firstAvailableSeconds": 7.5,
+                "repeatIntervalSeconds": 7.5,
+                "stacksApplied": 1
+              }
+            ],
+            "maxStacks": 10,
+            "stacksApplied": 2
+          }
+        ],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 11,
+        "playerResult": "六条血打空后仍可继续累计伤害；此阶段持续造成范围伤害，并定时对我方施加恢复限制。",
+        "playerResponse": "继续输出，并准备治疗、减伤和净化恢复限制的手段。"
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "death-77103-world-tree",
+        "category": "passive",
+        "title": "世界树的气息",
+        "triggers": [],
+        "guideTriggerSummary": "使徒剩余生命值不低于70%。",
+        "summary": "使徒的剩余生命值连续1秒保持在70%以上后，每人每秒为世界树充能1.3%。充满一次破坏一朵花；破坏第三朵后暂停充能9秒，再从第一朵开始。",
+        "playerResponse": "恢复限制3层时治疗上限为76%，4层时为68%。达到4层后，血量一旦低于70%，受该上限限制的治疗就无法使其回到世界树充能线。",
+        "caution": null,
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "outcomes": [
+          {
+            "id": "flower-1",
+            "label": "第一朵花",
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Orb_DamageReceiveUp",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_147.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "battlefield",
+                "sourceLabel": "世界树的气息",
+                "targetRole": "boss",
+                "type": "受到伤害增加",
+                "name": "受到伤害增加",
+                "description": "Boss受到的伤害加成+25%，持续9秒。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": 9,
+                "value": 25,
+                "valueUnit": "%",
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ]
+          },
+          {
+            "id": "flower-2",
+            "label": "第二朵花",
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Orb_DamageReceiveUp",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_147.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "battlefield",
+                "sourceLabel": "世界树的气息",
+                "targetRole": "boss",
+                "type": "受到伤害增加",
+                "name": "受到伤害增加",
+                "description": "Boss受到的伤害加成+50%，持续9秒。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": 9,
+                "value": 50,
+                "valueUnit": "%",
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "回复SP",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "battlefield",
+                "sourceLabel": "世界树的气息",
+                "targetRole": "team",
+                "type": "回复SP",
+                "name": "回复SP",
+                "description": "全队存活使徒回复自身SP上限的50%。",
+                "target": "我方存活使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ]
+          },
+          {
+            "id": "flower-3",
+            "label": "第三朵花",
+            "effects": [
+              {
+                "effectKind": "status",
+                "statusKey": "Death_Orb_Groggy",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_147.png",
+                "iconState": "bound",
+                "nature": "debuff",
+                "sourceRole": "battlefield",
+                "sourceLabel": "世界树的气息",
+                "targetRole": "boss",
+                "type": "无法行动",
+                "name": "无法行动",
+                "description": "Boss无法行动9秒，受到的伤害加成+75%。",
+                "target": "Boss自身",
+                "probabilityPercent": null,
+                "durationSeconds": 9,
+                "value": 75,
+                "valueUnit": "%",
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "valueLabel": "受伤加成+75%"
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "回复SP",
+                "iconUrl": null,
+                "iconState": "binding-unresolved",
+                "nature": "debuff",
+                "sourceRole": "battlefield",
+                "sourceLabel": "世界树的气息",
+                "targetRole": "team",
+                "type": "回复SP",
+                "name": "回复SP",
+                "description": "全队存活使徒的SP回复至上限。",
+                "target": "我方存活使徒",
+                "probabilityPercent": null,
+                "durationSeconds": null,
+                "value": null,
+                "valueUnit": null,
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              },
+              {
+                "effectKind": "instant",
+                "statusKey": "Death_Orb_BossSpDrain",
+                "name": "削减SP",
+                "type": "削减SP",
+                "description": "削减Boss相当于其SP上限100%的SP。",
+                "target": "Boss自身",
+                "targetRole": "boss",
+                "sourceRole": "battlefield",
+                "sourceLabel": "世界树的气息",
+                "nature": "debuff",
+                "probabilityPercent": 100,
+                "durationSeconds": null,
+                "value": 100,
+                "valueUnit": "%",
+                "stacking": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "death-77103-pressure",
+        "category": "passive",
+        "title": "枯萎的气息",
+        "triggers": [],
+        "guideTriggerSummary": "",
+        "summary": "第一形态就会压制我方治疗、生命回复、伤害和护盾；第二形态的压制更强。",
+        "playerResponse": null,
+        "caution": null,
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [
+          {
+            "effectKind": "status",
+            "statusKey": "WitheredEnergy_W46",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_232.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "formLabel": "第一形态",
+            "type": "枯萎的气息",
+            "name": "枯萎的气息",
+            "description": "受到的生命回复加成−75%；治疗加成−45%；伤害加成−50%；给予护盾加成−75%。",
+            "target": "我方全队",
+            "probabilityPercent": null,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "statChanges": [
+              {
+                "label": "受到的生命回复加成",
+                "value": -75
+              },
+              {
+                "label": "治疗加成",
+                "value": -45
+              },
+              {
+                "label": "伤害加成",
+                "value": -50
+              },
+              {
+                "label": "给予护盾加成",
+                "value": -75
+              }
+            ]
+          },
+          {
+            "effectKind": "status",
+            "statusKey": "TwistedEnergy_W46",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_232.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "formLabel": "第二形态",
+            "type": "枯萎的气息",
+            "name": "枯萎的气息",
+            "description": "受到的生命回复加成−125%；治疗加成−90%；伤害加成−75%；给予护盾加成−75%。",
+            "target": "我方全队",
+            "probabilityPercent": null,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "statChanges": [
+              {
+                "label": "受到的生命回复加成",
+                "value": -125
+              },
+              {
+                "label": "治疗加成",
+                "value": -90
+              },
+              {
+                "label": "伤害加成",
+                "value": -75
+              },
+              {
+                "label": "给予护盾加成",
+                "value": -75
+              }
+            ]
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {}
+      },
+      {
+        "id": "death-77103-damage-up",
+        "category": "passive",
+        "title": "死亡之拥",
+        "triggers": [],
+        "guideTriggerSummary": "",
+        "summary": "Boss伤害加成+75%，持续至战斗结束。",
+        "playerResponse": null,
+        "caution": null,
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [
+          {
+            "effectKind": "status",
+            "statusKey": "ExDeath_PermanentDamageUp",
+            "name": "死亡之拥",
+            "type": "死亡之拥",
+            "description": "Boss伤害加成+75%，持续至战斗结束。",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_236.png",
+            "iconState": "bound",
+            "sourceRole": "boss",
+            "targetRole": "boss",
+            "sourceLabel": "Boss",
+            "target": "Boss自身",
+            "nature": "buff",
+            "probabilityPercent": null,
+            "durationSeconds": 9999,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "durationLabel": "持续至战斗结束",
+            "statChanges": [
+              {
+                "label": "伤害加成",
+                "value": 75
+              }
+            ]
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {}
+      },
+      {
+        "id": "death-77103-reaper",
+        "category": "passive",
+        "title": "收割者",
+        "triggers": [],
+        "guideTriggerSummary": "",
+        "summary": "使徒技能无法削减Boss的SP；世界树第三次破花和变身造成的Boss自身SP清空仍会生效。",
+        "playerResponse": null,
+        "caution": null,
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [
+          {
+            "effectKind": "status",
+            "statusKey": "SpReduceLimit_W46",
+            "statusUid": "582",
+            "name": "收割者",
+            "type": "收割者",
+            "description": "使徒技能无法削减Boss的SP；世界树第三次破花和变身造成的Boss自身SP清空仍会生效。",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_238.png",
+            "iconState": "bound",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "target": "Boss自身",
+            "nature": "buff",
+            "durationSeconds": 9999,
+            "durationLabel": "持续至战斗结束",
+            "probabilityPercent": 100,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {}
+      },
+      {
+        "id": "death-77103-combat-flow",
+        "category": "passive",
+        "title": "出招节奏",
+        "triggers": [],
+        "guideTriggerSummary": "",
+        "summary": "Boss会先出完当前招式，再接下一招。SP蓄满时优先放SP，其余定时招式按准备好的顺序使用，并从出招时重新计时；变身后全部重置。",
+        "playerResponse": null,
+        "caution": null,
+        "actionSequence": [],
+        "damageVariants": [],
+        "effects": [],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {}
+      }
+    ],
+    "units": [
+      {
+        "uid": "25001",
+        "name": "花朵（第一形态）",
+        "displayName": "花朵（第一形态）",
+        "role": "boss-summon",
+        "context": "召唤物",
+        "spine": "Death_Skill3_1_Flower",
+        "spineDefaultAnimation": "Idle",
+        "officialTable": "MinionInfo",
+        "phase": "第一形态",
+        "trigger": {
+          "type": "召唤",
+          "summary": "第一形态完整施放时召出1朵花。在横向距离Boss最远的使徒附近召花。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "lifecycle": {
+          "displayHp": true,
+          "immuneStatusEffect": false,
+          "masterDeath": true,
+          "battleEndDeath": true
+        },
+        "runtimeReferences": {},
+        "previewOptions": [
+          {
+            "id": "25001:Spawn",
+            "label": "登场",
+            "eventMarkers": [],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Spawn"
+              ]
+            }
+          },
+          {
+            "id": "25001:Die",
+            "label": "退场",
+            "eventMarkers": [],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Die"
+              ]
+            }
+          }
+        ],
+        "skills": [
+          {
+            "name": "登场领域",
+            "trigger": "登场时",
+            "playerNotes": [
+              "登场时生成持续10秒的伤害区域，每1秒造成一次伤害。实际命中次数取决于使徒是否处在区域内。"
+            ],
+            "damageSummary": {
+              "display": "500%",
+              "perHitMultiplierPercent": 500,
+              "hitCount": null,
+              "totalMultiplierPercent": null,
+              "scope": "per-tick"
+            }
+          },
+          {
+            "name": "超时爆发",
+            "trigger": "存活超时后",
+            "playerNotes": [
+              "登场动作结束后开始计时；存活10秒后爆发。提前击破不会触发这次超时爆发。"
+            ],
+            "damageSummary": {
+              "display": "1000%",
+              "perHitMultiplierPercent": 1000,
+              "hitCount": 1,
+              "totalMultiplierPercent": 1000,
+              "scope": "single-expiry-hit"
+            },
+            "additionalEffects": [
+              {
+                "effectKind": "status",
+                "statusKey": "眩晕",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_0.png",
+                "iconState": "bound",
+                "sourceRole": "summon",
+                "sourceLabel": "花朵（第一形态）",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "眩晕",
+                "type": "眩晕",
+                "description": "超时爆发命中后眩晕5秒。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 5,
+                "stacking": null,
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ]
+          }
+        ],
+        "quantityPerCast": 1
+      },
+      {
+        "uid": "25012",
+        "name": "花朵（强化第二形态）",
+        "displayName": "花朵（强化第二形态）",
+        "role": "boss-summon",
+        "context": "召唤物",
+        "spine": "Ex_Death2_Skill3_1_Flower",
+        "spineDefaultAnimation": "Idle",
+        "officialTable": "MinionInfo",
+        "phase": "第二形态",
+        "trigger": {
+          "type": "召唤",
+          "summary": "第二形态完整施放时召出1朵花。在横向距离Boss最远的使徒附近召花。",
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "lifecycle": {
+          "displayHp": true,
+          "immuneStatusEffect": false,
+          "masterDeath": true,
+          "battleEndDeath": true
+        },
+        "runtimeReferences": {},
+        "previewOptions": [
+          {
+            "id": "25012:Spawn",
+            "label": "登场",
+            "eventMarkers": [],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Spawn"
+              ]
+            }
+          },
+          {
+            "id": "25012:Die",
+            "label": "退场",
+            "eventMarkers": [],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Die"
+              ]
+            }
+          }
+        ],
+        "skills": [
+          {
+            "name": "登场领域",
+            "trigger": "登场时",
+            "playerNotes": [
+              "登场时生成持续10秒的伤害区域，每1秒造成一次伤害。实际命中次数取决于使徒是否处在区域内。"
+            ],
+            "damageSummary": {
+              "display": "1000%",
+              "perHitMultiplierPercent": 1000,
+              "hitCount": null,
+              "totalMultiplierPercent": null,
+              "scope": "per-tick"
+            }
+          },
+          {
+            "name": "超时爆发",
+            "trigger": "存活超时后",
+            "playerNotes": [
+              "登场动作结束后开始计时；存活10秒后爆发。提前击破不会触发这次超时爆发。"
+            ],
+            "damageSummary": {
+              "display": "5000%",
+              "perHitMultiplierPercent": 5000,
+              "hitCount": 1,
+              "totalMultiplierPercent": 5000,
+              "scope": "single-expiry-hit"
+            },
+            "additionalEffects": [
+              {
+                "effectKind": "status",
+                "statusKey": "眩晕",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_0.png",
+                "iconState": "bound",
+                "sourceRole": "summon",
+                "sourceLabel": "花朵（强化第二形态）",
+                "targetRole": "team",
+                "nature": "debuff",
+                "name": "眩晕",
+                "type": "眩晕",
+                "description": "超时爆发命中后眩晕8秒。",
+                "target": "命中的使徒",
+                "probabilityPercent": null,
+                "durationSeconds": 8,
+                "stacking": null,
+                "value": null,
+                "valueUnit": null,
+                "parameterPending": false,
+                "evidenceStatus": "已核对"
+              }
+            ]
+          }
+        ],
+        "quantityPerCast": 1
+      }
+    ],
+    "playerAdvice": [
+      "及时净化恢复限制。叠到4层后，受限制的治疗最多只能把生命回到68%，难以维持世界树充能；别等全队掉血才处理。",
+      "保持队伍生命不低于70%，持续为世界树充能。尽量在Boss开始施放SP技能前触发第三次破花，清空其SP并趁9秒易伤集中输出；Boss一旦开招，就会获得本场持续的物理攻击提升。",
+      "印记到期时已损失的生命值越多，后续伤害越高；尽量在到期前恢复血量。"
+    ],
+    "unresolved": [],
+    "presentationRules": {
+      "battleTimelineLayout": "phases"
+    }
+  },
+  "directoryAppearances": [
+    {
+      "worldInfoUid": 1541,
+      "stageUid": "15410134",
+      "stageOrder": 13,
+      "stageName": "第13关",
+      "hpBarCount": 6
+    },
+    {
+      "worldInfoUid": 1541,
+      "stageUid": "15410144",
+      "stageOrder": 14,
+      "stageName": "第14关",
+      "hpBarCount": 6
+    }
+  ],
+  "runtimeReferences": {}
+}
