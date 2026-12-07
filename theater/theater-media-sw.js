@@ -4,7 +4,7 @@ const BASE=new URL('.',self.location.href).pathname,scoped=path=>BASE+path.repla
 const SUFFIX=BASE==='/'?'':':'+BASE;
 const PREFIX=scoped('/__theater_media/v1/'),DB='journey-theater-media-v1'+SUFFIX,LOCK='theater-media-storage-v1'+SUFFIX;
 const SHELL='theater-shell-v1-'+(BASE==='/'?'':encodeURIComponent(BASE)+'-'),MANIFEST=scoped('/offline-shell.json');
-const shellPath=pathname=>{if(!pathname.startsWith(BASE))return false;const path='/'+pathname.slice(BASE.length);return ['/theater-web.json','/index.html','/catalog.json','/player-runtime.json','/woodland-stage.png','/creator-leaves.svg','/help/story.png','/help/font.png','/help/effects.png','/help/timeline.png','/help/reaction.png','/help/templates.png','/help/tutorial.png','/help/files.png','/ui-art/brand-face.webp','/ui-art/helper-welcome.webp','/ui-art/helper-warning.webp','/ui-art/helper-success.webp','/ui-art/workspace-backdrop.webp','/fan-watermarks/fan-work-zh.png','/fan-watermarks/fan-work-en.png','/fan-watermarks/fan-work-ko.png'].includes(path)||/^\/(?:audio-kit\/[a-z0-9-]+\.(?:ogg|wav|mp3)|licenses\/(?:audio|font)-[a-z0-9-]+\.txt|fonts\/(?:JingNanBoBoHei-Bold-2|NEXONLv1GothicBold|RocknRollOne-Regular|ONEMobilePOP-Regular)\.ttf)$/.test(path)||/^\/assets\/[a-zA-Z0-9_.-]+\.(?:js|mjs|css|wasm)$/.test(path);};
+const shellPath=pathname=>{if(!pathname.startsWith(BASE))return false;const path='/'+pathname.slice(BASE.length);return ['/theater-web.json','/index.html','/catalog.json','/player-runtime.json','/woodland-stage.png','/creator-leaves.svg','/help/story.png','/help/font.png','/help/effects.png','/help/timeline.png','/help/reaction.png','/help/templates.png','/help/tutorial.png','/help/files.png','/ui-art/brand-face.webp','/ui-art/helper-welcome.webp','/ui-art/helper-warning.webp','/ui-art/helper-success.webp','/ui-art/workspace-backdrop.webp','/fan-watermarks/fan-work-zh.png','/fan-watermarks/fan-work-en.png','/fan-watermarks/fan-work-ko.png'].includes(path)||/^\/(?:audio-kit\/[a-z0-9-]+\.(?:ogg|wav|mp3)|licenses\/(?:audio|font)-[a-z0-9-]+\.txt|fonts\/(?:JingNanBoBoHei-Bold-2|NEXONLv1GothicBold|RocknRollOne-Regular|ONEMobilePOP-Regular)\.ttf)$/.test(path)||/^\/assets\/[a-zA-Z0-9_.-]+\.(?:js|mjs|css|wasm|png|webp)$/.test(path);};
 async function installShell(){
  // Development serves no manifest. Media storage must still activate there.
  let spec;try{const response=await fetch(MANIFEST,{cache:'no-store'});if(!response.ok||!response.headers.get('content-type')?.includes('application/json'))return;spec=await response.json();}catch{return;}
@@ -110,4 +110,4 @@ self.addEventListener('fetch',event=>{
  })());
 });
 
-// Isolated web build 90ebf1403700fa6424ae8f74c5e101b0e6a5bdcc17b66ff370c37f46255dc27c
+// Isolated web build 4b71ed1fbd3d75a7875b1752b8b00071cf43f9164631af6237c5bcd903e638f2

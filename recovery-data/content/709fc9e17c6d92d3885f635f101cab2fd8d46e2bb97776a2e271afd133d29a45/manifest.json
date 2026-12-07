@@ -1,0 +1,2769 @@
+{
+  "schema": "trickcal-apostle-album",
+  "version": "kr-12.3-murphy",
+  "sourceRelease": "KR 10.22",
+  "layout": {
+    "album": "layout/album-layout.json",
+    "call": "layout/call-layout.json",
+    "albumStrict": "layout/window-album-storage-strict.json"
+  },
+  "shared": {
+    "albumUi": {
+      "root": "shared/album-ui/",
+      "slotFrame": "shared/album-ui/Album_StorageBox_SlotFrame.png",
+      "phoneFrame": "shared/album-ui/Album_StorageBox_PhoneFrame.png",
+      "phoneDeco": "shared/album-ui/Album_StorageBox_PhoneDeco.png",
+      "paperBase": "shared/album-ui/Book_Main_BrownPaper2.png",
+      "paperDeco": "shared/album-ui/Book_Main_BrownPaper_Deco.png",
+      "paperLine": "shared/album-ui/Book_Main_BrownPaper_Line.png",
+      "font": "shared/font/ONE Mobile POP.ttf"
+    },
+    "smartphoneUi": {
+      "root": "shared/smartphone-ui/",
+      "frame": "shared/smartphone-ui/SmartPhone_Frame.png"
+    },
+    "audio": {
+      "root": "shared/audio/"
+    },
+    "windchime": {
+      "atlas": "windchime/Windchime.atlas.txt?v=87be9762ad93dbf9",
+      "skeleton": "windchime/Windchime.skel.bytes?v=9c2fdda35e4bcf06",
+      "texture": "windchime/Windchime.png",
+      "animations": [
+        "Idle",
+        "Spawn",
+        "Touch_L",
+        "Touch_R"
+      ]
+    }
+  },
+  "tribes": {
+    "Fairy": {
+      "storageBox": "tribes/Fairy/Album_StorageBox_Fairy.png",
+      "phoneWallpaper": "tribes/Fairy/SmartPhone_Wallpaper_Fairy.png",
+      "callBackdrop": "tribes/Fairy/SmartPhone_Wallpaper2_Fairy.png",
+      "callWallpaper": "tribes/Fairy/SmartPhone_Wallpaper3_Fairy.png"
+    },
+    "Furry": {
+      "storageBox": "tribes/Furry/Album_StorageBox_Furry.png",
+      "phoneWallpaper": "tribes/Furry/SmartPhone_Wallpaper_Furry.png",
+      "callBackdrop": "tribes/Furry/SmartPhone_Wallpaper2_Furry.png",
+      "callWallpaper": "tribes/Furry/SmartPhone_Wallpaper3_Furry.png"
+    },
+    "Elf": {
+      "storageBox": "tribes/Elf/Album_StorageBox_Elf.png",
+      "phoneWallpaper": "tribes/Elf/SmartPhone_Wallpaper_Elf.png",
+      "callBackdrop": "tribes/Elf/SmartPhone_Wallpaper2_Elf.png",
+      "callWallpaper": "tribes/Elf/SmartPhone_Wallpaper3_Elf.png"
+    },
+    "Spirit": {
+      "storageBox": "tribes/Spirit/Album_StorageBox_Spirit.png",
+      "phoneWallpaper": "tribes/Spirit/SmartPhone_Wallpaper_Spirit.png",
+      "callBackdrop": "tribes/Spirit/SmartPhone_Wallpaper2_Spirit.png",
+      "callWallpaper": "tribes/Spirit/SmartPhone_Wallpaper3_Spirit.png"
+    },
+    "Ghost": {
+      "storageBox": "tribes/Ghost/Album_StorageBox_Ghost.png",
+      "phoneWallpaper": "tribes/Ghost/SmartPhone_Wallpaper_Ghost.png",
+      "callBackdrop": "tribes/Ghost/SmartPhone_Wallpaper2_Ghost.png",
+      "callWallpaper": "tribes/Ghost/SmartPhone_Wallpaper3_Ghost.png"
+    },
+    "Dragon": {
+      "storageBox": "tribes/Dragon/Album_StorageBox_Dragon.png",
+      "phoneWallpaper": "tribes/Dragon/SmartPhone_Wallpaper_Dragon.png",
+      "callBackdrop": "tribes/Dragon/SmartPhone_Wallpaper2_Dragon.png",
+      "callWallpaper": "tribes/Dragon/SmartPhone_Wallpaper3_Dragon.png"
+    },
+    "Witch": {
+      "storageBox": "tribes/Witch/Album_StorageBox_Witch.png",
+      "phoneWallpaper": "tribes/Witch/SmartPhone_Wallpaper_Witch.png",
+      "callBackdrop": "tribes/Witch/SmartPhone_Wallpaper2_Witch.png",
+      "callWallpaper": "tribes/Witch/SmartPhone_Wallpaper3_Witch.png"
+    },
+    "Mystic": {
+      "storageBox": "tribes/Mystic/Album_StorageBox_Mystic.png",
+      "phoneWallpaper": "tribes/Mystic/SmartPhone_Wallpaper_Mystic.png",
+      "callBackdrop": "tribes/Mystic/SmartPhone_Wallpaper2_Mystic.png",
+      "callWallpaper": "tribes/Mystic/SmartPhone_Wallpaper3_Mystic.png"
+    }
+  },
+  "characters": {
+    "Alice": {
+      "assetCode": "Alice",
+      "voiceOwner": "Alice",
+      "textOwner": "Alice",
+      "tribe": "Ghost",
+      "present": "characters/Alice/present.png",
+      "phoneAvatar": "characters/Alice/phone-avatar.png",
+      "albumStrict": "characters/Alice/album-strict.webp",
+      "windchimeSkin": "Alice",
+      "loveCallKey": "LoveCall_Alice",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Mad",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Allet": {
+      "assetCode": "Allet",
+      "voiceOwner": "Allet",
+      "textOwner": "Allet",
+      "tribe": "Elf",
+      "present": "characters/Allet/present.png",
+      "phoneAvatar": "characters/Allet/phone-avatar.png",
+      "albumStrict": "characters/Allet/album-strict.webp",
+      "windchimeSkin": "Allet",
+      "loveCallKey": "LoveCall_Allet",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Naive",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Amelia": {
+      "assetCode": "Amelia",
+      "voiceOwner": "Amelia",
+      "textOwner": "Amelia",
+      "tribe": "Elf",
+      "present": "characters/Amelia/present.png",
+      "phoneAvatar": "characters/Amelia/phone-avatar.png",
+      "albumStrict": "characters/Amelia/album-strict.webp",
+      "windchimeSkin": "Amelia",
+      "loveCallKey": "LoveCall_Amelia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Cool",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "AmeliaR41": {
+      "assetCode": "AmeliaR41",
+      "voiceOwner": "AmeliaR41",
+      "textOwner": "AmeliaR41",
+      "tribe": "Elf",
+      "present": "characters/AmeliaR41/present.png",
+      "phoneAvatar": "characters/AmeliaR41/phone-avatar.png",
+      "albumStrict": "characters/AmeliaR41/album-strict.webp",
+      "windchimeSkin": "AmeliaR41",
+      "loveCallKey": "LoveCall_AmeliaR41",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Gloomy",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Aragnia": {
+      "assetCode": "Aragnia",
+      "voiceOwner": "Aragnia",
+      "textOwner": "Aragnia",
+      "tribe": "Dragon",
+      "present": "characters/Aragnia/present.png",
+      "phoneAvatar": "characters/Aragnia/phone-avatar.png",
+      "albumStrict": "characters/Aragnia/album-strict.webp",
+      "windchimeSkin": "Aragnia",
+      "loveCallKey": "LoveCall_Aragnia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Cool",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Arco": {
+      "assetCode": "Arco",
+      "voiceOwner": "Arco",
+      "textOwner": "Arco",
+      "tribe": "Spirit",
+      "present": "characters/Arco/present.png",
+      "phoneAvatar": "characters/Arco/phone-avatar.png",
+      "albumStrict": "characters/Arco/album-strict.webp",
+      "windchimeSkin": "Arco",
+      "loveCallKey": "LoveCall_Arco",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Jolly",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Arnet": {
+      "assetCode": "Arnet",
+      "voiceOwner": "Arnet",
+      "textOwner": "Arnet",
+      "tribe": "Dragon",
+      "present": "characters/Arnet/present.png",
+      "phoneAvatar": "characters/Arnet/phone-avatar.png",
+      "albumStrict": "characters/Arnet/album-strict.webp",
+      "windchimeSkin": "Arnet",
+      "loveCallKey": "LoveCall_Arnet",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Asana": {
+      "assetCode": "Asana",
+      "voiceOwner": "Asana",
+      "textOwner": "Asana",
+      "tribe": "Witch",
+      "present": "characters/Asana/present.png",
+      "phoneAvatar": "characters/Asana/phone-avatar.png",
+      "albumStrict": "characters/Asana/album-strict.webp",
+      "windchimeSkin": "Asana",
+      "loveCallKey": "LoveCall_Asana",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Gloomy",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Ashur": {
+      "assetCode": "Ashur",
+      "voiceOwner": "Ashur",
+      "textOwner": "Ashur",
+      "tribe": "Fairy",
+      "present": "characters/Ashur/present.png",
+      "phoneAvatar": "characters/Ashur/phone-avatar.png",
+      "albumStrict": "characters/Ashur/album-strict.webp",
+      "windchimeSkin": "Ashur",
+      "loveCallKey": "LoveCall_Ashur",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Gloomy",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "AshurMagi": {
+      "assetCode": "AshurMagi",
+      "voiceOwner": "AshurMagi",
+      "textOwner": "AshurMagi",
+      "tribe": "Fairy",
+      "present": "characters/AshurMagi/present.png",
+      "phoneAvatar": "characters/AshurMagi/phone-avatar.png",
+      "albumStrict": "characters/AshurMagi/album-strict.webp",
+      "windchimeSkin": "AshurMagi",
+      "loveCallKey": "LoveCall_AshurMagi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Jolly",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Aurora": {
+      "assetCode": "Aurora",
+      "voiceOwner": "Aurora",
+      "textOwner": "Aurora",
+      "tribe": "Spirit",
+      "present": "characters/Aurora/present.png",
+      "phoneAvatar": "characters/Aurora/phone-avatar.png",
+      "albumStrict": "characters/Aurora/album-strict.webp",
+      "windchimeSkin": "Aurora",
+      "loveCallKey": "LoveCall_Aurora",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Gloomy",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Aya": {
+      "assetCode": "Aya",
+      "voiceOwner": "Aya",
+      "textOwner": "Aya",
+      "tribe": "Witch",
+      "present": "characters/Aya/present.png",
+      "phoneAvatar": "characters/Aya/phone-avatar.png",
+      "albumStrict": "characters/Aya/album-strict.webp",
+      "windchimeSkin": "Aya",
+      "loveCallKey": "LoveCall_Aya",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Cool",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Ayla": {
+      "assetCode": "Ayla",
+      "voiceOwner": "Ayla",
+      "textOwner": "Ayla",
+      "tribe": "Spirit",
+      "present": "characters/Ayla/present.png",
+      "phoneAvatar": "characters/Ayla/phone-avatar.png",
+      "albumStrict": "characters/Ayla/album-strict.webp",
+      "windchimeSkin": "Ayla",
+      "loveCallKey": "LoveCall_Ayla",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Naive",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Bana": {
+      "assetCode": "Bana",
+      "voiceOwner": "Bana",
+      "textOwner": "Bana",
+      "tribe": "Furry",
+      "present": "characters/Bana/present.png",
+      "phoneAvatar": "characters/Bana/phone-avatar.png",
+      "albumStrict": "characters/Bana/album-strict.webp",
+      "windchimeSkin": "Bana",
+      "loveCallKey": "LoveCall_Bana",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Barie": {
+      "assetCode": "Barie",
+      "voiceOwner": "Barie",
+      "textOwner": "Barie",
+      "tribe": "Witch",
+      "present": "characters/Barie/present.png",
+      "phoneAvatar": "characters/Barie/phone-avatar.png",
+      "albumStrict": "characters/Barie/album-strict.webp",
+      "windchimeSkin": "Barie",
+      "loveCallKey": "LoveCall_Barie",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Gloomy",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Barong": {
+      "assetCode": "Barong",
+      "voiceOwner": "Barong",
+      "textOwner": "Barong",
+      "tribe": "Ghost",
+      "present": "characters/Barong/present.png",
+      "phoneAvatar": "characters/Barong/phone-avatar.png",
+      "albumStrict": "characters/Barong/album-strict.webp",
+      "windchimeSkin": "Barong",
+      "loveCallKey": "LoveCall_Barong",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Cool",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Belita": {
+      "assetCode": "Belita",
+      "voiceOwner": "Belita",
+      "textOwner": "Belita",
+      "tribe": "Witch",
+      "present": "characters/Belita/present.png",
+      "phoneAvatar": "characters/Belita/phone-avatar.png",
+      "albumStrict": "characters/Belita/album-strict.webp",
+      "windchimeSkin": "Belita",
+      "loveCallKey": "LoveCall_Belita",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Mad",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Belita_Fake": {
+      "assetCode": "Belita_Fake",
+      "voiceOwner": "Belita_Fake",
+      "textOwner": "Belita_Fake",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_Belita_Fake",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "Beni": {
+      "assetCode": "Beni",
+      "voiceOwner": "Beni",
+      "textOwner": "Beni",
+      "tribe": "Furry",
+      "present": "characters/Beni/present.png",
+      "phoneAvatar": "characters/Beni/phone-avatar.png",
+      "albumStrict": "characters/Beni/album-strict.webp",
+      "windchimeSkin": "Beni",
+      "loveCallKey": "LoveCall_Beni",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "BeniBeni": {
+      "assetCode": "BeniBeni",
+      "voiceOwner": "BeniBeni",
+      "textOwner": "BeniBeni",
+      "tribe": "Furry",
+      "present": "characters/BeniBeni/present.png",
+      "phoneAvatar": "characters/BeniBeni/phone-avatar.png",
+      "albumStrict": "characters/BeniBeni/album-strict.webp",
+      "windchimeSkin": "BeniBeni",
+      "loveCallKey": "LoveCall_BeniBeni",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Cool",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "BigWood": {
+      "assetCode": "BigWood",
+      "voiceOwner": "BigWood",
+      "textOwner": "BigWood",
+      "tribe": "Spirit",
+      "present": "characters/BigWood/present.png",
+      "phoneAvatar": "characters/BigWood/phone-avatar.png",
+      "albumStrict": "characters/BigWood/album-strict.webp",
+      "windchimeSkin": "BigWood",
+      "loveCallKey": "LoveCall_BigWood",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Naive",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Blanchet": {
+      "assetCode": "Blanchet",
+      "voiceOwner": "Blanchet",
+      "textOwner": "Blanchet",
+      "tribe": "Spirit",
+      "present": "characters/Blanchet/present.png",
+      "phoneAvatar": "characters/Blanchet/phone-avatar.png",
+      "albumStrict": "characters/Blanchet/album-strict.webp",
+      "windchimeSkin": "Blanchet",
+      "loveCallKey": "LoveCall_Blanchet",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Gloomy",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Butter": {
+      "assetCode": "Butter",
+      "voiceOwner": "Butter",
+      "textOwner": "Butter",
+      "tribe": "Furry",
+      "present": "characters/Butter/present.png",
+      "phoneAvatar": "characters/Butter/phone-avatar.png",
+      "albumStrict": "characters/Butter/album-strict.webp",
+      "windchimeSkin": "Butter",
+      "loveCallKey": "LoveCall_Butter",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Canna": {
+      "assetCode": "Canna",
+      "voiceOwner": "Canna",
+      "textOwner": "Canna",
+      "tribe": "Elf",
+      "present": "characters/Canna/present.png",
+      "phoneAvatar": "characters/Canna/phone-avatar.png",
+      "albumStrict": "characters/Canna/album-strict.webp",
+      "windchimeSkin": "Canna",
+      "loveCallKey": "LoveCall_Canna",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Jolly",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Canta": {
+      "assetCode": "Canta",
+      "voiceOwner": "Canta",
+      "textOwner": "Canta",
+      "tribe": "Fairy",
+      "present": "characters/Canta/present.png",
+      "phoneAvatar": "characters/Canta/phone-avatar.png",
+      "albumStrict": "characters/Canta/album-strict.webp",
+      "windchimeSkin": "Canta",
+      "loveCallKey": "LoveCall_Canta",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Cool",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Carren": {
+      "assetCode": "Carren",
+      "voiceOwner": "Carren",
+      "textOwner": "Carren",
+      "tribe": "Fairy",
+      "present": "characters/Carren/present.png",
+      "phoneAvatar": "characters/Carren/phone-avatar.png",
+      "albumStrict": "characters/Carren/album-strict.webp",
+      "windchimeSkin": "Carren",
+      "loveCallKey": "LoveCall_Carren",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Jolly",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Chloe": {
+      "assetCode": "Chloe",
+      "voiceOwner": "Chloe",
+      "textOwner": "Chloe",
+      "tribe": "Fairy",
+      "present": "characters/Chloe/present.png",
+      "phoneAvatar": "characters/Chloe/phone-avatar.png",
+      "albumStrict": "characters/Chloe/album-strict.webp",
+      "windchimeSkin": "Chloe",
+      "loveCallKey": "LoveCall_Chloe",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Mad",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Chopi": {
+      "assetCode": "Chopi",
+      "voiceOwner": "Chopi",
+      "textOwner": "Chopi",
+      "tribe": "Furry",
+      "present": "characters/Chopi/present.png",
+      "phoneAvatar": "characters/Chopi/phone-avatar.png",
+      "albumStrict": "characters/Chopi/album-strict.webp",
+      "windchimeSkin": "Chopi",
+      "loveCallKey": "LoveCall_Chopi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Gloomy",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "CrayonKnight": {
+      "assetCode": "CrayonKnight",
+      "voiceOwner": "CrayonKnight",
+      "textOwner": "CrayonKnight",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_CrayonKnight",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "Cuee": {
+      "assetCode": "Cuee",
+      "voiceOwner": "Cuee",
+      "textOwner": "Cuee",
+      "tribe": "Fairy",
+      "present": "characters/Cuee/present.png",
+      "phoneAvatar": "characters/Cuee/phone-avatar.png",
+      "albumStrict": "characters/Cuee/album-strict.webp",
+      "windchimeSkin": "Cuee",
+      "loveCallKey": "LoveCall_Cuee",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Naive",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Daya": {
+      "assetCode": "Daya",
+      "voiceOwner": "Daya",
+      "textOwner": "Daya",
+      "tribe": "Dragon",
+      "present": "characters/Daya/present.png",
+      "phoneAvatar": "characters/Daya/phone-avatar.png",
+      "albumStrict": "characters/Daya/album-strict.webp",
+      "windchimeSkin": "Daya",
+      "loveCallKey": "LoveCall_Daya",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Naive",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "DayaPureShine": {
+      "assetCode": "DayaPureShine",
+      "voiceOwner": "DayaPureShine",
+      "textOwner": "DayaPureShine",
+      "tribe": "Dragon",
+      "present": "characters/DayaPureShine/present.png",
+      "phoneAvatar": "characters/DayaPureShine/phone-avatar.png",
+      "albumStrict": "characters/DayaPureShine/album-strict.webp",
+      "windchimeSkin": "DayaPureShine",
+      "loveCallKey": "LoveCall_DayaPureShine",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Delia": {
+      "assetCode": "Delia",
+      "voiceOwner": "Delia",
+      "textOwner": "Delia",
+      "tribe": "Furry",
+      "present": "characters/Delia/present.png",
+      "phoneAvatar": "characters/Delia/phone-avatar.png",
+      "albumStrict": "characters/Delia/album-strict.webp",
+      "windchimeSkin": "Delia",
+      "loveCallKey": "LoveCall_Delia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Naive",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Diana": {
+      "assetCode": "Diana",
+      "voiceOwner": "Diana",
+      "textOwner": "Diana",
+      "tribe": "Furry",
+      "present": "characters/Diana/present.png",
+      "phoneAvatar": "characters/Diana/phone-avatar.png",
+      "albumStrict": "characters/Diana/album-strict.webp",
+      "windchimeSkin": "Diana",
+      "loveCallKey": "LoveCall_Diana",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Mad",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "DianaYester": {
+      "assetCode": "DianaYester",
+      "voiceOwner": "DianaYester",
+      "textOwner": "DianaYester",
+      "tribe": "Furry",
+      "present": "characters/DianaYester/present.png",
+      "phoneAvatar": "characters/DianaYester/phone-avatar.png",
+      "albumStrict": "characters/DianaYester/album-strict.webp",
+      "windchimeSkin": "DianaYester",
+      "loveCallKey": "LoveCall_DianaYester",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Cool",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Ed": {
+      "assetCode": "Ed",
+      "voiceOwner": "Ed",
+      "textOwner": "Ed",
+      "tribe": "Elf",
+      "present": "characters/Ed/present.png",
+      "phoneAvatar": "characters/Ed/phone-avatar.png",
+      "albumStrict": "characters/Ed/album-strict.webp",
+      "windchimeSkin": "Ed",
+      "loveCallKey": "LoveCall_Ed",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Cool",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "EdRehab": {
+      "assetCode": "EdRehab",
+      "voiceOwner": "EdRehab",
+      "textOwner": "EdRehab",
+      "tribe": "Elf",
+      "present": "characters/EdRehab/present.png",
+      "phoneAvatar": "characters/EdRehab/phone-avatar.png",
+      "albumStrict": "characters/EdRehab/album-strict.webp",
+      "windchimeSkin": "EdRehab",
+      "loveCallKey": "LoveCall_EdRehab",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Naive",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Eisia": {
+      "assetCode": "Eisia",
+      "voiceOwner": "Eisia",
+      "textOwner": "Eisia",
+      "tribe": "Elf",
+      "present": "characters/Eisia/present.png",
+      "phoneAvatar": "characters/Eisia/phone-avatar.png",
+      "albumStrict": "characters/Eisia/album-strict.webp",
+      "windchimeSkin": "Eisia",
+      "loveCallKey": "LoveCall_Eisia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Cool",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "EisiaFridge": {
+      "assetCode": "EisiaFridge",
+      "voiceOwner": "EisiaFridge",
+      "textOwner": "EisiaFridge",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_EisiaFridge",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "Elena": {
+      "assetCode": "Elena",
+      "voiceOwner": "Elena",
+      "textOwner": "Elena",
+      "tribe": "Elf",
+      "present": "characters/Elena/present.png",
+      "phoneAvatar": "characters/Elena/phone-avatar.png",
+      "albumStrict": "characters/Elena/album-strict.webp",
+      "windchimeSkin": "Elena",
+      "loveCallKey": "LoveCall_Elena",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Cool",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Epica": {
+      "assetCode": "Epica",
+      "voiceOwner": "Epica",
+      "textOwner": "Epica",
+      "tribe": "Furry",
+      "present": "characters/Epica/present.png",
+      "phoneAvatar": "characters/Epica/phone-avatar.png",
+      "albumStrict": "characters/Epica/album-strict.webp",
+      "windchimeSkin": "Epica",
+      "loveCallKey": "LoveCall_Epica",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Erpin": {
+      "assetCode": "Erpin",
+      "voiceOwner": "Erpin",
+      "textOwner": "Erpin",
+      "tribe": "Fairy",
+      "present": "characters/Erpin/present.png",
+      "phoneAvatar": "characters/Erpin/phone-avatar.png",
+      "albumStrict": "characters/Erpin/album-strict.webp",
+      "windchimeSkin": "Erpin",
+      "loveCallKey": "LoveCall_Erpin",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Naive",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Erpin_Fake": {
+      "assetCode": "Erpin_Fake",
+      "voiceOwner": "Erpin_Fake",
+      "textOwner": "Erpin_Fake",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_Erpin_Fake",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "ErpinRoyale": {
+      "assetCode": "ErpinRoyale",
+      "voiceOwner": "ErpinRoyale",
+      "textOwner": "ErpinRoyale",
+      "tribe": "Fairy",
+      "present": "characters/ErpinRoyale/present.png",
+      "phoneAvatar": "characters/ErpinRoyale/phone-avatar.png",
+      "albumStrict": "characters/ErpinRoyale/album-strict.webp",
+      "windchimeSkin": "ErpinRoyale",
+      "loveCallKey": "LoveCall_ErpinRoyale",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Naive",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Espi": {
+      "assetCode": "Espi",
+      "voiceOwner": "Espi",
+      "textOwner": "Espi",
+      "tribe": "Ghost",
+      "present": "characters/Espi/present.png",
+      "phoneAvatar": "characters/Espi/phone-avatar.png",
+      "albumStrict": "characters/Espi/album-strict.webp",
+      "windchimeSkin": "Espi",
+      "loveCallKey": "LoveCall_Espi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Cool",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Festa": {
+      "assetCode": "Festa",
+      "voiceOwner": "Festa",
+      "textOwner": "Festa",
+      "tribe": "Elf",
+      "present": "characters/Festa/present.png",
+      "phoneAvatar": "characters/Festa/phone-avatar.png",
+      "albumStrict": "characters/Festa/album-strict.webp",
+      "windchimeSkin": "Festa",
+      "loveCallKey": "LoveCall_Festa",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Gloomy",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Fricle": {
+      "assetCode": "Fricle",
+      "voiceOwner": "Fricle",
+      "textOwner": "Fricle",
+      "tribe": "Witch",
+      "present": "characters/Fricle/present.png",
+      "phoneAvatar": "characters/Fricle/phone-avatar.png",
+      "albumStrict": "characters/Fricle/album-strict.webp",
+      "windchimeSkin": "Fricle",
+      "loveCallKey": "LoveCall_Fricle",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Cool",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Gabia": {
+      "assetCode": "Gabia",
+      "voiceOwner": "Gabia",
+      "textOwner": "Gabia",
+      "tribe": "Spirit",
+      "present": "characters/Gabia/present.png",
+      "phoneAvatar": "characters/Gabia/phone-avatar.png",
+      "albumStrict": "characters/Gabia/album-strict.webp",
+      "windchimeSkin": "Gabia",
+      "loveCallKey": "LoveCall_Gabia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Naive",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Guin": {
+      "assetCode": "Guin",
+      "voiceOwner": "Guin",
+      "textOwner": "Guin",
+      "tribe": "Furry",
+      "present": "characters/Guin/present.png",
+      "phoneAvatar": "characters/Guin/phone-avatar.png",
+      "albumStrict": "characters/Guin/album-strict.webp",
+      "windchimeSkin": "Guin",
+      "loveCallKey": "LoveCall_Guin",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Cool",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Haley": {
+      "assetCode": "Haley",
+      "voiceOwner": "Haley",
+      "textOwner": "Haley",
+      "tribe": "Elf",
+      "present": "characters/Haley/present.png",
+      "phoneAvatar": "characters/Haley/phone-avatar.png",
+      "albumStrict": "characters/Haley/album-strict.webp",
+      "windchimeSkin": "Haley",
+      "loveCallKey": "LoveCall_Haley",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Naive",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "HaleySane": {
+      "assetCode": "HaleySane",
+      "voiceOwner": "HaleySane",
+      "textOwner": "HaleySane",
+      "tribe": "Elf",
+      "present": "characters/HaleySane/present.png",
+      "phoneAvatar": "characters/HaleySane/phone-avatar.png",
+      "albumStrict": "characters/HaleySane/album-strict.webp",
+      "windchimeSkin": "HaleySane",
+      "loveCallKey": "LoveCall_HaleySane",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Mad",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Heidi": {
+      "assetCode": "Heidi",
+      "voiceOwner": "Heidi",
+      "textOwner": "Heidi",
+      "tribe": "Elf",
+      "present": "characters/Heidi/present.png",
+      "phoneAvatar": "characters/Heidi/phone-avatar.png",
+      "albumStrict": "characters/Heidi/album-strict.webp",
+      "windchimeSkin": "Heidi",
+      "loveCallKey": "LoveCall_Heidi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Mad",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Hilde": {
+      "assetCode": "Hilde",
+      "voiceOwner": "Hilde",
+      "textOwner": "Hilde",
+      "tribe": "Elf",
+      "present": "characters/Hilde/present.png",
+      "phoneAvatar": "characters/Hilde/phone-avatar.png",
+      "albumStrict": "characters/Hilde/album-strict.webp",
+      "windchimeSkin": "Hilde",
+      "loveCallKey": "LoveCall_Hilde",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Gloomy",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Ifrit": {
+      "assetCode": "Ifrit",
+      "voiceOwner": "Ifrit",
+      "textOwner": "Ifrit",
+      "tribe": "Spirit",
+      "present": "characters/Ifrit/present.png",
+      "phoneAvatar": "characters/Ifrit/phone-avatar.png",
+      "albumStrict": "characters/Ifrit/album-strict.webp",
+      "windchimeSkin": "Ifrit",
+      "loveCallKey": "LoveCall_Ifrit",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Mad",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Inkle": {
+      "assetCode": "Inkle",
+      "voiceOwner": "Inkle",
+      "textOwner": "Inkle",
+      "tribe": "Spirit",
+      "present": "characters/Inkle/present.png",
+      "phoneAvatar": "characters/Inkle/phone-avatar.png",
+      "albumStrict": "characters/Inkle/album-strict.webp",
+      "windchimeSkin": "Inkle",
+      "loveCallKey": "LoveCall_Inkle",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Cool",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Jade": {
+      "assetCode": "Jade",
+      "voiceOwner": "Jade",
+      "textOwner": "Jade",
+      "tribe": "Dragon",
+      "present": "characters/Jade/present.png",
+      "phoneAvatar": "characters/Jade/phone-avatar.png",
+      "albumStrict": "characters/Jade/album-strict.webp",
+      "windchimeSkin": "Jade",
+      "loveCallKey": "LoveCall_Jade",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Cool",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Joanne": {
+      "assetCode": "Joanne",
+      "voiceOwner": "Joanne",
+      "textOwner": "Joanne",
+      "tribe": "Fairy",
+      "present": "characters/Joanne/present.png",
+      "phoneAvatar": "characters/Joanne/phone-avatar.png",
+      "albumStrict": "characters/Joanne/album-strict.webp",
+      "windchimeSkin": "Joanne",
+      "loveCallKey": "LoveCall_Joanne",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Gloomy",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Jubee": {
+      "assetCode": "Jubee",
+      "voiceOwner": "Jubee",
+      "textOwner": "Jubee",
+      "tribe": "Spirit",
+      "present": "characters/Jubee/present.png",
+      "phoneAvatar": "characters/Jubee/phone-avatar.png",
+      "albumStrict": "characters/Jubee/album-strict.webp",
+      "windchimeSkin": "Jubee",
+      "loveCallKey": "LoveCall_Jubee",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Jolly",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Kathy": {
+      "assetCode": "Kathy",
+      "voiceOwner": "Kathy",
+      "textOwner": "Kathy",
+      "tribe": "Elf",
+      "present": "characters/Kathy/present.png",
+      "phoneAvatar": "characters/Kathy/phone-avatar.png",
+      "albumStrict": "characters/Kathy/album-strict.webp",
+      "windchimeSkin": "Kathy",
+      "loveCallKey": "LoveCall_Kathy",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Naive",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Kidian": {
+      "assetCode": "Kidian",
+      "voiceOwner": "Kidian",
+      "textOwner": "Kidian",
+      "tribe": "Dragon",
+      "present": "characters/Kidian/present.png",
+      "phoneAvatar": "characters/Kidian/phone-avatar.png",
+      "albumStrict": "characters/Kidian/album-strict.webp",
+      "windchimeSkin": "Kidian",
+      "loveCallKey": "LoveCall_Kidian",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Gloomy",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Kishya": {
+      "assetCode": "Kishya",
+      "voiceOwner": "Kishya",
+      "textOwner": "Kishya",
+      "tribe": "Ghost",
+      "present": "characters/Kishya/present.png",
+      "phoneAvatar": "characters/Kishya/phone-avatar.png",
+      "albumStrict": "characters/Kishya/album-strict.webp",
+      "windchimeSkin": "Kishya",
+      "loveCallKey": "LoveCall_Kishya",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Gloomy",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Kommy": {
+      "assetCode": "Kommy",
+      "voiceOwner": "Kommy",
+      "textOwner": "Kommy",
+      "tribe": "Furry",
+      "present": "characters/Kommy/present.png",
+      "phoneAvatar": "characters/Kommy/phone-avatar.png",
+      "albumStrict": "characters/Kommy/album-strict.webp",
+      "windchimeSkin": "Kommy",
+      "loveCallKey": "LoveCall_Kommy",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Gloomy",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Kommy_Fake": {
+      "assetCode": "Kommy_Fake",
+      "voiceOwner": "Kommy_Fake",
+      "textOwner": "Kommy_Fake",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_Kommy_Fake",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "KommySwim": {
+      "assetCode": "KommySwim",
+      "voiceOwner": "KommySwim",
+      "textOwner": "KommySwim",
+      "tribe": "Furry",
+      "present": "characters/KommySwim/present.png",
+      "phoneAvatar": "characters/KommySwim/phone-avatar.png",
+      "albumStrict": "characters/KommySwim/album-strict.webp",
+      "windchimeSkin": "KommySwim",
+      "loveCallKey": "LoveCall_KommySwim",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Cool",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Kyarot": {
+      "assetCode": "Kyarot",
+      "voiceOwner": "Kyarot",
+      "textOwner": "Kyarot",
+      "tribe": "Fairy",
+      "present": "characters/Kyarot/present.png",
+      "phoneAvatar": "characters/Kyarot/phone-avatar.png",
+      "albumStrict": "characters/Kyarot/album-strict.webp",
+      "windchimeSkin": "Kyarot",
+      "loveCallKey": "LoveCall_Kyarot",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Naive",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Laika": {
+      "assetCode": "Laika",
+      "voiceOwner": "Laika",
+      "textOwner": "Laika",
+      "tribe": "Spirit",
+      "present": "characters/Laika/present.png",
+      "phoneAvatar": "characters/Laika/phone-avatar.png",
+      "albumStrict": "characters/Laika/album-strict.webp",
+      "windchimeSkin": "Laika",
+      "loveCallKey": "LoveCall_Laika",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Naive",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Lazy": {
+      "assetCode": "Lazy",
+      "voiceOwner": "Lazy",
+      "textOwner": "Lazy",
+      "tribe": "Elf",
+      "present": "characters/Lazy/present.png",
+      "phoneAvatar": "characters/Lazy/phone-avatar.png",
+      "albumStrict": "characters/Lazy/album-strict.webp",
+      "windchimeSkin": "Lazy",
+      "loveCallKey": "LoveCall_Lazy",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Cool",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Leets": {
+      "assetCode": "Leets",
+      "voiceOwner": "Leets",
+      "textOwner": "Leets",
+      "tribe": "Dragon",
+      "present": "characters/Leets/present.png",
+      "phoneAvatar": "characters/Leets/phone-avatar.png",
+      "albumStrict": "characters/Leets/album-strict.webp",
+      "windchimeSkin": "Leets",
+      "loveCallKey": "LoveCall_Leets",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Lethe": {
+      "assetCode": "Lethe",
+      "voiceOwner": "Lethe",
+      "textOwner": "Lethe",
+      "tribe": "Ghost",
+      "present": "characters/Lethe/present.png",
+      "phoneAvatar": "characters/Lethe/phone-avatar.png",
+      "albumStrict": "characters/Lethe/album-strict.webp",
+      "windchimeSkin": "Lethe",
+      "loveCallKey": "LoveCall_Lethe",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Cool",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Levi": {
+      "assetCode": "Levi",
+      "voiceOwner": "Levi",
+      "textOwner": "Levi",
+      "tribe": "Witch",
+      "present": "characters/Levi/present.png",
+      "phoneAvatar": "characters/Levi/phone-avatar.png",
+      "albumStrict": "characters/Levi/album-strict.webp",
+      "windchimeSkin": "Levi",
+      "loveCallKey": "LoveCall_Levi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Gloomy",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "LeviGraduate": {
+      "assetCode": "LeviGraduate",
+      "voiceOwner": "LeviGraduate",
+      "textOwner": "LeviGraduate",
+      "tribe": "Witch",
+      "present": "characters/LeviGraduate/present.png",
+      "phoneAvatar": "characters/LeviGraduate/phone-avatar.png",
+      "albumStrict": "characters/LeviGraduate/album-strict.webp",
+      "windchimeSkin": "LeviGraduate",
+      "loveCallKey": "LoveCall_LeviGraduate",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Jolly",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Lion": {
+      "assetCode": "Lion",
+      "voiceOwner": "Lion",
+      "textOwner": "Lion",
+      "tribe": "Furry",
+      "present": "characters/Lion/present.png",
+      "phoneAvatar": "characters/Lion/phone-avatar.png",
+      "albumStrict": "characters/Lion/album-strict.webp",
+      "windchimeSkin": "Lion",
+      "loveCallKey": "LoveCall_Lion",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Gloomy",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "MaestroMK2": {
+      "assetCode": "MaestroMK2",
+      "voiceOwner": "MaestroMK2",
+      "textOwner": "MaestroMK2",
+      "tribe": "Elf",
+      "present": "characters/MaestroMK2/present.png",
+      "phoneAvatar": "characters/MaestroMK2/phone-avatar.png",
+      "albumStrict": "characters/MaestroMK2/album-strict.webp",
+      "windchimeSkin": "MaestroMK2",
+      "loveCallKey": "LoveCall_MaestroMK2",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Mad",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Mago": {
+      "assetCode": "Mago",
+      "voiceOwner": "Mago",
+      "textOwner": "Mago",
+      "tribe": "Furry",
+      "present": "characters/Mago/present.png",
+      "phoneAvatar": "characters/Mago/phone-avatar.png",
+      "albumStrict": "characters/Mago/album-strict.webp",
+      "windchimeSkin": "Mago",
+      "loveCallKey": "LoveCall_Mago",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Naive",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Maison": {
+      "assetCode": "Maison",
+      "voiceOwner": "Maison",
+      "textOwner": "Maison",
+      "tribe": "Ghost",
+      "present": "characters/Maison/present.png",
+      "phoneAvatar": "characters/Maison/phone-avatar.png",
+      "albumStrict": "characters/Maison/album-strict.webp",
+      "windchimeSkin": "Maison",
+      "loveCallKey": "LoveCall_Maison",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Mad",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Makasha": {
+      "assetCode": "Makasha",
+      "voiceOwner": "Makasha",
+      "textOwner": "Makasha",
+      "tribe": "Witch",
+      "present": "characters/Makasha/present.png",
+      "phoneAvatar": "characters/Makasha/phone-avatar.png",
+      "albumStrict": "characters/Makasha/album-strict.webp",
+      "windchimeSkin": "Makasha",
+      "loveCallKey": "LoveCall_Makasha",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Jolly",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Marie": {
+      "assetCode": "Marie",
+      "voiceOwner": "Marie",
+      "textOwner": "Marie",
+      "tribe": "Fairy",
+      "present": "characters/Marie/present.png",
+      "phoneAvatar": "characters/Marie/phone-avatar.png",
+      "albumStrict": "characters/Marie/album-strict.webp",
+      "windchimeSkin": "Marie",
+      "loveCallKey": "LoveCall_Marie",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Jolly",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Mayo": {
+      "assetCode": "Mayo",
+      "voiceOwner": "Mayo",
+      "textOwner": "Mayo",
+      "tribe": "Fairy",
+      "present": "characters/Mayo/present.png",
+      "phoneAvatar": "characters/Mayo/phone-avatar.png",
+      "albumStrict": "characters/Mayo/album-strict.webp",
+      "windchimeSkin": "Mayo",
+      "loveCallKey": "LoveCall_Mayo",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Mad",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Mayo_Fake": {
+      "assetCode": "Mayo_Fake",
+      "voiceOwner": "Mayo_Fake",
+      "textOwner": "Mayo_Fake",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_Mayo_Fake",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "MayoCool": {
+      "assetCode": "MayoCool",
+      "voiceOwner": "MayoCool",
+      "textOwner": "MayoCool",
+      "tribe": "Fairy",
+      "present": "characters/MayoCool/present.png",
+      "phoneAvatar": "characters/MayoCool/phone-avatar.png",
+      "albumStrict": "characters/MayoCool/album-strict.webp",
+      "windchimeSkin": "MayoCool",
+      "loveCallKey": "LoveCall_MayoCool",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Naive",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Meluna": {
+      "assetCode": "Meluna",
+      "voiceOwner": "Meluna",
+      "textOwner": "Meluna",
+      "tribe": "Spirit",
+      "present": "characters/Meluna/present.png",
+      "phoneAvatar": "characters/Meluna/phone-avatar.png",
+      "albumStrict": "characters/Meluna/album-strict.webp",
+      "windchimeSkin": "Meluna",
+      "loveCallKey": "LoveCall_Meluna",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Cool",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Miro": {
+      "assetCode": "Miro",
+      "voiceOwner": "Miro",
+      "textOwner": "Miro",
+      "tribe": "Spirit",
+      "present": "characters/Miro/present.png",
+      "phoneAvatar": "characters/Miro/phone-avatar.png",
+      "albumStrict": "characters/Miro/album-strict.webp",
+      "windchimeSkin": "Miro",
+      "loveCallKey": "LoveCall_Miro",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Jolly",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Momo": {
+      "assetCode": "Momo",
+      "voiceOwner": "Momo",
+      "textOwner": "Momo",
+      "tribe": "Furry",
+      "present": "characters/Momo/present.png",
+      "phoneAvatar": "characters/Momo/phone-avatar.png",
+      "albumStrict": "characters/Momo/album-strict.webp",
+      "windchimeSkin": "Momo",
+      "loveCallKey": "LoveCall_Momo",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Mute": {
+      "assetCode": "Mute",
+      "voiceOwner": "Mute",
+      "textOwner": "Mute",
+      "tribe": "Spirit",
+      "present": "characters/Mute/present.png",
+      "phoneAvatar": "characters/Mute/phone-avatar.png",
+      "albumStrict": "characters/Mute/album-strict.webp",
+      "windchimeSkin": "Mute",
+      "loveCallKey": "LoveCall_Mute",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Naive",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Mynx": {
+      "assetCode": "Mynx",
+      "voiceOwner": "Mynx",
+      "textOwner": "Mynx",
+      "tribe": "Furry",
+      "present": "characters/Mynx/present.png",
+      "phoneAvatar": "characters/Mynx/phone-avatar.png",
+      "albumStrict": "characters/Mynx/album-strict.webp",
+      "windchimeSkin": "Mynx",
+      "loveCallKey": "LoveCall_Mynx",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Naia": {
+      "assetCode": "Naia",
+      "voiceOwner": "Naia",
+      "textOwner": "Naia",
+      "tribe": "Spirit",
+      "present": "characters/Naia/present.png",
+      "phoneAvatar": "characters/Naia/phone-avatar.png",
+      "albumStrict": "characters/Naia/album-strict.webp",
+      "windchimeSkin": "Naia",
+      "loveCallKey": "LoveCall_Naia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Naive",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Ner": {
+      "assetCode": "Ner",
+      "voiceOwner": "Ner",
+      "textOwner": "Ner",
+      "tribe": "Fairy",
+      "present": "characters/Ner/present.png",
+      "phoneAvatar": "characters/Ner/phone-avatar.png",
+      "albumStrict": "characters/Ner/album-strict.webp",
+      "windchimeSkin": "Ner",
+      "loveCallKey": "LoveCall_Ner",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Mad",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "NerRage": {
+      "assetCode": "NerRage",
+      "voiceOwner": "NerRage",
+      "textOwner": "NerRage",
+      "tribe": "Fairy",
+      "present": "characters/NerRage/present.png",
+      "phoneAvatar": "characters/NerRage/phone-avatar.png",
+      "albumStrict": "characters/NerRage/album-strict.webp",
+      "windchimeSkin": "NerRage",
+      "loveCallKey": "LoveCall_NerRage",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Jolly",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Neti": {
+      "assetCode": "Neti",
+      "voiceOwner": "Neti",
+      "textOwner": "Neti",
+      "tribe": "Dragon",
+      "present": "characters/Neti/present.png",
+      "phoneAvatar": "characters/Neti/phone-avatar.png",
+      "albumStrict": "characters/Neti/album-strict.webp",
+      "windchimeSkin": "Neti",
+      "loveCallKey": "LoveCall_Neti",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Nicole": {
+      "assetCode": "Nicole",
+      "voiceOwner": "Nicole",
+      "textOwner": "Nicole",
+      "tribe": "Spirit",
+      "present": "characters/Nicole/present.png",
+      "phoneAvatar": "characters/Nicole/phone-avatar.png",
+      "albumStrict": "characters/Nicole/album-strict.webp",
+      "windchimeSkin": "Nicole",
+      "loveCallKey": "LoveCall_Nicole",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Cool",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Opal": {
+      "assetCode": "Opal",
+      "voiceOwner": "Opal",
+      "textOwner": "Opal",
+      "tribe": "Dragon",
+      "present": "characters/Opal/present.png",
+      "phoneAvatar": "characters/Opal/phone-avatar.png",
+      "albumStrict": "characters/Opal/album-strict.webp",
+      "windchimeSkin": "Opal",
+      "loveCallKey": "LoveCall_Opal",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Naive",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Orr": {
+      "assetCode": "Orr",
+      "voiceOwner": "Orr",
+      "textOwner": "Orr",
+      "tribe": "Elf",
+      "present": "characters/Orr/present.png",
+      "phoneAvatar": "characters/Orr/phone-avatar.png",
+      "albumStrict": "characters/Orr/album-strict.webp",
+      "windchimeSkin": "Orr",
+      "loveCallKey": "LoveCall_Orr",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Gloomy",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Patula": {
+      "assetCode": "Patula",
+      "voiceOwner": "Patula",
+      "textOwner": "Patula",
+      "tribe": "Fairy",
+      "present": "characters/Patula/present.png",
+      "phoneAvatar": "characters/Patula/phone-avatar.png",
+      "albumStrict": "characters/Patula/album-strict.webp",
+      "windchimeSkin": "Patula",
+      "loveCallKey": "LoveCall_Patula",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Cool",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Picora": {
+      "assetCode": "Picora",
+      "voiceOwner": "Picora",
+      "textOwner": "Picora",
+      "tribe": "Witch",
+      "present": "characters/Picora/present.png",
+      "phoneAvatar": "characters/Picora/phone-avatar.png",
+      "albumStrict": "characters/Picora/album-strict.webp",
+      "windchimeSkin": "Picora",
+      "loveCallKey": "LoveCall_Picora",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Cool",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Pira": {
+      "assetCode": "Pira",
+      "voiceOwner": "Pira",
+      "textOwner": "Pira",
+      "tribe": "Dragon",
+      "present": "characters/Pira/present.png",
+      "phoneAvatar": "characters/Pira/phone-avatar.png",
+      "albumStrict": "characters/Pira/album-strict.webp",
+      "windchimeSkin": "Pira",
+      "loveCallKey": "LoveCall_Pira",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Polan": {
+      "assetCode": "Polan",
+      "voiceOwner": "Polan",
+      "textOwner": "Polan",
+      "tribe": "Fairy",
+      "present": "characters/Polan/present.png",
+      "phoneAvatar": "characters/Polan/phone-avatar.png",
+      "albumStrict": "characters/Polan/album-strict.webp",
+      "windchimeSkin": "Polan",
+      "loveCallKey": "LoveCall_Polan",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Mad",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Posher": {
+      "assetCode": "Posher",
+      "voiceOwner": "Posher",
+      "textOwner": "Posher",
+      "tribe": "Witch",
+      "present": "characters/Posher/present.png",
+      "phoneAvatar": "characters/Posher/phone-avatar.png",
+      "albumStrict": "characters/Posher/album-strict.webp",
+      "windchimeSkin": "Posher",
+      "loveCallKey": "LoveCall_Posher",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Gloomy",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Ran": {
+      "assetCode": "Ran",
+      "voiceOwner": "Ran",
+      "textOwner": "Ran",
+      "tribe": "Furry",
+      "present": "characters/Ran/present.png",
+      "phoneAvatar": "characters/Ran/phone-avatar.png",
+      "albumStrict": "characters/Ran/album-strict.webp",
+      "windchimeSkin": "Ran",
+      "loveCallKey": "LoveCall_Ran",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Naive",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Renewa": {
+      "assetCode": "Renewa",
+      "voiceOwner": "Renewa",
+      "textOwner": "Renewa",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_Renewa",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "RenewaAwaken": {
+      "assetCode": "RenewaAwaken",
+      "voiceOwner": "RenewaAwaken",
+      "textOwner": "RenewaAwaken",
+      "tribe": "Elf",
+      "present": "characters/RenewaAwaken/present.png",
+      "phoneAvatar": "characters/RenewaAwaken/phone-avatar.png",
+      "albumStrict": "characters/RenewaAwaken/album-strict.webp",
+      "windchimeSkin": "RenewaAwaken",
+      "loveCallKey": "LoveCall_RenewaAwaken",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Mad",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Ricota": {
+      "assetCode": "Ricota",
+      "voiceOwner": "Ricota",
+      "textOwner": "Ricota",
+      "tribe": "Fairy",
+      "present": "characters/Ricota/present.png",
+      "phoneAvatar": "characters/Ricota/phone-avatar.png",
+      "albumStrict": "characters/Ricota/album-strict.webp",
+      "windchimeSkin": "Ricota",
+      "loveCallKey": "LoveCall_Ricota",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Cool",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Rim": {
+      "assetCode": "Rim",
+      "voiceOwner": "Rim",
+      "textOwner": "Rim",
+      "tribe": "Ghost",
+      "present": "characters/Rim/present.png",
+      "phoneAvatar": "characters/Rim/phone-avatar.png",
+      "albumStrict": "characters/Rim/album-strict.webp",
+      "windchimeSkin": "Rim",
+      "loveCallKey": "LoveCall_Rim",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Gloomy",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "RimChaos": {
+      "assetCode": "RimChaos",
+      "voiceOwner": "RimChaos",
+      "textOwner": "RimChaos",
+      "tribe": "Ghost",
+      "present": "characters/RimChaos/present.png",
+      "phoneAvatar": "characters/RimChaos/phone-avatar.png",
+      "albumStrict": "characters/RimChaos/album-strict.webp",
+      "windchimeSkin": "RimChaos",
+      "loveCallKey": "LoveCall_RimChaos",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Mad",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Risty": {
+      "assetCode": "Risty",
+      "voiceOwner": "Risty",
+      "textOwner": "Risty",
+      "tribe": "Elf",
+      "present": "characters/Risty/present.png",
+      "phoneAvatar": "characters/Risty/phone-avatar.png",
+      "albumStrict": "characters/Risty/album-strict.webp",
+      "windchimeSkin": "Risty",
+      "loveCallKey": "LoveCall_Risty",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Gloomy",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Rohne": {
+      "assetCode": "Rohne",
+      "voiceOwner": "Rohne",
+      "textOwner": "Rohne",
+      "tribe": "Elf",
+      "present": "characters/Rohne/present.png",
+      "phoneAvatar": "characters/Rohne/phone-avatar.png",
+      "albumStrict": "characters/Rohne/album-strict.webp",
+      "windchimeSkin": "Rohne",
+      "loveCallKey": "LoveCall_Rohne",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Naive",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "RohneMayor": {
+      "assetCode": "RohneMayor",
+      "voiceOwner": "RohneMayor",
+      "textOwner": "RohneMayor",
+      "tribe": "Elf",
+      "present": "characters/RohneMayor/present.png",
+      "phoneAvatar": "characters/RohneMayor/phone-avatar.png",
+      "albumStrict": "characters/RohneMayor/album-strict.webp",
+      "windchimeSkin": "RohneMayor",
+      "loveCallKey": "LoveCall_RohneMayor",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Gloomy",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Rollett": {
+      "assetCode": "Rollett",
+      "voiceOwner": "Rollett",
+      "textOwner": "Rollett",
+      "tribe": "Witch",
+      "present": "characters/Rollett/present.png",
+      "phoneAvatar": "characters/Rollett/phone-avatar.png",
+      "albumStrict": "characters/Rollett/album-strict.webp",
+      "windchimeSkin": "Rollett",
+      "loveCallKey": "LoveCall_Rollett",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Mad",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Ronnie": {
+      "assetCode": "Ronnie",
+      "voiceOwner": "Ronnie",
+      "textOwner": "Ronnie",
+      "tribe": "Fairy",
+      "present": "characters/Ronnie/present.png",
+      "phoneAvatar": "characters/Ronnie/phone-avatar.png",
+      "albumStrict": "characters/Ronnie/album-strict.webp",
+      "windchimeSkin": "Ronnie",
+      "loveCallKey": "LoveCall_Ronnie",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Mad",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Rude": {
+      "assetCode": "Rude",
+      "voiceOwner": "Rude",
+      "textOwner": "Rude",
+      "tribe": "Dragon",
+      "present": "characters/Rude/present.png",
+      "phoneAvatar": "characters/Rude/phone-avatar.png",
+      "albumStrict": "characters/Rude/album-strict.webp",
+      "windchimeSkin": "Rude",
+      "loveCallKey": "LoveCall_Rude",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Jolly",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Rufo": {
+      "assetCode": "Rufo",
+      "voiceOwner": "Rufo",
+      "textOwner": "Rufo",
+      "tribe": "Furry",
+      "present": "characters/Rufo/present.png",
+      "phoneAvatar": "characters/Rufo/phone-avatar.png",
+      "albumStrict": "characters/Rufo/album-strict.webp",
+      "windchimeSkin": "Rufo",
+      "loveCallKey": "LoveCall_Rufo",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Sari": {
+      "assetCode": "Sari",
+      "voiceOwner": "Sari",
+      "textOwner": "Sari",
+      "tribe": "Ghost",
+      "present": "characters/Sari/present.png",
+      "phoneAvatar": "characters/Sari/phone-avatar.png",
+      "albumStrict": "characters/Sari/album-strict.webp",
+      "windchimeSkin": "Sari",
+      "loveCallKey": "LoveCall_Sari",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Naive",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Scizor": {
+      "assetCode": "Scizor",
+      "voiceOwner": "Scizor",
+      "textOwner": "Scizor",
+      "tribe": "Spirit",
+      "present": "characters/Scizor/present.png",
+      "phoneAvatar": "characters/Scizor/phone-avatar.png",
+      "albumStrict": "characters/Scizor/album-strict.webp",
+      "windchimeSkin": "Scizor",
+      "loveCallKey": "LoveCall_Scizor",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Cool",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Selline": {
+      "assetCode": "Selline",
+      "voiceOwner": "Selline",
+      "textOwner": "Selline",
+      "tribe": "Ghost",
+      "present": "characters/Selline/present.png",
+      "phoneAvatar": "characters/Selline/phone-avatar.png",
+      "albumStrict": "characters/Selline/album-strict.webp",
+      "windchimeSkin": "Selline",
+      "loveCallKey": "LoveCall_Selline",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Jolly",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Shady": {
+      "assetCode": "Shady",
+      "voiceOwner": "Shady",
+      "textOwner": "Shady",
+      "tribe": "Ghost",
+      "present": "characters/Shady/present.png",
+      "phoneAvatar": "characters/Shady/phone-avatar.png",
+      "albumStrict": "characters/Shady/album-strict.webp",
+      "windchimeSkin": "Shady",
+      "loveCallKey": "LoveCall_Shady",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Mad",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "ShadyTwisted": {
+      "assetCode": "ShadyTwisted",
+      "voiceOwner": "ShadyTwisted",
+      "textOwner": "ShadyTwisted",
+      "tribe": "Ghost",
+      "present": "characters/ShadyTwisted/present.png",
+      "phoneAvatar": "characters/ShadyTwisted/phone-avatar.png",
+      "albumStrict": "characters/ShadyTwisted/album-strict.webp",
+      "windchimeSkin": "ShadyTwisted",
+      "loveCallKey": "LoveCall_ShadyTwisted",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Jolly",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Shasha": {
+      "assetCode": "Shasha",
+      "voiceOwner": "Shasha",
+      "textOwner": "Shasha",
+      "tribe": "Fairy",
+      "present": "characters/Shasha/present.png",
+      "phoneAvatar": "characters/Shasha/phone-avatar.png",
+      "albumStrict": "characters/Shasha/album-strict.webp",
+      "windchimeSkin": "Shasha",
+      "loveCallKey": "LoveCall_Shasha",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Gloomy",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Sherum": {
+      "assetCode": "Sherum",
+      "voiceOwner": "Sherum",
+      "textOwner": "Sherum",
+      "tribe": "Witch",
+      "present": "characters/Sherum/present.png",
+      "phoneAvatar": "characters/Sherum/phone-avatar.png",
+      "albumStrict": "characters/Sherum/album-strict.webp",
+      "windchimeSkin": "Sherum",
+      "loveCallKey": "LoveCall_Sherum",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Naive",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Shoupan": {
+      "assetCode": "Shoupan",
+      "voiceOwner": "Shoupan",
+      "textOwner": "Shoupan",
+      "tribe": "Fairy",
+      "present": "characters/Shoupan/present.png",
+      "phoneAvatar": "characters/Shoupan/phone-avatar.png",
+      "albumStrict": "characters/Shoupan/album-strict.webp",
+      "windchimeSkin": "Shoupan",
+      "loveCallKey": "LoveCall_Shoupan",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Jolly",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Silphir": {
+      "assetCode": "Silphir",
+      "voiceOwner": "Silphir",
+      "textOwner": "Silphir",
+      "tribe": "Dragon",
+      "present": "characters/Silphir/present.png",
+      "phoneAvatar": "characters/Silphir/phone-avatar.png",
+      "albumStrict": "characters/Silphir/album-strict.webp",
+      "windchimeSkin": "Silphir",
+      "loveCallKey": "LoveCall_Silphir",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Gloomy",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Silvia": {
+      "assetCode": "Silvia",
+      "voiceOwner": "Silvia",
+      "textOwner": "Silvia",
+      "tribe": "Dragon",
+      "present": "characters/Silvia/present.png",
+      "phoneAvatar": "characters/Silvia/phone-avatar.png",
+      "albumStrict": "characters/Silvia/album-strict.webp",
+      "windchimeSkin": "Silvia",
+      "loveCallKey": "LoveCall_Silvia",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Sist": {
+      "assetCode": "Sist",
+      "voiceOwner": "Sist",
+      "textOwner": "Sist",
+      "tribe": "Dragon",
+      "present": "characters/Sist/present.png",
+      "phoneAvatar": "characters/Sist/phone-avatar.png",
+      "albumStrict": "characters/Sist/album-strict.webp",
+      "windchimeSkin": "Sist",
+      "loveCallKey": "LoveCall_Sist",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Mad",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "Skea": {
+      "assetCode": "Skea",
+      "voiceOwner": "Skea",
+      "textOwner": "Skea",
+      "tribe": "Fairy",
+      "present": "characters/Skea/present.png",
+      "phoneAvatar": "characters/Skea/phone-avatar.png",
+      "albumStrict": "characters/Skea/album-strict.webp",
+      "windchimeSkin": "Skea",
+      "loveCallKey": "LoveCall_Skea",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Fairy_Mad",
+        "Windchime_Glass_F_Fairy",
+        "Windchime_Pendant_Fairy"
+      ]
+    },
+    "Snorky": {
+      "assetCode": "Snorky",
+      "voiceOwner": "Snorky",
+      "textOwner": "Snorky",
+      "tribe": "Witch",
+      "present": "characters/Snorky/present.png",
+      "phoneAvatar": "characters/Snorky/phone-avatar.png",
+      "albumStrict": "characters/Snorky/album-strict.webp",
+      "windchimeSkin": "Snorky",
+      "loveCallKey": "LoveCall_Snorky",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Gloomy",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Sparrot": {
+      "assetCode": "Sparrot",
+      "voiceOwner": "Sparrot",
+      "textOwner": "Sparrot",
+      "tribe": "Furry",
+      "present": "characters/Sparrot/present.png",
+      "phoneAvatar": "characters/Sparrot/phone-avatar.png",
+      "albumStrict": "characters/Sparrot/album-strict.webp",
+      "windchimeSkin": "Sparrot",
+      "loveCallKey": "LoveCall_Sparrot",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Naive",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Speaki": {
+      "assetCode": "Speaki",
+      "voiceOwner": "Speaki",
+      "textOwner": "Speaki",
+      "tribe": "Ghost",
+      "present": "characters/Speaki/present.png",
+      "phoneAvatar": "characters/Speaki/phone-avatar.png",
+      "albumStrict": "characters/Speaki/album-strict.webp",
+      "windchimeSkin": "Speaki",
+      "loveCallKey": "LoveCall_Speaki",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Naive",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "SpeakiMaid": {
+      "assetCode": "SpeakiMaid",
+      "voiceOwner": "SpeakiMaid",
+      "textOwner": "SpeakiMaid",
+      "tribe": "Ghost",
+      "present": "characters/SpeakiMaid/present.png",
+      "phoneAvatar": "characters/SpeakiMaid/phone-avatar.png",
+      "albumStrict": "characters/SpeakiMaid/album-strict.webp",
+      "windchimeSkin": "SpeakiMaid",
+      "loveCallKey": "LoveCall_SpeakiMaid",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Jolly",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Suro": {
+      "assetCode": "Suro",
+      "voiceOwner": "Suro",
+      "textOwner": "Suro",
+      "tribe": "Furry",
+      "present": "characters/Suro/present.png",
+      "phoneAvatar": "characters/Suro/phone-avatar.png",
+      "albumStrict": "characters/Suro/album-strict.webp",
+      "windchimeSkin": "Suro",
+      "loveCallKey": "LoveCall_Suro",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Sylla": {
+      "assetCode": "Sylla",
+      "voiceOwner": "Sylla",
+      "textOwner": "Sylla",
+      "tribe": "Spirit",
+      "present": "characters/Sylla/present.png",
+      "phoneAvatar": "characters/Sylla/phone-avatar.png",
+      "albumStrict": "characters/Sylla/album-strict.webp",
+      "windchimeSkin": "Sylla",
+      "loveCallKey": "LoveCall_Sylla",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Cool",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Taida": {
+      "assetCode": "Taida",
+      "voiceOwner": "Taida",
+      "textOwner": "Taida",
+      "tribe": "Elf",
+      "present": "characters/Taida/present.png",
+      "phoneAvatar": "characters/Taida/phone-avatar.png",
+      "albumStrict": "characters/Taida/album-strict.webp",
+      "windchimeSkin": "Taida",
+      "loveCallKey": "LoveCall_Taida",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Elf_Jolly",
+        "Windchime_Glass_F_Elf",
+        "Windchime_Pendant_Elf"
+      ]
+    },
+    "Tig": {
+      "assetCode": "Tig",
+      "voiceOwner": "Tig",
+      "textOwner": "Tig",
+      "tribe": "Furry",
+      "present": "characters/Tig/present.png",
+      "phoneAvatar": "characters/Tig/phone-avatar.png",
+      "albumStrict": "characters/Tig/album-strict.webp",
+      "windchimeSkin": "Tig",
+      "loveCallKey": "LoveCall_Tig",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Jolly",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "TigHero": {
+      "assetCode": "TigHero",
+      "voiceOwner": "TigHero",
+      "textOwner": "TigHero",
+      "tribe": "Furry",
+      "present": "characters/TigHero/present.png",
+      "phoneAvatar": "characters/TigHero/phone-avatar.png",
+      "albumStrict": "characters/TigHero/album-strict.webp",
+      "windchimeSkin": "TigHero",
+      "loveCallKey": "LoveCall_TigHero",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Mad",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "Ui": {
+      "assetCode": "Ui",
+      "voiceOwner": "Ui",
+      "textOwner": "Ui",
+      "tribe": "Spirit",
+      "present": "characters/Ui/present.png",
+      "phoneAvatar": "characters/Ui/phone-avatar.png",
+      "albumStrict": "characters/Ui/album-strict.webp",
+      "windchimeSkin": "Ui",
+      "loveCallKey": "LoveCall_Ui",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Jolly",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Uros": {
+      "assetCode": "Uros",
+      "voiceOwner": "Uros",
+      "textOwner": "Uros",
+      "tribe": "Furry",
+      "present": "characters/Uros/present.png",
+      "phoneAvatar": "characters/Uros/phone-avatar.png",
+      "albumStrict": "characters/Uros/album-strict.webp",
+      "windchimeSkin": "Uros",
+      "loveCallKey": "LoveCall_Uros",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Resonance",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "UrosWicked": {
+      "assetCode": "UrosWicked",
+      "voiceOwner": "UrosWicked",
+      "textOwner": "UrosWicked",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_UrosWicked",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "Vela": {
+      "assetCode": "Vela",
+      "voiceOwner": "Vela",
+      "textOwner": "Vela",
+      "tribe": "Ghost",
+      "present": "characters/Vela/present.png",
+      "phoneAvatar": "characters/Vela/phone-avatar.png",
+      "albumStrict": "characters/Vela/album-strict.webp",
+      "windchimeSkin": "Vela",
+      "loveCallKey": "LoveCall_Vela",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Jolly",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Velvet": {
+      "assetCode": "Velvet",
+      "voiceOwner": "Velvet",
+      "textOwner": "Velvet",
+      "tribe": "Witch",
+      "present": "characters/Velvet/present.png",
+      "phoneAvatar": "characters/Velvet/phone-avatar.png",
+      "albumStrict": "characters/Velvet/album-strict.webp",
+      "windchimeSkin": "Velvet",
+      "loveCallKey": "LoveCall_Velvet",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Witch_Cool",
+        "Windchime_Glass_F_Witch",
+        "Windchime_Pendant_Witch"
+      ]
+    },
+    "Veroo": {
+      "assetCode": "Veroo",
+      "voiceOwner": "Veroo",
+      "textOwner": "Veroo",
+      "tribe": "Ghost",
+      "present": "characters/Veroo/present.png",
+      "phoneAvatar": "characters/Veroo/phone-avatar.png",
+      "albumStrict": "characters/Veroo/album-strict.webp",
+      "windchimeSkin": "Veroo",
+      "loveCallKey": "LoveCall_Veroo",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Gloomy",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Vivi": {
+      "assetCode": "Vivi",
+      "voiceOwner": "Vivi",
+      "textOwner": "Vivi",
+      "tribe": "Dragon",
+      "present": "characters/Vivi/present.png",
+      "phoneAvatar": "characters/Vivi/phone-avatar.png",
+      "albumStrict": "characters/Vivi/album-strict.webp",
+      "windchimeSkin": "Vivi",
+      "loveCallKey": "LoveCall_Vivi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Dragon_Naive",
+        "Windchime_Glass_F_Dragon",
+        "Windchime_Pendant_Dragon"
+      ]
+    },
+    "xXionx": {
+      "assetCode": "xXionx",
+      "voiceOwner": "xXionx",
+      "textOwner": "xXionx",
+      "tribe": "Ghost",
+      "present": "characters/xXionx/present.png",
+      "phoneAvatar": "characters/xXionx/phone-avatar.png",
+      "albumStrict": "characters/xXionx/album-strict.webp",
+      "windchimeSkin": "xXionx",
+      "loveCallKey": "LoveCall_xXionx",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Ghost_Gloomy",
+        "Windchime_Glass_F_Ghost",
+        "Windchime_Pendant_Ghost"
+      ]
+    },
+    "Yomi": {
+      "assetCode": "Yomi",
+      "voiceOwner": "Yomi",
+      "textOwner": "Yomi",
+      "tribe": "Mystic",
+      "present": "characters/Yomi/present.png",
+      "phoneAvatar": "characters/Yomi/phone-avatar.png",
+      "albumStrict": "characters/Yomi/album-strict.webp",
+      "windchimeSkin": "Yomi",
+      "loveCallKey": "LoveCall_Yomi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Mistic_Gloomy",
+        "Windchime_Glass_F_Mistic",
+        "Windchime_Pendant_Mistic"
+      ]
+    },
+    "YoungUi": {
+      "assetCode": "YoungUi",
+      "voiceOwner": "YoungUi",
+      "textOwner": "YoungUi",
+      "tribe": null,
+      "present": "",
+      "phoneAvatar": "",
+      "albumStrict": "",
+      "windchimeSkin": "",
+      "loveCallKey": "LoveCall_YoungUi",
+      "availability": "unverified",
+      "missing": [
+        "present-asset",
+        "present-image",
+        "phone-avatar",
+        "telephone-voice",
+        "windchime-skin"
+      ],
+      "tribeEvidence": []
+    },
+    "Yumimi": {
+      "assetCode": "Yumimi",
+      "voiceOwner": "Yumimi",
+      "textOwner": "Yumimi",
+      "tribe": "Furry",
+      "present": "characters/Yumimi/present.png",
+      "phoneAvatar": "characters/Yumimi/phone-avatar.png",
+      "albumStrict": "characters/Yumimi/album-strict.webp",
+      "windchimeSkin": "Yumimi",
+      "loveCallKey": "LoveCall_Yumimi",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Furry_Mad",
+        "Windchime_Glass_F_Furry",
+        "Windchime_Pendant_Furry"
+      ]
+    },
+    "UiMemory": {
+      "assetCode": "UiMemory",
+      "voiceOwner": "UiMemory",
+      "textOwner": "UiMemory",
+      "tribe": "Spirit",
+      "present": "characters/UiMemory/present.png",
+      "phoneAvatar": "characters/UiMemory/phone-avatar.png",
+      "albumStrict": "characters/UiMemory/album-strict.webp",
+      "windchimeSkin": "UiMemory",
+      "loveCallKey": "LoveCall_UiMemory",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Cool",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ],
+      "albumShiny": "shared/album-ui/Album_StorageBox_Shiny_Additive.webp"
+    },
+    "ViviDivine": {
+      "assetCode": "ViviDivine",
+      "voiceOwner": "ViviDivine",
+      "textOwner": "ViviDivine",
+      "tribe": "Mystic",
+      "present": "characters/ViviDivine/present.png",
+      "phoneAvatar": "characters/ViviDivine/phone-avatar.png",
+      "albumStrict": "characters/ViviDivine/album-strict.webp",
+      "windchimeSkin": "ViviDivine",
+      "loveCallKey": "LoveCall_ViviDivine",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Mistic_Resonance",
+        "Windchime_Glass_F_Mistic",
+        "Windchime_Pendant_Mistic"
+      ],
+      "albumShiny": "shared/album-ui/Album_StorageBox_Shiny_Additive.webp"
+    },
+    "Coffe": {
+      "assetCode": "Coffe",
+      "voiceOwner": "Coffe",
+      "textOwner": "Coffe",
+      "tribe": "Spirit",
+      "present": "characters/Coffe/present.png",
+      "phoneAvatar": "characters/Coffe/phone-avatar.png",
+      "albumStrict": "characters/Coffe/album-strict.webp",
+      "windchimeSkin": "Coffe",
+      "loveCallKey": "LoveCall_Coffe",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "Windchime_Glass_B_Soul_Mad",
+        "Windchime_Glass_F_Soul",
+        "Windchime_Pendant_Soul"
+      ]
+    },
+    "Dudu": {
+      "assetCode": "Dudu",
+      "voiceOwner": "Dudu",
+      "textOwner": "Dudu",
+      "tribe": "Dragon",
+      "present": "characters/Dudu/present.png",
+      "phoneAvatar": "characters/Dudu/phone-avatar.png",
+      "albumStrict": "characters/Dudu/album-strict.webp",
+      "windchimeSkin": "Dudu",
+      "loveCallKey": "LoveCall_Dudu",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "KR 11.5 HeroInfo[10140].Tribe=5; enum corroborated against existing verified Dragon Windchime attachments"
+      ]
+    },
+    "Iris": {
+      "assetCode": "Iris",
+      "voiceOwner": "Iris",
+      "textOwner": "Iris",
+      "tribe": "Elf",
+      "present": "characters/Iris/present.png",
+      "phoneAvatar": "characters/Iris/phone-avatar.png",
+      "albumStrict": "characters/Iris/album-strict.webp",
+      "windchimeSkin": "Iris",
+      "loveCallKey": "LoveCall_Iris",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "KR11.19 HeroInfo[10141].Tribe=2/Personality=0, corroborated by Rohne/Allet/Haley/Kathy/EdRehab Elf/Naive Windchime attachments"
+      ]
+    },
+    "Murphy": {
+      "assetCode": "Murphy",
+      "voiceOwner": "Murphy",
+      "textOwner": "Murphy",
+      "tribe": "Witch",
+      "present": "characters/Murphy/present.png",
+      "phoneAvatar": "characters/Murphy/phone-avatar.png",
+      "albumStrict": "characters/Murphy/album-strict.webp",
+      "windchimeSkin": "Murphy",
+      "loveCallKey": "LoveCall_Murphy",
+      "availability": "complete",
+      "missing": [],
+      "tribeEvidence": [
+        "KR 12.3 HeroInfo[10142].Tribe=6/Personality=4; cross-checked against Asana/Levi/Barie retained Witch/Gloomy skins"
+      ]
+    }
+  }
+}

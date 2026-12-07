@@ -1,0 +1,7597 @@
+{
+  "version": 1,
+  "id": "murphy-first-entry",
+  "width": 2560,
+  "height": 1440,
+  "duration": 1.5,
+  "transparent": true,
+  "images": [],
+  "particles": [
+    {
+      "id": "-1986528234870431802",
+      "name": "[Atlas_add]_Glow_1",
+      "group": "murphy-entry-effects",
+      "order": [
+        11,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "parents": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            -3083,
+            -3260,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            576,
+            576,
+            1
+          ]
+        },
+        {
+          "position": [
+            5.439236640930176,
+            7.328125476837158,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.0607638843357563,
+            0.060763899236917496,
+            35
+          ]
+        }
+      ],
+      "sourcePath": "MurphyMainLobby/Entry/FxPos/FX_UI_MurphyEvent_Embers/Root/Root_Scale/[Atlas_add]_Glow_1",
+      "followers": [],
+      "noiseImplementation": null,
+      "material": "FX_UI_Mask_Additive",
+      "trailMaterial": null,
+      "length": 3,
+      "looping": true,
+      "prewarm": true,
+      "speed": 1,
+      "delay": {
+        "minMaxState": 0,
+        "scalar": 0,
+        "minScalar": 0,
+        "maxCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "minCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        }
+      },
+      "modules": {
+        "InitialModule": {
+          "enabled": true,
+          "startLifetime": {
+            "minMaxState": 0,
+            "scalar": 2,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSpeed": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startColor": {
+            "minMaxState": 0,
+            "minColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 0.8136402368545532,
+              "b": 0.3999999761581421,
+              "a": 0.1725490242242813
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          },
+          "startSize": {
+            "minMaxState": 0,
+            "scalar": 150,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeY": {
+            "minMaxState": 0,
+            "scalar": 41.70000076293945,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeZ": {
+            "minMaxState": 0,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationX": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationY": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotation": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "randomizeRotationDirection": 0,
+          "gravitySource": 0,
+          "maxNumParticles": 1,
+          "customEmitterVelocity": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size3D": false,
+          "rotation3D": false,
+          "gravityModifier": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          }
+        },
+        "EmissionModule": {
+          "enabled": true,
+          "rateOverTime": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 10,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "rateOverDistance": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "m_BurstCount": 1,
+          "m_Bursts": [
+            {
+              "time": 0,
+              "countCurve": {
+                "minMaxState": 0,
+                "scalar": 1,
+                "minScalar": 30,
+                "maxCurve": {
+                  "m_Curve": [],
+                  "m_PreInfinity": 2,
+                  "m_PostInfinity": 2,
+                  "m_RotationOrder": 4
+                },
+                "minCurve": {
+                  "m_Curve": [],
+                  "m_PreInfinity": 2,
+                  "m_PostInfinity": 2,
+                  "m_RotationOrder": 4
+                }
+              },
+              "cycleCount": 1,
+              "repeatInterval": 0.009999999776482582,
+              "probability": 1
+            }
+          ]
+        },
+        "SizeModule": {
+          "enabled": true,
+          "curve": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0.907318115234375,
+                  "inSlope": 0.39541855454444885,
+                  "outSlope": 0.39541855454444885,
+                  "weightedMode": 0,
+                  "inWeight": 0,
+                  "outWeight": 0.14670267701148987
+                },
+                {
+                  "time": 0.4550933837890625,
+                  "value": 1,
+                  "inSlope": 0,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0,
+                  "outWeight": 0
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "y": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "z": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "separateAxes": false
+        },
+        "ColorModule": {
+          "enabled": true,
+          "gradient": {
+            "minMaxState": 1,
+            "minColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 0.6015865206718445,
+                "b": 0.3176470994949341,
+                "a": 0
+              },
+              "key1": {
+                "r": 1,
+                "g": 0.9091747403144836,
+                "b": 0.458823561668396,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 22909,
+              "atime2": 65535,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": 0,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 3
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          }
+        },
+        "UVModule": {
+          "enabled": true,
+          "mode": 1,
+          "timeMode": 0,
+          "fps": 30,
+          "frameOverTime": {
+            "minMaxState": 1,
+            "scalar": 0.9998999834060669,
+            "minScalar": 0.9998999834060669,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startFrame": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "speedRange": {
+            "x": 0,
+            "y": 1
+          },
+          "tilesX": 1,
+          "tilesY": 1,
+          "animationType": 0,
+          "rowIndex": 0,
+          "cycles": 1,
+          "uvChannelMask": -1,
+          "rowMode": 1,
+          "sprites": [
+            {
+              "sprite": {
+                "m_FileID": 3,
+                "m_PathID": 6893946792266837000
+              }
+            }
+          ],
+          "flipU": 0,
+          "flipV": 0
+        }
+      },
+      "renderMode": 0,
+      "renderAlignment": 2,
+      "sortMode": 0,
+      "mesh": null,
+      "sprites": [
+        {
+          "src": "/studio-scenes/native-interfaces/kr/murphy/FX_CommonCircle_Gradient_Split.png",
+          "width": 128,
+          "height": 128,
+          "settings": {}
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "presentation": {
+        "reference": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "motion": {
+          "duration": 1.5,
+          "fps": 60,
+          "frames": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9999999999999999
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9992972230453131
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9972180239426499
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9938060986299648
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9891051430452121
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9831588531263461
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.976010924811321
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9677050540380915
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9582849367446115
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9477942688688357
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9362767463487182
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9237760651222134
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9103359211272757
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8960000103018594
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8808120285839187
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8648156719114083
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8480546362222819
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8305726174544946
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8124133115460002
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7936204144347532
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7742376220587078
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7543086303558185
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7338771352640399
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7129868327213257
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6916814186656306
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6700045890349091
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6480000397671153
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6257114668002035
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.603182566072128
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5804570335208433
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5575785650843039
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5345908567004636
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5115376043072771
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.48846250384269924
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4654092512446832
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4424215424511838
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.41954307340015573
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3968175400295528
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.37428863827733017
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3520000640814414
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.329995513379841
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.30831868211048336
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.28701326621132267
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2661229616203139
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.24569146427541055
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.225762470114567
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2063796750757382
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.18758677509687854
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.16942746611594156
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1519454440708821
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1351844048996544
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1191880445402127
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.10400005893051155
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.08966414400850507
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0762239957121482
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.06372330997939432
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.05220578274819858
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.04171510995651434
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.03229498754229722
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.023989111443500577
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.01684117759807891
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.010894881943986705
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.006193920419178225
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0027819889616086217
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0007027835092310512
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "-1155762505934405555",
+      "name": "[Atlas_add]_Glow_2",
+      "group": "murphy-entry-effects",
+      "order": [
+        11,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "parents": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            -3083,
+            -3260,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            576,
+            576,
+            1
+          ]
+        },
+        {
+          "position": [
+            5.439236640930176,
+            7.328125476837158,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.0607638843357563,
+            0.060763899236917496,
+            35
+          ]
+        }
+      ],
+      "sourcePath": "MurphyMainLobby/Entry/FxPos/FX_UI_MurphyEvent_Embers/Root/Root_Scale/[Atlas_add]_Glow_2",
+      "followers": [],
+      "noiseImplementation": null,
+      "material": "FX_UI_Mask_Additive",
+      "trailMaterial": null,
+      "length": 3,
+      "looping": true,
+      "prewarm": true,
+      "speed": 1,
+      "delay": {
+        "minMaxState": 0,
+        "scalar": 0,
+        "minScalar": 0,
+        "maxCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "minCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        }
+      },
+      "modules": {
+        "InitialModule": {
+          "enabled": true,
+          "startLifetime": {
+            "minMaxState": 0,
+            "scalar": 2,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSpeed": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startColor": {
+            "minMaxState": 2,
+            "minColor": {
+              "r": 1,
+              "g": 0.8751056790351868,
+              "b": 0.2588235139846802,
+              "a": 0.42352941632270813
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 0.6461253762245178,
+              "b": 0.3999999761581421,
+              "a": 0.40784314274787903
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          },
+          "startSize": {
+            "minMaxState": 3,
+            "scalar": 150,
+            "minScalar": 50,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeY": {
+            "minMaxState": 3,
+            "scalar": 41.70000076293945,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeZ": {
+            "minMaxState": 3,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationX": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationY": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotation": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "randomizeRotationDirection": 0,
+          "gravitySource": 0,
+          "maxNumParticles": 100,
+          "customEmitterVelocity": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size3D": false,
+          "rotation3D": false,
+          "gravityModifier": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          }
+        },
+        "ShapeModule": {
+          "enabled": true,
+          "type": 12,
+          "angle": 25,
+          "length": 5,
+          "boxThickness": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "radiusThickness": 1,
+          "donutRadius": 0.20000000298023224,
+          "m_Position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "m_Rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "m_Scale": {
+            "x": 1,
+            "y": 1,
+            "z": 1
+          },
+          "placementMode": 0,
+          "m_MeshMaterialIndex": 0,
+          "m_MeshNormalOffset": 0,
+          "m_MeshSpawn": {
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          },
+          "m_Mesh": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_MeshRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_SkinnedMeshRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Sprite": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_SpriteRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_UseMeshMaterialIndex": false,
+          "m_UseMeshColors": true,
+          "alignToDirection": false,
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_TextureClipChannel": 3,
+          "m_TextureClipThreshold": 0,
+          "m_TextureUVChannel": 0,
+          "m_TextureColorAffectsParticles": true,
+          "m_TextureAlphaAffectsParticles": true,
+          "m_TextureBilinearFiltering": false,
+          "randomDirectionAmount": 0,
+          "sphericalDirectionAmount": 0,
+          "randomPositionAmount": 0,
+          "radius": {
+            "value": 32.20000076293945,
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          },
+          "arc": {
+            "value": 360,
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          }
+        },
+        "EmissionModule": {
+          "enabled": true,
+          "rateOverTime": {
+            "minMaxState": 0,
+            "scalar": 2,
+            "minScalar": 10,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "rateOverDistance": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "m_BurstCount": 0,
+          "m_Bursts": []
+        },
+        "SizeModule": {
+          "enabled": true,
+          "curve": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0.907318115234375,
+                  "inSlope": 0.39541855454444885,
+                  "outSlope": 0.39541855454444885,
+                  "weightedMode": 0,
+                  "inWeight": 0,
+                  "outWeight": 0.14670267701148987
+                },
+                {
+                  "time": 0.4550933837890625,
+                  "value": 1,
+                  "inSlope": 0,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0,
+                  "outWeight": 0
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "y": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "z": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "separateAxes": false
+        },
+        "ColorModule": {
+          "enabled": true,
+          "gradient": {
+            "minMaxState": 1,
+            "minColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 0.5667726993560791,
+                "b": 0.3176470994949341,
+                "a": 0
+              },
+              "key1": {
+                "r": 1,
+                "g": 0.9136140942573547,
+                "b": 0.458823561668396,
+                "a": 0.4627451002597809
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 22909,
+              "atime2": 65535,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": 0,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 3
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          }
+        },
+        "UVModule": {
+          "enabled": true,
+          "mode": 1,
+          "timeMode": 0,
+          "fps": 30,
+          "frameOverTime": {
+            "minMaxState": 1,
+            "scalar": 0.9998999834060669,
+            "minScalar": 0.9998999834060669,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startFrame": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "speedRange": {
+            "x": 0,
+            "y": 1
+          },
+          "tilesX": 1,
+          "tilesY": 1,
+          "animationType": 0,
+          "rowIndex": 0,
+          "cycles": 1,
+          "uvChannelMask": -1,
+          "rowMode": 1,
+          "sprites": [
+            {
+              "sprite": {
+                "m_FileID": 3,
+                "m_PathID": 6893946792266837000
+              }
+            }
+          ],
+          "flipU": 0,
+          "flipV": 0
+        }
+      },
+      "renderMode": 0,
+      "renderAlignment": 2,
+      "sortMode": 0,
+      "mesh": null,
+      "sprites": [
+        {
+          "src": "/studio-scenes/native-interfaces/kr/murphy/FX_CommonCircle_Gradient_Split.png",
+          "width": 128,
+          "height": 128,
+          "settings": {}
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "presentation": {
+        "reference": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "motion": {
+          "duration": 1.5,
+          "fps": 60,
+          "frames": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9999999999999999
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9992972230453131
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9972180239426499
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9938060986299648
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9891051430452121
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9831588531263461
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.976010924811321
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9677050540380915
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9582849367446115
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9477942688688357
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9362767463487182
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9237760651222134
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9103359211272757
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8960000103018594
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8808120285839187
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8648156719114083
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8480546362222819
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8305726174544946
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8124133115460002
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7936204144347532
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7742376220587078
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7543086303558185
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7338771352640399
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7129868327213257
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6916814186656306
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6700045890349091
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6480000397671153
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6257114668002035
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.603182566072128
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5804570335208433
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5575785650843039
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5345908567004636
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5115376043072771
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.48846250384269924
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4654092512446832
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4424215424511838
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.41954307340015573
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3968175400295528
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.37428863827733017
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3520000640814414
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.329995513379841
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.30831868211048336
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.28701326621132267
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2661229616203139
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.24569146427541055
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.225762470114567
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2063796750757382
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.18758677509687854
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.16942746611594156
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1519454440708821
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1351844048996544
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1191880445402127
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.10400005893051155
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.08966414400850507
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0762239957121482
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.06372330997939432
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.05220578274819858
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.04171510995651434
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.03229498754229722
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.023989111443500577
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.01684117759807891
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.010894881943986705
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.006193920419178225
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0027819889616086217
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0007027835092310512
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "-6370382733609314824",
+      "name": "[Atlas_add]_Embers",
+      "group": "murphy-entry-effects",
+      "order": [
+        11,
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      "parents": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            -3083,
+            -3260,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            576,
+            576,
+            1
+          ]
+        },
+        {
+          "position": [
+            5.439236640930176,
+            7.328125476837158,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.0607638843357563,
+            0.060763899236917496,
+            35
+          ]
+        }
+      ],
+      "sourcePath": "MurphyMainLobby/Entry/FxPos/FX_UI_MurphyEvent_Embers/Root/Root_Scale/[Atlas_add]_Embers",
+      "followers": [],
+      "noiseImplementation": null,
+      "material": "FX_UI_Mask_Additive",
+      "trailMaterial": null,
+      "length": 10,
+      "looping": true,
+      "prewarm": false,
+      "speed": 1,
+      "delay": {
+        "minMaxState": 0,
+        "scalar": 0,
+        "minScalar": 0,
+        "maxCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "minCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        }
+      },
+      "modules": {
+        "InitialModule": {
+          "enabled": true,
+          "startLifetime": {
+            "minMaxState": 3,
+            "scalar": 2,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSpeed": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startColor": {
+            "minMaxState": 0,
+            "minColor": {
+              "r": 1,
+              "g": 0.9607843160629272,
+              "b": 0.40392157435417175,
+              "a": 1
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 0.6477512717247009,
+              "b": 0.47641509771347046,
+              "a": 1
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          },
+          "startSize": {
+            "minMaxState": 3,
+            "scalar": 0.10000000149011612,
+            "minScalar": 0.3499999940395355,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeY": {
+            "minMaxState": 3,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeZ": {
+            "minMaxState": 3,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationX": {
+            "minMaxState": 3,
+            "scalar": 2.6179938316345215,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationY": {
+            "minMaxState": 3,
+            "scalar": 4.363323211669922,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotation": {
+            "minMaxState": 3,
+            "scalar": -3.141592502593994,
+            "minScalar": 3.141592502593994,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "randomizeRotationDirection": 0,
+          "gravitySource": 0,
+          "maxNumParticles": 100,
+          "customEmitterVelocity": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size3D": false,
+          "rotation3D": false,
+          "gravityModifier": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          }
+        },
+        "ShapeModule": {
+          "enabled": true,
+          "type": 15,
+          "angle": 25,
+          "length": 5,
+          "boxThickness": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "radiusThickness": 1,
+          "donutRadius": 0.20000000298023224,
+          "m_Position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "m_Rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "m_Scale": {
+            "x": 76,
+            "y": 50,
+            "z": 0
+          },
+          "placementMode": 0,
+          "m_MeshMaterialIndex": 0,
+          "m_MeshNormalOffset": 0,
+          "m_MeshSpawn": {
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          },
+          "m_Mesh": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_MeshRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_SkinnedMeshRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Sprite": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_SpriteRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_UseMeshMaterialIndex": false,
+          "m_UseMeshColors": true,
+          "alignToDirection": true,
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_TextureClipChannel": 3,
+          "m_TextureClipThreshold": 0,
+          "m_TextureUVChannel": 0,
+          "m_TextureColorAffectsParticles": true,
+          "m_TextureAlphaAffectsParticles": true,
+          "m_TextureBilinearFiltering": false,
+          "randomDirectionAmount": 0,
+          "sphericalDirectionAmount": 0,
+          "randomPositionAmount": 0,
+          "radius": {
+            "value": 1,
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          },
+          "arc": {
+            "value": 360,
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          }
+        },
+        "EmissionModule": {
+          "enabled": true,
+          "rateOverTime": {
+            "minMaxState": 0,
+            "scalar": 40,
+            "minScalar": 10,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "rateOverDistance": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "m_BurstCount": 0,
+          "m_Bursts": []
+        },
+        "ColorModule": {
+          "enabled": true,
+          "gradient": {
+            "minMaxState": 1,
+            "minColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 0
+              },
+              "key2": {
+                "r": 1,
+                "g": 0.9215686321258545,
+                "b": 0.2862745225429535,
+                "a": 0
+              },
+              "key3": {
+                "r": 1,
+                "g": 0.9215686321258545,
+                "b": 0.2862745225429535,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 54934,
+              "ctime3": 54934,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 33539,
+              "atime1": 65535,
+              "atime2": 65535,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          }
+        },
+        "UVModule": {
+          "enabled": true,
+          "mode": 1,
+          "timeMode": 0,
+          "fps": 30,
+          "frameOverTime": {
+            "minMaxState": 1,
+            "scalar": 0.9998999834060669,
+            "minScalar": 0.9998999834060669,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startFrame": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "speedRange": {
+            "x": 0,
+            "y": 1
+          },
+          "tilesX": 1,
+          "tilesY": 1,
+          "animationType": 0,
+          "rowIndex": 0,
+          "cycles": 1,
+          "uvChannelMask": -1,
+          "rowMode": 1,
+          "sprites": [
+            {
+              "sprite": {
+                "m_FileID": 3,
+                "m_PathID": -1956052563887457500
+              }
+            }
+          ],
+          "flipU": 0,
+          "flipV": 0
+        },
+        "VelocityModule": {
+          "enabled": true,
+          "x": {
+            "minMaxState": 3,
+            "scalar": -5,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "y": {
+            "minMaxState": 3,
+            "scalar": -10,
+            "minScalar": 10,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "z": {
+            "minMaxState": 3,
+            "scalar": -10,
+            "minScalar": 10,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalX": {
+            "minMaxState": 3,
+            "scalar": 1,
+            "minScalar": -1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalY": {
+            "minMaxState": 3,
+            "scalar": 1.5,
+            "minScalar": -1.5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalZ": {
+            "minMaxState": 3,
+            "scalar": 0.5,
+            "minScalar": -0.5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalOffsetX": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalOffsetY": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalOffsetZ": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "radial": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "speedModifier": {
+            "minMaxState": 0,
+            "scalar": 0.8999999761581421,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "inWorldSpace": false
+        },
+        "NoiseModule": {
+          "enabled": true,
+          "strength": {
+            "minMaxState": 0,
+            "scalar": 0.5,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "strengthY": {
+            "minMaxState": 0,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "strengthZ": {
+            "minMaxState": 0,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "separateAxes": false,
+          "frequency": 0.5,
+          "damping": true,
+          "octaves": 1,
+          "octaveMultiplier": 0.5,
+          "octaveScale": 2,
+          "quality": 2,
+          "scrollSpeed": {
+            "minMaxState": 0,
+            "scalar": 0.10000000149011612,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "remap": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "remapY": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "remapZ": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "remapEnabled": false,
+          "positionAmount": {
+            "minMaxState": 0,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "rotationAmount": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "sizeAmount": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          }
+        }
+      },
+      "renderMode": 1,
+      "renderAlignment": 2,
+      "sortMode": 1,
+      "mesh": null,
+      "sprites": [
+        {
+          "src": "/studio-scenes/native-interfaces/kr/murphy/FX_BgGlow.png",
+          "width": 124,
+          "height": 124,
+          "settings": {}
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "presentation": {
+        "reference": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "motion": {
+          "duration": 1.5,
+          "fps": 60,
+          "frames": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9999999999999999
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9992972230453131
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9972180239426499
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9938060986299648
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9891051430452121
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9831588531263461
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.976010924811321
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9677050540380915
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9582849367446115
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9477942688688357
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9362767463487182
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9237760651222134
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9103359211272757
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8960000103018594
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8808120285839187
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8648156719114083
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8480546362222819
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8305726174544946
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8124133115460002
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7936204144347532
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7742376220587078
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7543086303558185
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7338771352640399
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7129868327213257
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6916814186656306
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6700045890349091
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6480000397671153
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6257114668002035
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.603182566072128
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5804570335208433
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5575785650843039
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5345908567004636
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5115376043072771
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.48846250384269924
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4654092512446832
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4424215424511838
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.41954307340015573
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3968175400295528
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.37428863827733017
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3520000640814414
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.329995513379841
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.30831868211048336
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.28701326621132267
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2661229616203139
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.24569146427541055
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.225762470114567
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2063796750757382
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.18758677509687854
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.16942746611594156
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1519454440708821
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1351844048996544
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1191880445402127
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.10400005893051155
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.08966414400850507
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0762239957121482
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.06372330997939432
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.05220578274819858
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.04171510995651434
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.03229498754229722
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.023989111443500577
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.01684117759807891
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.010894881943986705
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.006193920419178225
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0027819889616086217
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0007027835092310512
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "-6060165990436362610",
+      "name": "[Atlas_add]_Smoke",
+      "group": "murphy-entry-effects",
+      "order": [
+        11,
+        1,
+        0,
+        0,
+        0,
+        3
+      ],
+      "parents": [
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "position": [
+            -3083,
+            -3260,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            576,
+            576,
+            1
+          ]
+        },
+        {
+          "position": [
+            5.439236640930176,
+            7.328125476837158,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "scale": [
+            0.0607638843357563,
+            0.060763899236917496,
+            35
+          ]
+        }
+      ],
+      "sourcePath": "MurphyMainLobby/Entry/FxPos/FX_UI_MurphyEvent_Embers/Root/Root_Scale/[Atlas_add]_Smoke",
+      "followers": [],
+      "noiseImplementation": null,
+      "material": "FX_UI_Mask_AlphaBlended_128",
+      "trailMaterial": null,
+      "length": 3,
+      "looping": true,
+      "prewarm": true,
+      "speed": 1,
+      "delay": {
+        "minMaxState": 0,
+        "scalar": 0,
+        "minScalar": 0,
+        "maxCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        },
+        "minCurve": {
+          "m_Curve": [],
+          "m_PreInfinity": 2,
+          "m_PostInfinity": 2,
+          "m_RotationOrder": 4
+        }
+      },
+      "modules": {
+        "InitialModule": {
+          "enabled": true,
+          "startLifetime": {
+            "minMaxState": 0,
+            "scalar": 2,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSpeed": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startColor": {
+            "minMaxState": 2,
+            "minColor": {
+              "r": 0.23529411852359772,
+              "g": 0.16078431904315948,
+              "b": 0.12941177189350128,
+              "a": 0.3137255012989044
+            },
+            "maxColor": {
+              "r": 0.23584908246994019,
+              "g": 0.16125991940498352,
+              "b": 0.12793700397014618,
+              "a": 0.6274510025978088
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          },
+          "startSize": {
+            "minMaxState": 3,
+            "scalar": 30,
+            "minScalar": 15,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeY": {
+            "minMaxState": 3,
+            "scalar": 41.70000076293945,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startSizeZ": {
+            "minMaxState": 3,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationX": {
+            "minMaxState": 3,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotationY": {
+            "minMaxState": 3,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startRotation": {
+            "minMaxState": 3,
+            "scalar": -3.141592502593994,
+            "minScalar": 3.141592502593994,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "randomizeRotationDirection": 0,
+          "gravitySource": 0,
+          "maxNumParticles": 100,
+          "customEmitterVelocity": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "size3D": false,
+          "rotation3D": false,
+          "gravityModifier": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          }
+        },
+        "ShapeModule": {
+          "enabled": true,
+          "type": 16,
+          "angle": 25,
+          "length": 5,
+          "boxThickness": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "radiusThickness": 1,
+          "donutRadius": 0.20000000298023224,
+          "m_Position": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "m_Rotation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          },
+          "m_Scale": {
+            "x": 82.5,
+            "y": 45,
+            "z": 0
+          },
+          "placementMode": 0,
+          "m_MeshMaterialIndex": 0,
+          "m_MeshNormalOffset": 0,
+          "m_MeshSpawn": {
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          },
+          "m_Mesh": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_MeshRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_SkinnedMeshRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Sprite": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_SpriteRenderer": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_UseMeshMaterialIndex": false,
+          "m_UseMeshColors": true,
+          "alignToDirection": false,
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_TextureClipChannel": 3,
+          "m_TextureClipThreshold": 0,
+          "m_TextureUVChannel": 0,
+          "m_TextureColorAffectsParticles": true,
+          "m_TextureAlphaAffectsParticles": true,
+          "m_TextureBilinearFiltering": false,
+          "randomDirectionAmount": 0,
+          "sphericalDirectionAmount": 0,
+          "randomPositionAmount": 0,
+          "radius": {
+            "value": 1,
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          },
+          "arc": {
+            "value": 360,
+            "mode": 0,
+            "spread": 0,
+            "speed": {
+              "minMaxState": 0,
+              "scalar": 1,
+              "minScalar": 1,
+              "maxCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              },
+              "minCurve": {
+                "m_Curve": [],
+                "m_PreInfinity": 2,
+                "m_PostInfinity": 2,
+                "m_RotationOrder": 4
+              }
+            }
+          }
+        },
+        "EmissionModule": {
+          "enabled": true,
+          "rateOverTime": {
+            "minMaxState": 0,
+            "scalar": 10,
+            "minScalar": 10,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "rateOverDistance": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "m_BurstCount": 1,
+          "m_Bursts": [
+            {
+              "time": 0,
+              "countCurve": {
+                "minMaxState": 0,
+                "scalar": 0,
+                "minScalar": 30,
+                "maxCurve": {
+                  "m_Curve": [],
+                  "m_PreInfinity": 2,
+                  "m_PostInfinity": 2,
+                  "m_RotationOrder": 4
+                },
+                "minCurve": {
+                  "m_Curve": [],
+                  "m_PreInfinity": 2,
+                  "m_PostInfinity": 2,
+                  "m_RotationOrder": 4
+                }
+              },
+              "cycleCount": 1,
+              "repeatInterval": 0.009999999776482582,
+              "probability": 1
+            }
+          ]
+        },
+        "SizeModule": {
+          "enabled": true,
+          "curve": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0.907318115234375,
+                  "inSlope": 0.39541855454444885,
+                  "outSlope": 0.39541855454444885,
+                  "weightedMode": 0,
+                  "inWeight": 0,
+                  "outWeight": 0.14670267701148987
+                },
+                {
+                  "time": 0.4550933837890625,
+                  "value": 1,
+                  "inSlope": 0,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0,
+                  "outWeight": 0
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "y": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "z": {
+            "minMaxState": 1,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "separateAxes": false
+        },
+        "ColorModule": {
+          "enabled": true,
+          "gradient": {
+            "minMaxState": 1,
+            "minColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxColor": {
+              "r": 1,
+              "g": 1,
+              "b": 1,
+              "a": 1
+            },
+            "maxGradient": {
+              "key0": {
+                "r": 1,
+                "g": 0.6015865206718445,
+                "b": 0.3176470994949341,
+                "a": 0
+              },
+              "key1": {
+                "r": 1,
+                "g": 0.9091747403144836,
+                "b": 0.458823561668396,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 22909,
+              "atime2": 65535,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": 0,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 3
+            },
+            "minGradient": {
+              "key0": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key1": {
+                "r": 1,
+                "g": 1,
+                "b": 1,
+                "a": 1
+              },
+              "key2": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key3": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key4": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key5": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key6": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "key7": {
+                "r": 0,
+                "g": 0,
+                "b": 0,
+                "a": 0
+              },
+              "ctime0": 0,
+              "ctime1": 65535,
+              "ctime2": 0,
+              "ctime3": 0,
+              "ctime4": 0,
+              "ctime5": 0,
+              "ctime6": 0,
+              "ctime7": 0,
+              "atime0": 0,
+              "atime1": 65535,
+              "atime2": 0,
+              "atime3": 0,
+              "atime4": 0,
+              "atime5": 0,
+              "atime6": 0,
+              "atime7": 0,
+              "m_Mode": 0,
+              "m_ColorSpace": -1,
+              "m_NumColorKeys": 2,
+              "m_NumAlphaKeys": 2
+            }
+          }
+        },
+        "UVModule": {
+          "enabled": true,
+          "mode": 1,
+          "timeMode": 0,
+          "fps": 30,
+          "frameOverTime": {
+            "minMaxState": 1,
+            "scalar": 0.9998999834060669,
+            "minScalar": 0.9998999834060669,
+            "maxCurve": {
+              "m_Curve": [
+                {
+                  "time": 0,
+                  "value": 0,
+                  "inSlope": 0,
+                  "outSlope": 1,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                },
+                {
+                  "time": 1,
+                  "value": 1,
+                  "inSlope": 1,
+                  "outSlope": 0,
+                  "weightedMode": 0,
+                  "inWeight": 0.3333333432674408,
+                  "outWeight": 0.3333333432674408
+                }
+              ],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "startFrame": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "speedRange": {
+            "x": 0,
+            "y": 1
+          },
+          "tilesX": 1,
+          "tilesY": 1,
+          "animationType": 0,
+          "rowIndex": 0,
+          "cycles": 1,
+          "uvChannelMask": -1,
+          "rowMode": 1,
+          "sprites": [
+            {
+              "sprite": {
+                "m_FileID": 3,
+                "m_PathID": 318715979151225600
+              }
+            }
+          ],
+          "flipU": 0,
+          "flipV": 0
+        },
+        "VelocityModule": {
+          "enabled": true,
+          "x": {
+            "minMaxState": 3,
+            "scalar": 5,
+            "minScalar": -5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "y": {
+            "minMaxState": 3,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "z": {
+            "minMaxState": 3,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalX": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalY": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalZ": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalOffsetX": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalOffsetY": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "orbitalOffsetZ": {
+            "minMaxState": 0,
+            "scalar": 0,
+            "minScalar": 0,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "radial": {
+            "minMaxState": 3,
+            "scalar": 5,
+            "minScalar": 2.5,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "speedModifier": {
+            "minMaxState": 0,
+            "scalar": 1,
+            "minScalar": 1,
+            "maxCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            },
+            "minCurve": {
+              "m_Curve": [],
+              "m_PreInfinity": 2,
+              "m_PostInfinity": 2,
+              "m_RotationOrder": 4
+            }
+          },
+          "inWorldSpace": false
+        }
+      },
+      "renderMode": 0,
+      "renderAlignment": 2,
+      "sortMode": 0,
+      "mesh": null,
+      "sprites": [
+        {
+          "src": "/studio-scenes/native-interfaces/kr/murphy/FX_In_Smoothsmoke.png",
+          "width": 230,
+          "height": 225,
+          "settings": {}
+        }
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "presentation": {
+        "reference": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "motion": {
+          "duration": 1.5,
+          "fps": 60,
+          "frames": [
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9999999999999999
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9992972230453131
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9972180239426499
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9938060986299648
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9891051430452121
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9831588531263461
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.976010924811321
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9677050540380915
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9582849367446115
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9477942688688357
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9362767463487182
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9237760651222134
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.9103359211272757
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8960000103018594
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8808120285839187
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8648156719114083
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8480546362222819
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8305726174544946
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.8124133115460002
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7936204144347532
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7742376220587078
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7543086303558185
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7338771352640399
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.7129868327213257
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6916814186656306
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6700045890349091
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6480000397671153
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.6257114668002035
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.603182566072128
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5804570335208433
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5575785650843039
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5345908567004636
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.5115376043072771
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.48846250384269924
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4654092512446832
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.4424215424511838
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.41954307340015573
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3968175400295528
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.37428863827733017
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.3520000640814414
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.329995513379841
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.30831868211048336
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.28701326621132267
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2661229616203139
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.24569146427541055
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.225762470114567
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.2063796750757382
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.18758677509687854
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.16942746611594156
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1519454440708821
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1351844048996544
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.1191880445402127
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.10400005893051155
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.08966414400850507
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0762239957121482
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.06372330997939432
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.05220578274819858
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.04171510995651434
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.03229498754229722
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.023989111443500577
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.01684117759807891
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.010894881943986705
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.006193920419178225
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0027819889616086217
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0.0007027835092310512
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              1,
+              0
+            ]
+          ],
+          "loop": false
+        }
+      }
+    }
+  ],
+  "materials": {
+    "FX_UI_Mask_Additive": {
+      "shader": "Custom/UIMaskAdditive",
+      "program": "#ifdef VERTEX\n#version 300 es\n\n#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1\n#if HLSLCC_ENABLE_UNIFORM_BUFFERS\n#define UNITY_UNIFORM\n#else\n#define UNITY_UNIFORM uniform\n#endif\n#define UNITY_SUPPORTS_UNIFORM_LOCATION 1\n#if UNITY_SUPPORTS_UNIFORM_LOCATION\n#define UNITY_LOCATION(x) layout(location = x)\n#define UNITY_BINDING(x) layout(binding = x, std140)\n#else\n#define UNITY_LOCATION(x)\n#define UNITY_BINDING(x) layout(std140)\n#endif\nuniform \tvec4 hlslcc_mtx4x4unity_ObjectToWorld[4];\nuniform \tvec4 hlslcc_mtx4x4unity_MatrixVP[4];\nuniform \tmediump vec4 _Color;\nuniform \tvec4 _MainTex_ST;\nin highp vec4 in_POSITION0;\nin highp vec4 in_COLOR0;\nin highp vec2 in_TEXCOORD0;\nout mediump vec4 vs_COLOR0;\nout highp vec2 vs_TEXCOORD0;\nhighp vec4 vs_TEXCOORD1;\nvec4 u_xlat0;\nvec4 u_xlat1;\nvoid main()\n{\n    u_xlat0 = in_POSITION0.yyyy * hlslcc_mtx4x4unity_ObjectToWorld[1];\n    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[0] * in_POSITION0.xxxx + u_xlat0;\n    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[2] * in_POSITION0.zzzz + u_xlat0;\n    u_xlat0 = u_xlat0 + hlslcc_mtx4x4unity_ObjectToWorld[3];\n    u_xlat1 = u_xlat0.yyyy * hlslcc_mtx4x4unity_MatrixVP[1];\n    u_xlat1 = hlslcc_mtx4x4unity_MatrixVP[0] * u_xlat0.xxxx + u_xlat1;\n    u_xlat1 = hlslcc_mtx4x4unity_MatrixVP[2] * u_xlat0.zzzz + u_xlat1;\n    gl_Position = hlslcc_mtx4x4unity_MatrixVP[3] * u_xlat0.wwww + u_xlat1;\n    u_xlat0 = in_COLOR0 * _Color;\n    vs_COLOR0 = u_xlat0;\n    vs_TEXCOORD0.xy = in_TEXCOORD0.xy * _MainTex_ST.xy + _MainTex_ST.zw;\n    vs_TEXCOORD1 = in_POSITION0;\n    return;\n}\n\n#endif\n#ifdef FRAGMENT\n#version 300 es\n\nprecision highp float;\nprecision highp int;\n#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1\n#if HLSLCC_ENABLE_UNIFORM_BUFFERS\n#define UNITY_UNIFORM\n#else\n#define UNITY_UNIFORM uniform\n#endif\n#define UNITY_SUPPORTS_UNIFORM_LOCATION 1\n#if UNITY_SUPPORTS_UNIFORM_LOCATION\n#define UNITY_LOCATION(x) layout(location = x)\n#define UNITY_BINDING(x) layout(binding = x, std140)\n#else\n#define UNITY_LOCATION(x)\n#define UNITY_BINDING(x) layout(std140)\n#endif\nuniform \tmediump float _Grayscale;\nuniform \tmediump vec4 _TextureSampleAdd;\nUNITY_LOCATION(0) uniform mediump sampler2D _MainTex;\nin mediump  vec4 vs_COLOR0;\nin highp  vec2 vs_TEXCOORD0;\nlayout(location = 0) out mediump vec4 SV_Target0;\nvec4 u_xlat0;\nmediump vec4 u_xlat16_0;\nvec4 u_xlat1;\nmediump vec3 u_xlat16_2;\nvoid main()\n{\n    u_xlat16_0 = texture(_MainTex, vs_TEXCOORD0.xy);\n    u_xlat0 = u_xlat16_0 + _TextureSampleAdd;\n    u_xlat1 = u_xlat0 * vs_COLOR0;\n    u_xlat16_2.x = dot(u_xlat1.xyz, vec3(0.300000012, 0.589999974, 0.109999999));\n    u_xlat16_2.xyz = (-u_xlat0.xyz) * vs_COLOR0.xyz + u_xlat16_2.xxx;\n    u_xlat16_2.xyz = vec3(_Grayscale) * u_xlat16_2.xyz + u_xlat1.xyz;\n    SV_Target0.xyz = u_xlat1.www * u_xlat16_2.xyz;\n    SV_Target0.w = u_xlat1.w;\n    return;\n}\n\n#endif\n",
+      "floats": {
+        "_BumpScale": 1,
+        "_ColorMask": 15,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1,
+        "_DstBlend": 0,
+        "_GlossMapScale": 1,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1,
+        "_Grayscale": 0,
+        "_Metallic": 0,
+        "_Mode": 0,
+        "_OcclusionStrength": 1,
+        "_Parallax": 0.019999999552965164,
+        "_SmoothnessTextureChannel": 0,
+        "_SpecularHighlights": 1,
+        "_SrcBlend": 1,
+        "_Stencil": 0,
+        "_StencilComp": 8,
+        "_StencilOp": 0,
+        "_StencilReadMask": 255,
+        "_StencilWriteMask": 255,
+        "_UVSec": 0,
+        "_UseUIAlphaClip": 0,
+        "_ZWrite": 1
+      },
+      "colors": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      "textures": {
+        "_MainTex": {
+          "texture": null,
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "srcBlend": 1,
+      "dstBlend": 1
+    },
+    "FX_UI_Mask_AlphaBlended_128": {
+      "shader": "Custom/UIMaskAlphaBlended",
+      "program": "#ifdef VERTEX\n#version 300 es\n\n#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1\n#if HLSLCC_ENABLE_UNIFORM_BUFFERS\n#define UNITY_UNIFORM\n#else\n#define UNITY_UNIFORM uniform\n#endif\n#define UNITY_SUPPORTS_UNIFORM_LOCATION 1\n#if UNITY_SUPPORTS_UNIFORM_LOCATION\n#define UNITY_LOCATION(x) layout(location = x)\n#define UNITY_BINDING(x) layout(binding = x, std140)\n#else\n#define UNITY_LOCATION(x)\n#define UNITY_BINDING(x) layout(std140)\n#endif\nuniform \tvec4 hlslcc_mtx4x4unity_ObjectToWorld[4];\nuniform \tvec4 hlslcc_mtx4x4unity_MatrixVP[4];\nuniform \tvec4 _MainTex_ST;\nin highp vec4 in_POSITION0;\nin mediump vec4 in_COLOR0;\nin highp vec2 in_TEXCOORD0;\nout mediump vec4 vs_COLOR0;\nout highp vec2 vs_TEXCOORD0;\nvec4 u_xlat0;\nvec4 u_xlat1;\nvoid main()\n{\n    u_xlat0 = in_POSITION0.yyyy * hlslcc_mtx4x4unity_ObjectToWorld[1];\n    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[0] * in_POSITION0.xxxx + u_xlat0;\n    u_xlat0 = hlslcc_mtx4x4unity_ObjectToWorld[2] * in_POSITION0.zzzz + u_xlat0;\n    u_xlat0 = u_xlat0 + hlslcc_mtx4x4unity_ObjectToWorld[3];\n    u_xlat1 = u_xlat0.yyyy * hlslcc_mtx4x4unity_MatrixVP[1];\n    u_xlat1 = hlslcc_mtx4x4unity_MatrixVP[0] * u_xlat0.xxxx + u_xlat1;\n    u_xlat1 = hlslcc_mtx4x4unity_MatrixVP[2] * u_xlat0.zzzz + u_xlat1;\n    gl_Position = hlslcc_mtx4x4unity_MatrixVP[3] * u_xlat0.wwww + u_xlat1;\n    vs_COLOR0 = in_COLOR0;\n    vs_TEXCOORD0.xy = in_TEXCOORD0.xy * _MainTex_ST.xy + _MainTex_ST.zw;\n    return;\n}\n\n#endif\n#ifdef FRAGMENT\n#version 300 es\n\nprecision highp float;\nprecision highp int;\n#define HLSLCC_ENABLE_UNIFORM_BUFFERS 1\n#if HLSLCC_ENABLE_UNIFORM_BUFFERS\n#define UNITY_UNIFORM\n#else\n#define UNITY_UNIFORM uniform\n#endif\n#define UNITY_SUPPORTS_UNIFORM_LOCATION 1\n#if UNITY_SUPPORTS_UNIFORM_LOCATION\n#define UNITY_LOCATION(x) layout(location = x)\n#define UNITY_BINDING(x) layout(binding = x, std140)\n#else\n#define UNITY_LOCATION(x)\n#define UNITY_BINDING(x) layout(std140)\n#endif\nuniform \tmediump vec4 _TintColor;\nUNITY_LOCATION(0) uniform mediump sampler2D _MainTex;\nin mediump  vec4 vs_COLOR0;\nin highp  vec2 vs_TEXCOORD0;\nlayout(location = 0) out mediump vec4 SV_Target0;\nvec4 u_xlat0;\nmediump vec4 u_xlat16_1;\nvoid main()\n{\n    u_xlat0 = vs_COLOR0 + vs_COLOR0;\n    u_xlat0 = u_xlat0 * _TintColor;\n    u_xlat16_1 = texture(_MainTex, vs_TEXCOORD0.xy);\n    u_xlat0 = u_xlat0 * u_xlat16_1;\n    SV_Target0 = u_xlat0;\n    return;\n}\n\n#endif\n",
+      "floats": {
+        "_BUILTIN_QueueControl": -1,
+        "_BUILTIN_QueueOffset": 0,
+        "_BumpScale": 1,
+        "_ColorMask": 15,
+        "_Cutoff": 0.5,
+        "_DetailNormalMapScale": 1,
+        "_DstBlend": 0,
+        "_GlossMapScale": 1,
+        "_Glossiness": 0.5,
+        "_GlossyReflections": 1,
+        "_InvFade": 1,
+        "_Main_Tex_Alpha": 0,
+        "_Main_Tex_Mul": 1,
+        "_Metallic": 0,
+        "_Mode": 0,
+        "_OcclusionStrength": 1,
+        "_Parallax": 0.019999999552965164,
+        "_QueueControl": 0,
+        "_QueueOffset": 0,
+        "_SmoothnessTextureChannel": 0,
+        "_SpecularHighlights": 1,
+        "_SrcBlend": 1,
+        "_Stencil": 0,
+        "_StencilComp": 8,
+        "_StencilOp": 0,
+        "_StencilReadMask": 255,
+        "_StencilWriteMask": 255,
+        "_Transparent": 1,
+        "_UVSec": 0,
+        "_UseUIAlphaClip": 0,
+        "_ZWrite": 1
+      },
+      "colors": {
+        "_Color": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "_EmissionColor": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "_Main_Tex_Tiling": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "_TintColor": [
+          0.501960813999176,
+          0.501960813999176,
+          0.501960813999176,
+          0.501960813999176
+        ]
+      },
+      "textures": {
+        "_MainTex": {
+          "texture": null,
+          "scale": {
+            "x": 1,
+            "y": 1
+          },
+          "offset": {
+            "x": 0,
+            "y": 0
+          }
+        }
+      },
+      "srcBlend": 5,
+      "dstBlend": 10
+    }
+  },
+  "order": [
+    "murphy-entry-effects"
+  ]
+}
