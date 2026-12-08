@@ -110,4 +110,4 @@ self.addEventListener('fetch',event=>{
  })());
 });
 
-// Isolated web build 4b71ed1fbd3d75a7875b1752b8b00071cf43f9164631af6237c5bcd903e638f2
+// Isolated web build 31fa6e395ae63786b83a716e6c850d043bcce31f4aebe003dea77d594062ac1a
