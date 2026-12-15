@@ -620,6 +620,68 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260050",
+      "name": "활발한 차원: 제 5구역",
+      "worldInfoUid": 826,
+      "stageOrder": 5,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 255,
+          "attributes": {
+            "hp": 5465793,
+            "sp": 360,
+            "recoverySp": 5,
+            "physicalAttack": 5787.5,
+            "magicAttack": 0,
+            "physicalDefense": 7464,
+            "magicDefense": 7464,
+            "criticalRate": 3605,
+            "criticalMultiplier": 3605,
+            "criticalResist": 2833,
+            "criticalMultiplierResist": 2833,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260170",
+      "name": "활발한 차원: 제 17구역",
+      "worldInfoUid": 826,
+      "stageOrder": 17,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 4600,
+          "attributes": {
+            "hp": 174511882,
+            "sp": 360,
+            "recoverySp": 5,
+            "physicalAttack": 258875,
+            "magicAttack": 0,
+            "physicalDefense": 133469,
+            "magicDefense": 133469,
+            "criticalRate": 64435,
+            "criticalMultiplier": 64435,
+            "criticalResist": 50628,
+            "criticalMultiplierResist": 50628,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -748,6 +810,66 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260050",
+      "stage": "활발한 차원: 제 5구역",
+      "worldInfoUid": 826,
+      "stageOrder": 5,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60444",
+              "name": "이불령 - 활발",
+              "spine": "BlanketGhost",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_BlanketGhostJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260170",
+      "stage": "활발한 차원: 제 17구역",
+      "worldInfoUid": 826,
+      "stageOrder": 17,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60444",
+              "name": "이불령 - 활발",
+              "spine": "BlanketGhost",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_BlanketGhostJolly",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1352,6 +1474,54 @@
       "stageOrder": 17,
       "stageName": "활발한 차원: 제 17구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230050",
+      "stageOrder": 5,
+      "stageName": "활발한 차원: 제 5구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230170",
+      "stageOrder": 17,
+      "stageName": "활발한 차원: 제 17구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260050",
+      "stageOrder": 5,
+      "stageName": "활발한 차원: 제 5구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260170",
+      "stageOrder": 17,
+      "stageName": "활발한 차원: 제 17구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
     }
   ]
 }

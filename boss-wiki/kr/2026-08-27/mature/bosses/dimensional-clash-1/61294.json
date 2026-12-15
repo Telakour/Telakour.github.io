@@ -620,6 +620,68 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260080",
+      "name": "활발한 차원: 제 8구역",
+      "worldInfoUid": 826,
+      "stageOrder": 8,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 445,
+          "attributes": {
+            "hp": 6543873,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 0,
+            "magicAttack": 4025,
+            "physicalDefense": 11410.5,
+            "magicDefense": 26845.5,
+            "criticalRate": 6265,
+            "criticalMultiplier": 6265,
+            "criticalResist": 6265,
+            "criticalMultiplierResist": 6265,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260200",
+      "name": "활발한 차원: 제 20구역",
+      "worldInfoUid": 826,
+      "stageOrder": 20,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 6500,
+          "attributes": {
+            "hp": 507226986,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 0,
+            "magicAttack": 175560,
+            "physicalDefense": 110542,
+            "magicDefense": 260097,
+            "criticalRate": 91035,
+            "criticalMultiplier": 91035,
+            "criticalResist": 91035,
+            "criticalMultiplierResist": 91035,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -748,6 +810,66 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260080",
+      "stage": "활발한 차원: 제 8구역",
+      "worldInfoUid": 826,
+      "stageOrder": 8,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "61294",
+              "name": "햇팽이 - 활발",
+              "spine": "HatSnail",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_HatSnailJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260200",
+      "stage": "활발한 차원: 제 20구역",
+      "worldInfoUid": 826,
+      "stageOrder": 20,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "61294",
+              "name": "햇팽이 - 활발",
+              "spine": "HatSnail",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_HatSnailJolly",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1351,6 +1473,54 @@
       "stageOrder": 20,
       "stageName": "활발한 차원: 제 20구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230080",
+      "stageOrder": 8,
+      "stageName": "활발한 차원: 제 8구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230200",
+      "stageOrder": 20,
+      "stageName": "활발한 차원: 제 20구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260080",
+      "stageOrder": 8,
+      "stageName": "활발한 차원: 제 8구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260200",
+      "stageOrder": 20,
+      "stageName": "활발한 차원: 제 20구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
     }
   ]
 }

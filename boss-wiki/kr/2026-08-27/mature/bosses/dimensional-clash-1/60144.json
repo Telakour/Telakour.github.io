@@ -910,6 +910,130 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260010",
+      "name": "활발한 차원: 제 1구역",
+      "worldInfoUid": 826,
+      "stageOrder": 1,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 30,
+          "attributes": {
+            "hp": 351129,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 552,
+            "magicAttack": 0,
+            "physicalDefense": 939,
+            "magicDefense": 939,
+            "criticalRate": 455,
+            "criticalMultiplier": 455,
+            "criticalResist": 455,
+            "criticalMultiplierResist": 455,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260130",
+      "name": "활발한 차원: 제 13구역",
+      "worldInfoUid": 826,
+      "stageOrder": 13,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 1300,
+          "attributes": {
+            "hp": 18343401,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 38748.5,
+            "magicAttack": 0,
+            "physicalDefense": 37769,
+            "magicDefense": 37769,
+            "criticalRate": 18235,
+            "criticalMultiplier": 18235,
+            "criticalResist": 18235,
+            "criticalMultiplierResist": 18235,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260250",
+      "name": "활발한 차원: 제 25구역",
+      "worldInfoUid": 826,
+      "stageOrder": 25,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 13500,
+          "attributes": {
+            "hp": 18578208843,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 14002062,
+            "magicAttack": 0,
+            "physicalDefense": 391569,
+            "magicDefense": 391569,
+            "criticalRate": 189035,
+            "criticalMultiplier": 189035,
+            "criticalResist": 189035,
+            "criticalMultiplierResist": 189035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260280",
+      "name": "활발한 차원: 제 28구역",
+      "worldInfoUid": 826,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1104,6 +1228,126 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260010",
+      "stage": "활발한 차원: 제 1구역",
+      "worldInfoUid": 826,
+      "stageOrder": 1,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60144",
+              "name": "라쿤아치 - 활발",
+              "spine": "FoodScavenger",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260130",
+      "stage": "활발한 차원: 제 13구역",
+      "worldInfoUid": 826,
+      "stageOrder": 13,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60144",
+              "name": "라쿤아치 - 활발",
+              "spine": "FoodScavenger",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260250",
+      "stage": "활발한 차원: 제 25구역",
+      "worldInfoUid": 826,
+      "stageOrder": 25,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60144",
+              "name": "라쿤아치 - 활발",
+              "spine": "FoodScavenger",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260280",
+      "stage": "활발한 차원: 제 28구역",
+      "worldInfoUid": 826,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60144",
+              "name": "라쿤아치 - 활발",
+              "spine": "FoodScavenger",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerJolly",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1794,6 +2038,91 @@
       "stageOrder": 25,
       "stageName": "활발한 차원: 제 25구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230010",
+      "stageOrder": 1,
+      "stageName": "활발한 차원: 제 1구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230130",
+      "stageOrder": 13,
+      "stageName": "활발한 차원: 제 13구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "823",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 823,
+      "worldInfoUid": 823,
+      "stageUid": "8230250",
+      "stageOrder": 25,
+      "stageName": "활발한 차원: 제 25구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260010",
+      "stageOrder": 1,
+      "stageName": "활발한 차원: 제 1구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260130",
+      "stageOrder": 13,
+      "stageName": "활발한 차원: 제 13구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260250",
+      "stageOrder": 25,
+      "stageName": "활발한 차원: 제 25구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "worldInfoUid": 826,
+      "stageUid": "8260280",
+      "stageOrder": 28,
+      "stageName": "활발한 차원: 제 28구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only",
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false
     }
   ]
 }

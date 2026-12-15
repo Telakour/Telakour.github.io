@@ -1,0 +1,2257 @@
+{
+  "schemaVersion": 8,
+  "server": "kr",
+  "dataDate": "2026-12-10",
+  "routeKey": "kr:dimensional-clash-1:70201",
+  "mode": "次元大冲突1.0",
+  "modeCode": 8,
+  "modeKey": "dimensional-clash-1",
+  "identity": {
+    "uid": "70201",
+    "name": "크르브르스 - 활발",
+    "displayName": null,
+    "displayNameKind": null,
+    "role": "boss",
+    "context": "Boss索引对象",
+    "spine": "Curburus",
+    "personalityCode": 3,
+    "personality": "활발",
+    "attackTypeCode": 1,
+    "attackType": "物理",
+    "iconKey": "Icon_CurburusJolly",
+    "spineSkinName": "Skin_Jolly",
+    "spineDefaultAnimation": null,
+    "spineActionSuffix": null,
+    "officialTable": "MonsterInfo",
+    "lifecycle": null,
+    "runtimeReferences": {},
+    "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-1/70201.png",
+    "iconSourceType": "MonsterInfo.Icon官方PNG"
+  },
+  "runtimeMonsterUids": [
+    "70201"
+  ],
+  "bossName": "크르브르스 - 활발",
+  "familyKey": "curburus",
+  "familyOrder": 821003,
+  "variantOrder": 3,
+  "firstFormalAppearance": {
+    "worldInfoUid": 826,
+    "stageOrder": 3,
+    "stageUid": "8260030"
+  },
+  "stageRecords": [
+    {
+      "stageUid": "8260030",
+      "name": "활발한 차원: 제 3구역",
+      "worldInfoUid": 826,
+      "stageOrder": 3,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 100,
+          "attributes": {
+            "hp": 1775175,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 1435,
+            "magicAttack": 1435,
+            "physicalDefense": 2969,
+            "magicDefense": 2969,
+            "criticalRate": 1435,
+            "criticalMultiplier": 1435,
+            "criticalResist": 1128,
+            "criticalMultiplierResist": 1128,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260060",
+      "name": "활발한 차원: 제 6구역",
+      "worldInfoUid": 826,
+      "stageOrder": 6,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 400,
+          "attributes": {
+            "hp": 7498528,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 5635,
+            "magicAttack": 5635,
+            "physicalDefense": 11669,
+            "magicDefense": 11669,
+            "criticalRate": 5635,
+            "criticalMultiplier": 5635,
+            "criticalResist": 4428,
+            "criticalMultiplierResist": 4428,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260090",
+      "name": "활발한 차원: 제 9구역",
+      "worldInfoUid": 826,
+      "stageOrder": 9,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 625,
+          "attributes": {
+            "hp": 13594406,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 8785,
+            "magicAttack": 8785,
+            "physicalDefense": 18194,
+            "magicDefense": 18194,
+            "criticalRate": 8785,
+            "criticalMultiplier": 8785,
+            "criticalResist": 6903,
+            "criticalMultiplierResist": 6903,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260120",
+      "name": "활발한 차원: 제 12구역",
+      "worldInfoUid": 826,
+      "stageOrder": 12,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 1410,
+          "attributes": {
+            "hp": 30603394,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 19775,
+            "magicAttack": 19775,
+            "physicalDefense": 40959,
+            "magicDefense": 40959,
+            "criticalRate": 19775,
+            "criticalMultiplier": 19775,
+            "criticalResist": 15538,
+            "criticalMultiplierResist": 15538,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260150",
+      "name": "활발한 차원: 제 15구역",
+      "worldInfoUid": 826,
+      "stageOrder": 15,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 3500,
+          "attributes": {
+            "hp": 212487712,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 85811.25,
+            "magicAttack": 85811.25,
+            "physicalDefense": 101569,
+            "magicDefense": 101569,
+            "criticalRate": 49035,
+            "criticalMultiplier": 49035,
+            "criticalResist": 38528,
+            "criticalMultiplierResist": 38528,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260180",
+      "name": "활발한 차원: 제 18구역",
+      "worldInfoUid": 826,
+      "stageOrder": 18,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 5150,
+          "attributes": {
+            "hp": 401903438,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 216405,
+            "magicAttack": 216405,
+            "physicalDefense": 149419,
+            "magicDefense": 149419,
+            "criticalRate": 72135,
+            "criticalMultiplier": 72135,
+            "criticalResist": 56678,
+            "criticalMultiplierResist": 56678,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260210",
+      "name": "활발한 차원: 제 21구역",
+      "worldInfoUid": 826,
+      "stageOrder": 21,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 7500,
+          "attributes": {
+            "hp": 1105397588,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 630210,
+            "magicAttack": 630210,
+            "physicalDefense": 217569,
+            "magicDefense": 217569,
+            "criticalRate": 105035,
+            "criticalMultiplier": 105035,
+            "criticalResist": 82528,
+            "criticalMultiplierResist": 82528,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260240",
+      "name": "활발한 차원: 제 24구역",
+      "worldInfoUid": 826,
+      "stageOrder": 24,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 12000,
+          "attributes": {
+            "hp": 15187633575,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 8233715,
+            "magicAttack": 8233715,
+            "physicalDefense": 348069,
+            "magicDefense": 348069,
+            "criticalRate": 168035,
+            "criticalMultiplier": 168035,
+            "criticalResist": 132028,
+            "criticalMultiplierResist": 132028,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260270",
+      "name": "활발한 차원: 제 27구역",
+      "worldInfoUid": 826,
+      "stageOrder": 27,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 24000,
+          "attributes": {
+            "hp": 287826630557,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 45700760,
+            "magicAttack": 45700760,
+            "physicalDefense": 696069,
+            "magicDefense": 696069,
+            "criticalRate": 336035,
+            "criticalMultiplier": 336035,
+            "criticalResist": 264028,
+            "criticalMultiplierResist": 264028,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8260300",
+      "name": "활발한 차원: 제 30구역",
+      "worldInfoUid": 826,
+      "stageOrder": 30,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 48000,
+          "attributes": {
+            "hp": 1082527981275,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 45700800.047913,
+            "magicAttack": 45700800.047913,
+            "physicalDefense": 1392069,
+            "magicDefense": 1392069,
+            "criticalRate": 737894.463327,
+            "criticalMultiplier": 1305696.762789,
+            "criticalResist": 528028,
+            "criticalMultiplierResist": 528028,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    }
+  ],
+  "stageRosters": [
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260030",
+      "stage": "활발한 차원: 제 3구역",
+      "worldInfoUid": 826,
+      "stageOrder": 3,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260060",
+      "stage": "활발한 차원: 제 6구역",
+      "worldInfoUid": 826,
+      "stageOrder": 6,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260090",
+      "stage": "활발한 차원: 제 9구역",
+      "worldInfoUid": 826,
+      "stageOrder": 9,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260120",
+      "stage": "활발한 차원: 제 12구역",
+      "worldInfoUid": 826,
+      "stageOrder": 12,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260150",
+      "stage": "활발한 차원: 제 15구역",
+      "worldInfoUid": 826,
+      "stageOrder": 15,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260180",
+      "stage": "활발한 차원: 제 18구역",
+      "worldInfoUid": 826,
+      "stageOrder": 18,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260210",
+      "stage": "활발한 차원: 제 21구역",
+      "worldInfoUid": 826,
+      "stageOrder": 21,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260240",
+      "stage": "활발한 차원: 제 24구역",
+      "worldInfoUid": 826,
+      "stageOrder": 24,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260270",
+      "stage": "활발한 차원: 제 27구역",
+      "worldInfoUid": 826,
+      "stageOrder": 27,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8260300",
+      "stage": "활발한 차원: 제 30구역",
+      "worldInfoUid": 826,
+      "stageOrder": 30,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70201",
+              "name": "크르브르스 - 활발",
+              "spine": "Curburus",
+              "personality": "활발",
+              "personalityCode": 3,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusJolly",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "encounterGuide": {
+    "status": "已整理普通攻击、SP、吐息、连续踩踏和吞食",
+    "battleTimeLimitSeconds": [
+      180
+    ],
+    "battleTimeline": [
+      {
+        "atSeconds": 30,
+        "condition": "登场30秒后首次可用，此后反复使用，每轮至少间隔30秒；正在出招时会延后。50%或20%血量特动开始时重新计时。",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "30秒特动：连续吐息",
+        "category": "time-trigger",
+        "targetType": "attack",
+        "targetId": "curburus-time-30",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "condition": "生命降至50%时触发；登场至少25秒后才可触发",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "50%血量特动：连续踩踏",
+        "category": "hp-trigger",
+        "targetType": "attack",
+        "targetId": "curburus-hp-50-stomp",
+        "timeOrigin": "unit-registration",
+        "earliestAvailabilitySeconds": 25
+      },
+      {
+        "atSeconds": null,
+        "condition": "普通攻击累计3次后，下一次攻击替换为强化踩踏",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "强化攻击",
+        "category": "enhanced",
+        "targetType": "attack",
+        "targetId": "curburus-enhanced",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "condition": "SP蓄满至200后释放",
+        "repeatIntervalSeconds": null,
+        "phase": "全阶段",
+        "event": "SP技能",
+        "category": "sp",
+        "targetType": "attack",
+        "targetId": "curburus-sp",
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "relativeWaitSeconds": 50,
+        "condition": "从50%血量的首次踩踏开始计时，最早50秒后可再次踩踏，此后还会重复；20%血量特动会重新计时，其他招式可能使出招延后。",
+        "repeatIntervalSeconds": null,
+        "phase": "按血量特动进程",
+        "event": "连续踩踏再次发动",
+        "category": "hp-trigger",
+        "targetType": "attack",
+        "targetId": "curburus-hp-50-stomp",
+        "timeOrigin": "at-50-percent-special-entry"
+      },
+      {
+        "atSeconds": null,
+        "relativeWaitSeconds": null,
+        "condition": "登场满25秒后，生命降至20%时发动吞食；从这次吞食开始计时，最早40秒后可再次使用，之后还会重复，其他招式可能使出招延后。",
+        "repeatIntervalSeconds": null,
+        "phase": "按血量特动进程",
+        "event": "20%血量特动：吸入、吞下并吐出",
+        "category": "hp-trigger",
+        "targetType": "mechanism",
+        "targetId": "curburus-devour",
+        "timeOrigin": "at-20-percent-special-entry"
+      }
+    ],
+    "phases": [],
+    "attacks": [
+      {
+        "id": "curburus-normal",
+        "category": "normal",
+        "title": "普通攻击",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "无",
+          "summary": "按Boss普通攻击循环使用",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "已证明完整施放",
+            "actionSequence": [
+              {
+                "action": "两次踩踏",
+                "spineAnimation": "Attack1_1_Jolly",
+                "eventTimes": [
+                  0.733333,
+                  1.6
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 75,
+                "multiplierMax": 75,
+                "hitCount": 2,
+                "subtotalMin": 150,
+                "subtotalMax": 150,
+                "eventTimes": [
+                  0.733333,
+                  1.6
+                ]
+              }
+            ],
+            "hitCount": 2,
+            "confirmedTotalMultiplier": {
+              "min": 150,
+              "max": 150
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020101"
+          }
+        ],
+        "damageSummary": {
+          "display": "75% × 2＝150%",
+          "perHit": [
+            {
+              "min": 75,
+              "max": 75,
+              "count": 2
+            }
+          ],
+          "hitCount": 2,
+          "confirmedTotalMultiplier": {
+            "min": 150,
+            "max": 150
+          },
+          "scope": "complete-cast",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 150,
+          "max": 150
+        },
+        "hitCount": 2,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 0,
+        "previewOptions": [
+          {
+            "id": "curburus-normal",
+            "label": "普通攻击",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.733333,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 1.6,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack1_1_Jolly"
+              ]
+            }
+          }
+        ],
+        "playerResult": "每次普攻连续踩踏2次，每次75%，合计150%。"
+      },
+      {
+        "id": "curburus-enhanced",
+        "category": "enhanced",
+        "title": "强化攻击",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "攻击循环",
+          "summary": "普通攻击累计3次后，下一次攻击替换为强化踩踏",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": 3,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "已证明完整施放",
+            "actionSequence": [
+              {
+                "action": "强化踩踏",
+                "spineAnimation": "Attack2_1_Jolly",
+                "eventTimes": [
+                  0.9
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 275,
+                "multiplierMax": 275,
+                "hitCount": 1,
+                "subtotalMin": 275,
+                "subtotalMax": 275,
+                "eventTimes": [
+                  0.9
+                ]
+              }
+            ],
+            "hitCount": 1,
+            "confirmedTotalMultiplier": {
+              "min": 275,
+              "max": 275
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020108"
+          }
+        ],
+        "damageSummary": {
+          "display": "275% × 1＝275%",
+          "perHit": [
+            {
+              "min": 275,
+              "max": 275,
+              "count": 1
+            }
+          ],
+          "hitCount": 1,
+          "confirmedTotalMultiplier": {
+            "min": 275,
+            "max": 275
+          },
+          "scope": "complete-cast",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": {
+          "min": 275,
+          "max": 275
+        },
+        "hitCount": 1,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 10,
+        "previewOptions": [
+          {
+            "id": "curburus-enhanced",
+            "label": "强化攻击",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.9,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack2_1_Jolly"
+              ]
+            }
+          }
+        ],
+        "playerResult": "普通攻击累计3次后，下一次改为强化踩踏：275%伤害，1次。",
+        "playerResponse": "把减伤或护盾留给强化踩踏，落脚前补好血量。"
+      },
+      {
+        "id": "curburus-sp",
+        "category": "sp",
+        "title": "SP技能",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "SP",
+          "summary": "SP蓄满至200后释放",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [
+            200
+          ],
+          "spRecoveryValues": [
+            8
+          ],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {}
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "已证明完整施放",
+            "actionSequence": [
+              {
+                "action": "连续打击并施加沉默",
+                "spineAnimation": "Skill1_1_Jolly",
+                "eventTimes": [
+                  0.4,
+                  0.466667,
+                  0.533333,
+                  1.066667,
+                  1.133333,
+                  1.2,
+                  1.766667,
+                  1.833333,
+                  1.9
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 13.75,
+                "multiplierMax": 13.75,
+                "hitCount": 9,
+                "subtotalMin": 123.75,
+                "subtotalMax": 123.75,
+                "eventTimes": [
+                  0.4,
+                  0.466667,
+                  0.533333,
+                  1.066667,
+                  1.133333,
+                  1.2,
+                  1.766667,
+                  1.833333,
+                  1.9
+                ]
+              },
+              {
+                "kind": "direct",
+                "multiplierMin": 125,
+                "multiplierMax": 125,
+                "hitCount": 9,
+                "subtotalMin": 1125,
+                "subtotalMax": 1125,
+                "eventTimes": [
+                  0.4,
+                  0.466667,
+                  0.533333,
+                  1.066667,
+                  1.133333,
+                  1.2,
+                  1.766667,
+                  1.833333,
+                  1.9
+                ]
+              }
+            ],
+            "hitCount": 18,
+            "confirmedTotalMultiplier": {
+              "min": 1248.75,
+              "max": 1248.75
+            },
+            "verdict": "complete-total",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020102"
+          }
+        ],
+        "damageSummary": {
+          "display": "9组双段伤害 · 合计1248.75%",
+          "perHit": [
+            {
+              "min": 13.75,
+              "max": 13.75,
+              "count": 9
+            },
+            {
+              "min": 125,
+              "max": 125,
+              "count": 9
+            }
+          ],
+          "hitCount": 18,
+          "confirmedTotalMultiplier": {
+            "min": 1248.75,
+            "max": 1248.75
+          },
+          "scope": "complete-cast",
+          "branchRule": null
+        },
+        "effects": [
+          {
+            "type": "沉默",
+            "name": "沉默",
+            "description": "命中时使该使徒沉默6秒，期间无法使用技能。",
+            "target": "被该招命中的使徒",
+            "probabilityPercent": 100,
+            "durationSeconds": 6,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusNameKey": "StateName_Silent",
+            "statusKey": "kr:59",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_13.png",
+            "iconState": "bound",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "skillId": "curburus-sp",
+            "skillType": "attack",
+            "statusUid": "59"
+          }
+        ],
+        "confirmedTotalMultiplier": {
+          "min": 1248.75,
+          "max": 1248.75
+        },
+        "hitCount": 18,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 20,
+        "previewOptions": [
+          {
+            "id": "curburus-sp",
+            "label": "SP技能",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.4,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 0.466667,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 0.533333,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 1.066667,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 1.133333,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 1.2,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 1.766667,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 1.833333,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 1.9,
+                "type": "damage",
+                "label": "13.75%伤害"
+              },
+              {
+                "timeSeconds": 0.4,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 0.466667,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 0.533333,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 1.066667,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 1.133333,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 1.2,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 1.766667,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 1.833333,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              },
+              {
+                "timeSeconds": 1.9,
+                "type": "debuff",
+                "label": "125%伤害＋沉默6秒"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill1_1_Jolly"
+              ]
+            }
+          }
+        ],
+        "playerResult": "SP满200时发动9次连续打击，每次造成13.75%和125%两段伤害，合计1248.75%。125%伤害段命中时附加6秒沉默。",
+        "playerResponse": "SP会沉默6秒，治疗和防护尽量在沉默前开好。"
+      },
+      {
+        "id": "curburus-time-30",
+        "category": "time-trigger",
+        "title": "30秒特动：连续吐息",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "计时",
+          "summary": "登场30秒后首次可用，此后反复使用，每轮至少间隔30秒；正在出招时会延后。50%或20%血量特动开始时重新计时。",
+          "firstTriggerTimeSeconds": 30,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": 5,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 30,
+          "repeatMode": "preparation-loop"
+        },
+        "variants": [
+          {
+            "label": "完整动作",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "连续吐息；个人伤害取决于实际命中次数",
+            "actionSequence": [
+              {
+                "action": "连续吐息",
+                "spineAnimation": "Skill2_1_Jolly",
+                "eventTimes": [
+                  0.2,
+                  0.366667,
+                  0.4,
+                  0.533333,
+                  0.6,
+                  0.633333,
+                  0.8,
+                  0.866667,
+                  1.033333,
+                  1.1,
+                  1.2,
+                  1.333333,
+                  1.466667,
+                  1.533333,
+                  1.566667,
+                  1.633333,
+                  1.8
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 4.5,
+                "multiplierMax": 4.5,
+                "hitCount": 17,
+                "subtotalMin": 76.5,
+                "subtotalMax": 76.5,
+                "eventTimes": [
+                  0.2,
+                  0.366667,
+                  0.4,
+                  0.533333,
+                  0.6,
+                  0.633333,
+                  0.8,
+                  0.866667,
+                  1.033333,
+                  1.1,
+                  1.2,
+                  1.333333,
+                  1.466667,
+                  1.533333,
+                  1.566667,
+                  1.633333,
+                  1.8
+                ]
+              }
+            ],
+            "hitCount": 17,
+            "confirmedTotalMultiplier": null,
+            "verdict": "per-event-only",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020103"
+          }
+        ],
+        "damageSummary": {
+          "display": "每次命中4.5% · 共17段",
+          "perHit": [
+            {
+              "min": 4.5,
+              "max": 4.5,
+              "count": null
+            }
+          ],
+          "hitCount": null,
+          "confirmedTotalMultiplier": null,
+          "scope": "area-event-budget",
+          "branchRule": "同一使徒的受击次数取决于吐息覆盖。"
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 30,
+        "previewOptions": [
+          {
+            "id": "curburus-time-30",
+            "label": "30秒特动：连续吐息",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.2,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.366667,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.4,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.533333,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.6,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.633333,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.8,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 0.866667,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.033333,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.1,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.2,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.333333,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.466667,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.533333,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.566667,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.633333,
+                "type": "damage",
+                "label": "吐息"
+              },
+              {
+                "timeSeconds": 1.8,
+                "type": "damage",
+                "label": "吐息"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_1_Jolly"
+              ]
+            }
+          }
+        ],
+        "playerResult": "连续吐息，每次命中造成4.5%伤害；整套攻击共17段，个人伤害取决于实际受击次数。",
+        "playerResponse": "吐息期间注意治疗，处于攻击范围内的使徒可能连续受击。"
+      },
+      {
+        "id": "curburus-hp-50-stomp",
+        "category": "hp-trigger",
+        "title": "50%血量特动：连续踩踏",
+        "phase": "全阶段",
+        "trigger": {
+          "type": "生命值",
+          "summary": "登场满25秒后，生命降至50%时发动连续踩踏；从这次踩踏开始计时，最早50秒后可再次使用，之后还会重复。20%血量特动会重新开始计时，其他招式可能使出招延后。",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": 50,
+          "hpThresholdPercent": 50,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "earliestAvailabilitySeconds": 25,
+          "timeOrigin": "unit-registration"
+        },
+        "variants": [
+          {
+            "label": "第一段踩踏",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "先执行第一段，再接第二段",
+            "actionSequence": [
+              {
+                "action": "第一段踩踏",
+                "spineAnimation": "Skill3_1_Jolly",
+                "eventTimes": [
+                  2.966667,
+                  3.033334,
+                  3.633333,
+                  3.7,
+                  4.3,
+                  4.366667,
+                  4.966667,
+                  5.033334,
+                  5.633334,
+                  5.7
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 70,
+                "multiplierMax": 70,
+                "hitCount": 10,
+                "subtotalMin": 700,
+                "subtotalMax": 700,
+                "eventTimes": [
+                  2.966667,
+                  3.033334,
+                  3.633333,
+                  3.7,
+                  4.3,
+                  4.366667,
+                  4.966667,
+                  5.033334,
+                  5.633334,
+                  5.7
+                ]
+              }
+            ],
+            "hitCount": 10,
+            "confirmedTotalMultiplier": {
+              "min": 700,
+              "max": 700
+            },
+            "verdict": "segment-only",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020104"
+          },
+          {
+            "label": "第二段踩踏",
+            "phase": "全阶段",
+            "stateVariant": null,
+            "relation": "第一段完成后继续执行",
+            "actionSequence": [
+              {
+                "action": "第二段踩踏",
+                "spineAnimation": "Skill3_2_Jolly",
+                "eventTimes": [
+                  0.233333,
+                  0.3,
+                  0.9,
+                  0.966667,
+                  1.533333,
+                  1.6
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 70,
+                "multiplierMax": 70,
+                "hitCount": 6,
+                "subtotalMin": 420,
+                "subtotalMax": 420,
+                "eventTimes": [
+                  0.233333,
+                  0.3,
+                  0.9,
+                  0.966667,
+                  1.533333,
+                  1.6
+                ]
+              }
+            ],
+            "hitCount": 6,
+            "confirmedTotalMultiplier": {
+              "min": 420,
+              "max": 420
+            },
+            "verdict": "segment-only",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020104"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "curburus-stomp-complete",
+            "label": "完整踩踏",
+            "sequenceDurationsSeconds": [
+              6.100000381469727,
+              3.133333444595337
+            ],
+            "eventMarkers": [
+              {
+                "timeSeconds": 2.966667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3.033334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3.633333,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3.7,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 4.3,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 4.366667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 4.966667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 5.033334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 5.633334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 5.7,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 6.333333381469727,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 6.400000381469726,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 7.000000381469727,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 7.066667381469727,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 7.633333381469726,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 7.700000381469726,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1_Jolly",
+                "Skill3_2_Jolly"
+              ]
+            }
+          },
+          {
+            "id": "curburus-stomp-long",
+            "label": "第一段踩踏",
+            "eventMarkers": [
+              {
+                "timeSeconds": 2.966667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3.033334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3.633333,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 3.7,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 4.3,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 4.366667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 4.966667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 5.033334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 5.633334,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 5.7,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1_Jolly"
+              ]
+            }
+          },
+          {
+            "id": "curburus-stomp-short",
+            "label": "第二段踩踏",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.233333,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 0.3,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 0.9,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 0.966667,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 1.533333,
+                "type": "damage",
+                "label": "伤害"
+              },
+              {
+                "timeSeconds": 1.6,
+                "type": "damage",
+                "label": "伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_2_Jolly"
+              ]
+            }
+          }
+        ],
+        "damageSummary": {
+          "display": "两段连续踩踏 · 每次命中70%",
+          "perHit": [],
+          "hitCount": null,
+          "confirmedTotalMultiplier": null,
+          "scope": "sequential-area-segments",
+          "branchRule": "第一段10个、第二段6个伤害事件，依次播放；每名使徒受击多少次取决于区域覆盖，不给固定个人总倍率。"
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "playerResult": "连续踩踏两轮，每次命中造成70%伤害。生命降至50%时首次发动，之后会重复；两轮共16次攻击，每名使徒的受击次数取决于踩踏范围。",
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 40,
+        "followupTiming": [
+          {
+            "afterHpSpecialPercent": 50,
+            "timeOrigin": "at-special-entry",
+            "timerCycleSeconds": 50,
+            "repeatMode": "preparation-loop"
+          }
+        ],
+        "playerResponse": "压到50%血量前补足队伍生命。踩踏会连续进行两轮，减伤和治疗要覆盖后续攻击。"
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "curburus-devour",
+        "category": "boss-mechanic",
+        "title": "吞食",
+        "triggers": [
+          {
+            "type": "生命值",
+            "summary": "登场满25秒后，生命降至20%时发动吞食；从这次吞食开始计时，最早40秒后可再次使用，之后还会重复，其他招式可能使出招延后。",
+            "firstTriggerTimeSeconds": null,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": null,
+            "hpThresholdRaw": 20,
+            "hpThresholdPercent": 20,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "earliestAvailabilitySeconds": 25,
+            "timeOrigin": "at-20-percent-special-entry"
+          }
+        ],
+        "guideTriggerSummary": "登场满25秒后，生命降至20%时发动吞食；从这次吞食开始计时，最早40秒后可再次使用，之后还会重复，其他招式可能使出招延后。",
+        "summary": "先吸入约5秒，每次命中造成25%伤害；随后吞下造成200%伤害，再吐出造成250%伤害。吸入期间的总命中次数不固定。",
+        "playerResponse": "吸入开始前稳住队伍血量，吞下和吐出还会各造成一次伤害，不要在吸入结束后就停止治疗。",
+        "caution": "吸入会循环进行，每轮4次、每次25%；吞下造成200%，吐出再造成250%伤害。吸入的总命中次数不固定。",
+        "actionSequence": [
+          {
+            "order": 1,
+            "action": "吸入起手",
+            "spineAnimation": "Skill4_1_Jolly",
+            "summary": "吸入动作起手"
+          },
+          {
+            "order": 2,
+            "action": "持续吸入",
+            "spineAnimation": "Skill4_2_Loop_Jolly",
+            "summary": "持续约5秒，每轮4次伤害，每次25%"
+          },
+          {
+            "order": 3,
+            "action": "吞入目标",
+            "spineAnimation": "Skill4_3_Jolly",
+            "atSeconds": 0.566667,
+            "summary": "吞下目标，造成200%伤害"
+          },
+          {
+            "order": 4,
+            "action": "吐出目标",
+            "spineAnimation": "Skill4_3_Jolly",
+            "atSeconds": 3.166667,
+            "summary": "吐出目标，造成250%伤害"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "curburus-devour-stage-1",
+            "label": "吸入起手",
+            "eventMarkers": [],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill4_1_Jolly"
+              ]
+            }
+          },
+          {
+            "id": "curburus-devour-stage-2",
+            "label": "持续吸入（单轮）",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0,
+                "type": "damage",
+                "label": "循环单轮伤害"
+              },
+              {
+                "timeSeconds": 0.2,
+                "type": "damage",
+                "label": "循环单轮伤害"
+              },
+              {
+                "timeSeconds": 0.4,
+                "type": "damage",
+                "label": "循环单轮伤害"
+              },
+              {
+                "timeSeconds": 0.6,
+                "type": "damage",
+                "label": "循环单轮伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill4_2_Loop_Jolly"
+              ]
+            }
+          },
+          {
+            "id": "curburus-devour-stage-3",
+            "label": "吞入与吐出",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.566667,
+                "type": "control",
+                "label": "吞入并造成200%伤害"
+              },
+              {
+                "timeSeconds": 3.166667,
+                "type": "damage",
+                "label": "吐出并造成250%伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill4_3_Jolly"
+              ]
+            }
+          }
+        ],
+        "damageVariants": [
+          {
+            "label": "持续吸入·单轮",
+            "relation": "循环单轮",
+            "actionSequence": [
+              {
+                "action": "持续吸入",
+                "spineAnimation": "Skill4_2_Loop_Jolly",
+                "eventTimes": [
+                  0,
+                  0.2,
+                  0.4,
+                  0.6
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 25,
+                "multiplierMax": 25,
+                "hitCount": 4,
+                "subtotalMin": 100,
+                "subtotalMax": 100,
+                "eventTimes": [
+                  0,
+                  0.2,
+                  0.4,
+                  0.6
+                ]
+              }
+            ],
+            "hitCount": 4,
+            "confirmedTotalMultiplier": {
+              "min": 100,
+              "max": 100
+            },
+            "verdict": "loop-single-round",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020105"
+          },
+          {
+            "label": "吞入",
+            "relation": "已确认动作段",
+            "actionSequence": [
+              {
+                "action": "吞入目标",
+                "spineAnimation": "Skill4_3_Jolly",
+                "eventTimes": [
+                  0.566667
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 200,
+                "multiplierMax": 200,
+                "hitCount": 1,
+                "subtotalMin": 200,
+                "subtotalMax": 200,
+                "eventTimes": [
+                  0.566667
+                ]
+              }
+            ],
+            "hitCount": 1,
+            "confirmedTotalMultiplier": {
+              "min": 200,
+              "max": 200
+            },
+            "verdict": "segment-only",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020106"
+          },
+          {
+            "label": "吐出",
+            "relation": "已确认动作段",
+            "actionSequence": [
+              {
+                "action": "吐出目标",
+                "spineAnimation": "Skill4_3_Jolly",
+                "eventTimes": [
+                  3.166667
+                ]
+              }
+            ],
+            "perHit": [
+              {
+                "kind": "direct",
+                "multiplierMin": 250,
+                "multiplierMax": 250,
+                "hitCount": 1,
+                "subtotalMin": 250,
+                "subtotalMax": 250,
+                "eventTimes": [
+                  3.166667
+                ]
+              }
+            ],
+            "hitCount": 1,
+            "confirmedTotalMultiplier": {
+              "min": 250,
+              "max": 250
+            },
+            "verdict": "segment-only",
+            "evidenceStatus": "已核对",
+            "sourceSkillUid": "7020107"
+          }
+        ],
+        "effects": [
+          {
+            "type": "吞食",
+            "name": "吞入",
+            "description": "吞下目标。",
+            "target": "被吞食技能命中的我方使徒",
+            "probabilityPercent": 100,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "mechanism-result",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "skillId": "curburus-devour",
+            "skillType": "mechanism"
+          },
+          {
+            "type": "释放",
+            "name": "吐出",
+            "description": "将被吞目标吐出。",
+            "target": "被吞入的我方使徒",
+            "probabilityPercent": 100,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "mechanism-result",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "team",
+            "skillId": "curburus-devour",
+            "skillType": "mechanism"
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "followupTiming": [
+          {
+            "afterHpSpecialPercent": 20,
+            "timeOrigin": "at-special-entry",
+            "timerCycleSeconds": 40,
+            "repeatMode": "preparation-loop"
+          }
+        ],
+        "triggerNotes": [
+          {
+            "label": "首次吞食",
+            "summary": "登场满25秒后，生命降至20%时触发。"
+          },
+          {
+            "label": "后续吞食",
+            "summary": "从20%血量的首次吞食开始计时，最早40秒后可再次发动整套动作，此后还会重复；其他招式可能使出招延后。"
+          }
+        ]
+      }
+    ],
+    "units": [],
+    "playerAdvice": [
+      "每3次普攻后接一次强化攻击：普攻每次合计150%，强化攻击275%。",
+      "SP命中会附带6秒沉默。阵容需要能承受这段技能受限期，不要只关注伤害倍率。",
+      "50%和20%血量特动都要等登场满25秒才可发动，提前压到对应血量也不会立即出招。",
+      "踩踏会连续进行两轮，共16次攻击；每名使徒实际受到几次伤害，取决于踩踏范围，不一定吃满16次。",
+      "吞食收尾仍有200%的吞入和250%的吐出伤害；循环结束后也要继续留意血量。"
+    ],
+    "unresolved": [],
+    "presentationRules": {
+      "rawEntryCount": 8,
+      "playerAttackGroupCount": 5,
+      "playerMechanismCount": 1,
+      "rawSkillEntriesRendered": false,
+      "internalUidsVisibleToPlayer": false
+    },
+    "runtimeReferences": {},
+    "skillOrder": [
+      {
+        "type": "attack",
+        "id": "curburus-normal",
+        "category": "normal"
+      },
+      {
+        "type": "attack",
+        "id": "curburus-enhanced",
+        "category": "enhanced"
+      },
+      {
+        "type": "attack",
+        "id": "curburus-sp",
+        "category": "sp"
+      },
+      {
+        "type": "attack",
+        "id": "curburus-hp-50-stomp",
+        "category": "hp-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "curburus-devour",
+        "category": "hp-trigger"
+      },
+      {
+        "type": "attack",
+        "id": "curburus-time-30",
+        "category": "time-trigger"
+      }
+    ]
+  },
+  "runtimeReferences": {},
+  "encounterOrder": 45,
+  "directoryAppearances": [
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260030",
+      "stageOrder": 3,
+      "stageName": "활발한 차원: 제 3구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260060",
+      "stageOrder": 6,
+      "stageName": "활발한 차원: 제 6구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260090",
+      "stageOrder": 9,
+      "stageName": "활발한 차원: 제 9구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260120",
+      "stageOrder": 12,
+      "stageName": "활발한 차원: 제 12구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260150",
+      "stageOrder": 15,
+      "stageName": "활발한 차원: 제 15구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260180",
+      "stageOrder": 18,
+      "stageName": "활발한 차원: 제 18구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260210",
+      "stageOrder": 21,
+      "stageName": "활발한 차원: 제 21구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260240",
+      "stageOrder": 24,
+      "stageName": "활발한 차원: 제 24구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260270",
+      "stageOrder": 27,
+      "stageName": "활발한 차원: 제 27구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "63",
+      "configurationLabel": "活泼次元",
+      "configurationOrder": 63,
+      "soloRaidInfoUid": 63,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 826,
+      "stageUid": "8260300",
+      "stageOrder": 30,
+      "stageName": "활발한 차원: 제 30구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    }
+  ]
+}
