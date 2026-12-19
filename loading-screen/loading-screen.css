@@ -8,7 +8,7 @@
   overflow: hidden;
   padding: 18px;
   background-color: #879d72;
-  background-image: url("/loading-screen/backgrounds/Fairy_Guestroom2_night.webp?v=4");
+  background-image: var(--codex-loading-background, url("/loading-screen/backgrounds/Fairy_Guestroom2_night.webp?v=5"));
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

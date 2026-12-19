@@ -1,0 +1,5471 @@
+{
+  "schemaVersion": 8,
+  "server": "kr",
+  "dataDate": "2026-12-18",
+  "routeKey": "kr:dimensional-clash-1:71501",
+  "mode": "次元大冲突1.0",
+  "modeCode": 8,
+  "modeKey": "dimensional-clash-1",
+  "identity": {
+    "uid": "71501",
+    "name": "크레용사용 - 광기",
+    "displayName": null,
+    "displayNameKind": null,
+    "role": "boss",
+    "context": "Boss索引对象",
+    "spine": "CrayonKnightMad",
+    "personalityCode": 2,
+    "personality": "광기",
+    "attackTypeCode": 2,
+    "attackType": "魔法",
+    "iconKey": "Icon_CrayonKnightMad",
+    "spineSkinName": null,
+    "spineDefaultAnimation": null,
+    "spineActionSuffix": null,
+    "officialTable": "MonsterInfo",
+    "lifecycle": null,
+    "runtimeReferences": {},
+    "iconUrl": "/boss-wiki/kr/2026-08-27/mature/icons/dimensional-clash-1/71501.png",
+    "iconSourceType": "MonsterInfo.Icon官方PNG"
+  },
+  "runtimeMonsterUids": [
+    "71501"
+  ],
+  "bossName": "크레용사용 - 광기",
+  "familyKey": "crayon-knight",
+  "familyOrder": 801003,
+  "variantOrder": 4,
+  "firstFormalAppearance": {
+    "worldInfoUid": 802,
+    "stageOrder": 3,
+    "stageUid": "8020030"
+  },
+  "stageRecords": [
+    {
+      "stageUid": "8020030",
+      "name": "광기의 차원: 제 3구역",
+      "worldInfoUid": 802,
+      "stageOrder": 3,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 100,
+          "attributes": {
+            "hp": 1331431,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 1742,
+            "magicAttack": 1742,
+            "physicalDefense": 2355,
+            "magicDefense": 2355,
+            "criticalRate": 1435,
+            "criticalMultiplier": 1435,
+            "criticalResist": 1742,
+            "criticalMultiplierResist": 1742,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020060",
+      "name": "광기의 차원: 제 6구역",
+      "worldInfoUid": 802,
+      "stageOrder": 6,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 400,
+          "attributes": {
+            "hp": 5624111,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 6842,
+            "magicAttack": 6842,
+            "physicalDefense": 9255,
+            "magicDefense": 9255,
+            "criticalRate": 5635,
+            "criticalMultiplier": 5635,
+            "criticalResist": 6842,
+            "criticalMultiplierResist": 6842,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020090",
+      "name": "광기의 차원: 제 9구역",
+      "worldInfoUid": 802,
+      "stageOrder": 9,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 625,
+          "attributes": {
+            "hp": 10196195,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 10667,
+            "magicAttack": 10667,
+            "physicalDefense": 14430,
+            "magicDefense": 14430,
+            "criticalRate": 8785,
+            "criticalMultiplier": 8785,
+            "criticalResist": 10667,
+            "criticalMultiplierResist": 10667,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020120",
+      "name": "광기의 차원: 제 12구역",
+      "worldInfoUid": 802,
+      "stageOrder": 12,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 1410,
+          "attributes": {
+            "hp": 22953426,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 24012,
+            "magicAttack": 24012,
+            "physicalDefense": 32485,
+            "magicDefense": 32485,
+            "criticalRate": 19775,
+            "criticalMultiplier": 19775,
+            "criticalResist": 24012,
+            "criticalMultiplierResist": 24012,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020150",
+      "name": "광기의 차원: 제 15구역",
+      "worldInfoUid": 802,
+      "stageOrder": 15,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 3500,
+          "attributes": {
+            "hp": 159371908,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 104198.5,
+            "magicAttack": 104198.5,
+            "physicalDefense": 80555,
+            "magicDefense": 80555,
+            "criticalRate": 49035,
+            "criticalMultiplier": 49035,
+            "criticalResist": 59542,
+            "criticalMultiplierResist": 59542,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020180",
+      "name": "광기의 차원: 제 18구역",
+      "worldInfoUid": 802,
+      "stageOrder": 18,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 5150,
+          "attributes": {
+            "hp": 301439164,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 262776,
+            "magicAttack": 262776,
+            "physicalDefense": 118505,
+            "magicDefense": 118505,
+            "criticalRate": 72135,
+            "criticalMultiplier": 72135,
+            "criticalResist": 87592,
+            "criticalMultiplierResist": 87592,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020210",
+      "name": "광기의 차원: 제 21구역",
+      "worldInfoUid": 802,
+      "stageOrder": 21,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 7500,
+          "attributes": {
+            "hp": 829080064,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 765252,
+            "magicAttack": 765252,
+            "physicalDefense": 172555,
+            "magicDefense": 172555,
+            "criticalRate": 105035,
+            "criticalMultiplier": 105035,
+            "criticalResist": 127542,
+            "criticalMultiplierResist": 127542,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020240",
+      "name": "광기의 차원: 제 24구역",
+      "worldInfoUid": 802,
+      "stageOrder": 24,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 12000,
+          "attributes": {
+            "hp": 11391163163,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 9998058,
+            "magicAttack": 9998058,
+            "physicalDefense": 276055,
+            "magicDefense": 276055,
+            "criticalRate": 168035,
+            "criticalMultiplier": 168035,
+            "criticalResist": 204042,
+            "criticalMultiplierResist": 204042,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020270",
+      "name": "광기의 차원: 제 27구역",
+      "worldInfoUid": 802,
+      "stageOrder": 27,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 24000,
+          "attributes": {
+            "hp": 215878274283,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 55493712,
+            "magicAttack": 55493712,
+            "physicalDefense": 552055,
+            "magicDefense": 552055,
+            "criticalRate": 336035,
+            "criticalMultiplier": 336035,
+            "criticalResist": 408042,
+            "criticalMultiplierResist": 408042,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8020300",
+      "name": "광기의 차원: 제 30구역",
+      "worldInfoUid": 802,
+      "stageOrder": 30,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 48000,
+          "attributes": {
+            "hp": 811927209631,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 55493794.627808,
+            "magicAttack": 55493794.627808,
+            "physicalDefense": 1104055,
+            "magicDefense": 1104055,
+            "criticalRate": 737894.463327,
+            "criticalMultiplier": 1305696.762789,
+            "criticalResist": 816042,
+            "criticalMultiplierResist": 816042,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    }
+  ],
+  "stageRosters": [
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020030",
+      "stage": "광기의 차원: 제 3구역",
+      "worldInfoUid": 802,
+      "stageOrder": 3,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020060",
+      "stage": "광기의 차원: 제 6구역",
+      "worldInfoUid": 802,
+      "stageOrder": 6,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020090",
+      "stage": "광기의 차원: 제 9구역",
+      "worldInfoUid": 802,
+      "stageOrder": 9,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020120",
+      "stage": "광기의 차원: 제 12구역",
+      "worldInfoUid": 802,
+      "stageOrder": 12,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020150",
+      "stage": "광기의 차원: 제 15구역",
+      "worldInfoUid": 802,
+      "stageOrder": 15,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020180",
+      "stage": "광기의 차원: 제 18구역",
+      "worldInfoUid": 802,
+      "stageOrder": 18,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020210",
+      "stage": "광기의 차원: 제 21구역",
+      "worldInfoUid": 802,
+      "stageOrder": 21,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020240",
+      "stage": "광기의 차원: 제 24구역",
+      "worldInfoUid": 802,
+      "stageOrder": 24,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020270",
+      "stage": "광기의 차원: 제 27구역",
+      "worldInfoUid": 802,
+      "stageOrder": 27,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020300",
+      "stage": "광기의 차원: 제 30구역",
+      "worldInfoUid": 802,
+      "stageOrder": 30,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "71501",
+              "name": "크레용사용 - 광기",
+              "spine": "CrayonKnightMad",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "encounterGuide": {
+    "status": "部分机制待确认",
+    "battleTimeLimitSeconds": [
+      180
+    ],
+    "battleTimeline": [
+      {
+        "atSeconds": null,
+        "condition": "每次进入形态后，最早20秒使用。之后重复，间隔至少20秒，技能本身冷却10秒；变身后重新计时。",
+        "repeatIntervalSeconds": null,
+        "phase": "第一/第二形态",
+        "event": "周期强化与恢复",
+        "category": "status-effect",
+        "targetType": "mechanism",
+        "targetId": "71501-periodic-state",
+        "timeOrigin": "current-phase-registration",
+        "earliestAvailabilitySeconds": 20
+      },
+      {
+        "atSeconds": null,
+        "condition": "受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+        "repeatIntervalSeconds": null,
+        "phase": "第一/第二形态",
+        "event": "供应兵",
+        "category": "summon",
+        "targetType": "mechanism",
+        "targetId": "71501-summons",
+        "timeOrigin": "supply-state-registration",
+        "earliestAvailabilitySeconds": 30
+      },
+      {
+        "atSeconds": 30,
+        "condition": "进入形态满30秒后可首次使用；之后仍需满足30秒计时和25秒技能冷却，正在出其他招时会延后。",
+        "repeatIntervalSeconds": null,
+        "phase": "第一/第二形态",
+        "event": "受击挑战",
+        "category": "boss-mechanic",
+        "targetType": "mechanism",
+        "targetId": "71501-damage-challenge",
+        "timeOrigin": "current-phase-registration",
+        "earliestAvailabilitySeconds": null
+      },
+      {
+        "atSeconds": null,
+        "condition": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+        "repeatIntervalSeconds": null,
+        "phase": "第一形态",
+        "event": "战斗兵：第一形态",
+        "category": "summon",
+        "targetType": "mechanism",
+        "targetId": "71501-summons",
+        "timeOrigin": "form-registration",
+        "earliestAvailabilitySeconds": 45
+      },
+      {
+        "atSeconds": null,
+        "condition": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+        "repeatIntervalSeconds": null,
+        "phase": "第二形态",
+        "event": "战斗兵：第二形态",
+        "category": "summon",
+        "targetType": "mechanism",
+        "targetId": "71501-summons",
+        "timeOrigin": "form-registration",
+        "earliestAvailabilitySeconds": 25
+      },
+      {
+        "atSeconds": null,
+        "condition": "生命降至40%时触发；登场至少20秒后才可触发",
+        "repeatIntervalSeconds": null,
+        "phase": "第一形态→第二形态",
+        "event": "变身特动",
+        "category": "hp-trigger",
+        "targetType": "attack",
+        "targetId": "hp-trigger-transform-7150115",
+        "timeOrigin": "unit-registration",
+        "earliestAvailabilitySeconds": 20
+      },
+      {
+        "condition": "SP达到200后释放；两种形态使用各自倍率",
+        "phase": "第一/第二形态",
+        "event": "SP技能",
+        "category": "sp",
+        "targetType": "attack",
+        "targetId": "sp-71501",
+        "repeatIntervalSeconds": null,
+        "timeOrigin": null,
+        "earliestAvailabilitySeconds": null
+      }
+    ],
+    "phases": [
+      {
+        "id": "p1",
+        "name": "第一形态",
+        "activationCondition": "开战至生命降至40%时触发前",
+        "attackIds": [
+          "normal-71501",
+          "enhanced-71501",
+          "sp-71501"
+        ],
+        "evidenceStatus": "已核对"
+      },
+      {
+        "id": "transform",
+        "name": "变身",
+        "activationCondition": "生命降至40%时触发；登场至少20秒后才可触发",
+        "attackIds": [
+          "hp-trigger-transform-7150115"
+        ],
+        "evidenceStatus": "已核对"
+      },
+      {
+        "id": "p2",
+        "name": "第二形态",
+        "activationCondition": "变身动作结束后切换",
+        "attackIds": [
+          "normal-71501",
+          "enhanced-71501",
+          "sp-71501"
+        ],
+        "evidenceStatus": "已核对"
+      }
+    ],
+    "attacks": [
+      {
+        "id": "normal-71501",
+        "category": "normal",
+        "title": "普通攻击",
+        "phase": "第一/第二形态",
+        "trigger": {
+          "type": "攻击循环",
+          "summary": "按当前形态的普通攻击循环使用"
+        },
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "无",
+              "summary": "按当前形态的普通攻击循环使用",
+              "firstTriggerTimeSeconds": null,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "每次80% · 1次 · 总计80%",
+              "perHit": [
+                {
+                  "min": 80,
+                  "max": 80,
+                  "count": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 80,
+                "max": 80
+              },
+              "scope": "complete-cast",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "normal-p1-1",
+                "label": "第一形态 · 无盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.9,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "normal-p1-2",
+                "label": "第一形态 · 有盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.9,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_On_P1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "无",
+              "summary": "按当前形态的普通攻击循环使用",
+              "firstTriggerTimeSeconds": null,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "每次80% · 1次 · 总计80%",
+              "perHit": [
+                {
+                  "min": 80,
+                  "max": 80,
+                  "count": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 80,
+                "max": 80
+              },
+              "scope": "complete-cast",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "normal-p2-1",
+                "label": "第二形态 · 无盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.9,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_Off_P2"
+                  ]
+                }
+              },
+              {
+                "id": "normal-p2-2",
+                "label": "第二形态 · 有盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.9,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack1_On_P2"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "normal-p1-1",
+            "label": "第一形态 · 无盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.9,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack1_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "normal-p1-2",
+            "label": "第一形态 · 有盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.9,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack1_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "normal-p2-1",
+            "label": "第二形态 · 无盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.9,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack1_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "normal-p2-2",
+            "label": "第二形态 · 有盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.9,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack1_On_P2"
+              ]
+            }
+          }
+        ],
+        "variants": [],
+        "damageSummary": {
+          "display": "第一形态 每次80% · 1次 · 总计80%；第二形态 每次80% · 1次 · 总计80%",
+          "perHit": [],
+          "hitCount": null,
+          "confirmedTotalMultiplier": null,
+          "scope": "phase-comparison",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 0
+      },
+      {
+        "id": "enhanced-71501",
+        "category": "enhanced",
+        "title": "强化攻击",
+        "phase": "第一/第二形态",
+        "trigger": {
+          "type": "分形态普通攻击条件",
+          "summary": "第一形态：每4次普通攻击后强化下一击。第二形态：不按此循环触发，只有额外效果要求时才选用，具体来源尚不明确。",
+          "stackThreshold": null
+        },
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "普通攻击计数",
+              "summary": "每4次普通攻击后，下一次改为强化攻击。",
+              "firstTriggerTimeSeconds": null,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "normalAttackCount": 4
+            },
+            "damageSummary": {
+              "display": "每次160% · 1次 · 总计160%",
+              "perHit": [
+                {
+                  "min": 160,
+                  "max": 160,
+                  "count": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 160,
+                "max": 160
+              },
+              "scope": "complete-cast",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "enhanced-p1-1",
+                "label": "第一形态 · 无盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.8,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack2_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "enhanced-p1-2",
+                "label": "第一形态 · 有盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.8,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack2_On_P1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "额外效果触发",
+              "summary": "第二形态的强化攻击不由4次普攻触发；需要额外效果触发，具体条件尚不明确。",
+              "firstTriggerTimeSeconds": null,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "normalAttackCount": null
+            },
+            "damageSummary": {
+              "display": "每次160% · 1次 · 总计160%",
+              "perHit": [
+                {
+                  "min": 160,
+                  "max": 160,
+                  "count": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 160,
+                "max": 160
+              },
+              "scope": "complete-cast",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "enhanced-p2-1",
+                "label": "第二形态 · 无盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.8,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack2_Off_P2"
+                  ]
+                }
+              },
+              {
+                "id": "enhanced-p2-2",
+                "label": "第二形态 · 有盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.8,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Attack2_On_P2"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "enhanced-p1-1",
+            "label": "第一形态 · 无盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.8,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack2_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "enhanced-p1-2",
+            "label": "第一形态 · 有盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.8,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack2_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "enhanced-p2-1",
+            "label": "第二形态 · 无盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.8,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack2_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "enhanced-p2-2",
+            "label": "第二形态 · 有盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.8,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Attack2_On_P2"
+              ]
+            }
+          }
+        ],
+        "variants": [],
+        "damageSummary": {
+          "display": "第一形态 每次160% · 1次 · 总计160%；第二形态 每次160% · 1次 · 总计160%",
+          "perHit": [],
+          "hitCount": null,
+          "confirmedTotalMultiplier": null,
+          "scope": "phase-comparison",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 10
+      },
+      {
+        "id": "sp-71501",
+        "category": "sp",
+        "title": "SP技能",
+        "phase": "第一/第二形态",
+        "trigger": {
+          "type": "SP",
+          "summary": "SP达到200后释放；两种形态使用各自倍率"
+        },
+        "phaseComparisons": [
+          {
+            "id": "p1",
+            "label": "第一形态",
+            "trigger": {
+              "type": "SP",
+              "summary": "SP达到200后释放；两种形态使用各自倍率",
+              "firstTriggerTimeSeconds": null,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [
+                200
+              ],
+              "spRecoveryValues": [
+                8
+              ],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "每次500% · 1次 · 总计500%",
+              "perHit": [
+                {
+                  "min": 500,
+                  "max": 500,
+                  "count": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 500,
+                "max": 500
+              },
+              "scope": "complete-cast",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "sp-p1-1",
+                "label": "第一形态 · 无盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 3.066667,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill1_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "sp-p1-2",
+                "label": "第一形态 · 有盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 3.066667,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill1_On_P1"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "id": "p2",
+            "label": "第二形态",
+            "trigger": {
+              "type": "SP",
+              "summary": "SP达到200后释放；两种形态使用各自倍率",
+              "firstTriggerTimeSeconds": null,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [
+                200
+              ],
+              "spRecoveryValues": [
+                8
+              ],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {}
+            },
+            "damageSummary": {
+              "display": "每次750% · 1次 · 总计750%",
+              "perHit": [
+                {
+                  "min": 750,
+                  "max": 750,
+                  "count": 1
+                }
+              ],
+              "hitCount": 1,
+              "confirmedTotalMultiplier": {
+                "min": 750,
+                "max": 750
+              },
+              "scope": "complete-cast",
+              "branchRule": null
+            },
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "sp-p2-1",
+                "label": "第二形态 · 无盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 3.066667,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill1_Off_P2"
+                  ]
+                }
+              },
+              {
+                "id": "sp-p2-2",
+                "label": "第二形态 · 有盾",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 3.066667,
+                    "type": "damage",
+                    "label": "造成伤害"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill1_On_P2"
+                  ]
+                }
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "sp-p1-1",
+            "label": "第一形态 · 无盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 3.066667,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill1_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "sp-p1-2",
+            "label": "第一形态 · 有盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 3.066667,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill1_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "sp-p2-1",
+            "label": "第二形态 · 无盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 3.066667,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill1_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "sp-p2-2",
+            "label": "第二形态 · 有盾",
+            "eventMarkers": [
+              {
+                "timeSeconds": 3.066667,
+                "type": "damage",
+                "label": "造成伤害"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill1_On_P2"
+              ]
+            }
+          }
+        ],
+        "variants": [],
+        "damageSummary": {
+          "display": "第一形态 每次500% · 1次 · 总计500%；第二形态 每次750% · 1次 · 总计750%",
+          "perHit": [],
+          "hitCount": null,
+          "confirmedTotalMultiplier": null,
+          "scope": "phase-comparison",
+          "branchRule": null
+        },
+        "effects": [],
+        "confirmedTotalMultiplier": null,
+        "hitCount": null,
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 20
+      },
+      {
+        "id": "hp-trigger-transform-7150115",
+        "category": "hp-trigger",
+        "title": "变身特动",
+        "phase": "第一形态→第二形态",
+        "trigger": {
+          "type": "生命值",
+          "summary": "生命降至40%时触发；登场至少20秒后才可触发",
+          "firstTriggerTimeSeconds": null,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": 40,
+          "hpThresholdPercent": 40,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "earliestAvailabilitySeconds": 20,
+          "timeOrigin": "unit-registration"
+        },
+        "variants": [],
+        "phaseComparisons": [],
+        "previewOptions": [
+          {
+            "id": "transform-71501-1",
+            "label": "无盾变身",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0,
+                "type": "immunity",
+                "label": "获得变身保护"
+              },
+              {
+                "timeSeconds": 1.833333,
+                "type": "buff",
+                "label": "获得第二形态强化"
+              },
+              {
+                "timeSeconds": 4.533334,
+                "type": "immunity-end",
+                "label": "解除变身保护"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill4_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "transform-71501-2",
+            "label": "有盾变身",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0,
+                "type": "immunity",
+                "label": "获得变身保护"
+              },
+              {
+                "timeSeconds": 1.833333,
+                "type": "buff",
+                "label": "获得第二形态强化"
+              },
+              {
+                "timeSeconds": 4.533334,
+                "type": "immunity-end",
+                "label": "解除变身保护"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill4_On_P1"
+              ]
+            }
+          }
+        ],
+        "damageSummary": {
+          "display": "不造成直接伤害",
+          "perHit": [],
+          "hitCount": 0,
+          "confirmedTotalMultiplier": {
+            "min": 0,
+            "max": 0
+          },
+          "scope": "no-direct-damage",
+          "branchRule": null
+        },
+        "effects": [
+          {
+            "type": "免疫",
+            "name": "变身保护",
+            "description": "变身期间免疫伤害、减益、虚弱和负面效果。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": 4.533334,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "effectKind": "status",
+            "statusKey": "kr:174",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "hp-trigger-transform-7150115",
+            "skillType": "attack",
+            "statusUid": "174",
+            "statusNameKey": null
+          },
+          {
+            "type": "强化",
+            "name": "攻击速度提升",
+            "description": "攻击速度提升50%",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": 999,
+            "value": 50,
+            "valueUnit": "percent",
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusUid": "166",
+            "statusKey": "kr:166",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "hp-trigger-transform-7150115",
+            "skillType": "attack"
+          },
+          {
+            "type": "强化",
+            "name": "造成伤害提升",
+            "description": "造成伤害提升25%",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": 999,
+            "value": 25,
+            "valueUnit": "percent",
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusUid": "153",
+            "statusKey": "kr:153",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "hp-trigger-transform-7150115",
+            "skillType": "attack"
+          },
+          {
+            "type": "受到伤害增加",
+            "name": "受到伤害增加",
+            "description": "变身后，受到的物理、魔法伤害增加50%，与其他增减伤合并计算。",
+            "target": "Boss自身",
+            "probabilityPercent": 100,
+            "durationSeconds": 999,
+            "value": 50,
+            "valueUnit": "damage-received-modifier-percent",
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusUid": "152",
+            "statusKey": "kr:152",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "hp-trigger-transform-7150115",
+            "skillType": "attack"
+          }
+        ],
+        "actionTimeline": [
+          {
+            "atSeconds": 0,
+            "summary": "开始变身并获得变身保护。"
+          },
+          {
+            "atSeconds": 1.833333,
+            "summary": "攻击速度+50%、造成伤害+25%，同时受到伤害增加50%。"
+          },
+          {
+            "atSeconds": 4.533334,
+            "summary": "解除变身过程中的保护；第二形态强化继续保留。"
+          },
+          {
+            "atSeconds": null,
+            "timing": "动作结束",
+            "summary": "进入第二形态，SP技能的伤害从500%提高到750%。"
+          }
+        ],
+        "playerResult": "登场至少20秒且生命降至40%后开始变身；变身动作结束后进入第二形态。",
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "sortOrder": 30,
+        "playerResponse": "变身演出期间先保留爆发技能，等Boss恢复可受伤后再集中输出。第二形态攻速和伤害更高，提前补好队伍血量。"
+      }
+    ],
+    "mechanisms": [
+      {
+        "id": "71501-damage-challenge",
+        "category": "boss-mechanic",
+        "title": "受击挑战",
+        "triggers": [
+          {
+            "type": "计时",
+            "summary": "进入形态满30秒后可首次使用；之后仍需满足30秒计时和25秒技能冷却，正在出其他招时会延后。",
+            "firstTriggerTimeSeconds": 30,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": 25,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "phase": "第一/第二形态",
+            "timeOrigin": "current-phase-registration"
+          },
+          {
+            "type": "无",
+            "summary": "由所属攻击循环或机制调用",
+            "firstTriggerTimeSeconds": null,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": null,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {}
+          }
+        ],
+        "guideTriggerSummary": "两种形态分别计时；首次出招时间与挑战要求见下方。",
+        "summary": "挑战期间Boss获得减伤保护；达标或超时都会结束本次保护。",
+        "playerResponse": "使用多段攻击或提高攻速，尽快达到命中次数；成功后趁易伤集中输出。",
+        "caution": "趁挑战成功后的易伤交爆发。Boss之后会用自身动作清除挑战易伤，具体时机尚未确定。",
+        "actionSequence": [
+          {
+            "order": 1,
+            "action": "累计或检查层数；施加增益状态",
+            "spineAnimation": "Skill2_1_On_P1",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0.8
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shield_1"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "触发死亡或击杀机制",
+            "spineAnimation": "Skill2_1_On_P1",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.266667
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shield_1"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "触发死亡或击杀机制；施加状态",
+            "spineAnimation": "Skill2_4_Off_P1",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0.066667
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shieldend_1"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "移除状态；触发死亡或击杀机制",
+            "spineAnimation": null,
+            "relation": "触发时机待确认",
+            "spineEventCount": 0,
+            "effectTriggerCount": 0,
+            "eventTimes": [],
+            "spineEffects": [],
+            "evidenceStatus": "部分待确认"
+          },
+          {
+            "order": 1,
+            "action": "执行特殊机制；移除状态",
+            "spineAnimation": "Skill5_Off_P1",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0.3
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield2"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shieldlight_1"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "累计或检查层数；施加增益状态",
+            "spineAnimation": "Skill2_1_On_P2",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0.8
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shield_2"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "触发死亡或击杀机制",
+            "spineAnimation": "Skill2_1_On_P2",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.266667
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shield_2"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "触发死亡或击杀机制；施加状态",
+            "spineAnimation": "Skill2_4_Off_P2",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0.066667
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_CrayonKnight_Shieldend_1"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "移除状态；触发死亡或击杀机制",
+            "spineAnimation": "Skill2_3_On_P1",
+            "relation": "执行关系待确认",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "移除状态；触发死亡或击杀机制",
+            "spineAnimation": "Skill2_3_On_P2",
+            "relation": "执行关系待确认",
+            "spineEventCount": 1,
+            "effectTriggerCount": 2,
+            "eventTimes": [
+              0
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Shield"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "移除状态",
+            "spineAnimation": "Skill5_Off_P2",
+            "relation": "单一已匹配Spine动作",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              0.3
+            ],
+            "spineEffects": [
+              {
+                "kind": "自身骨骼",
+                "resource": "Point_Middle"
+              },
+              {
+                "kind": "技能特效",
+                "resource": "FX_Empty"
+              },
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "damageVariants": [],
+        "effects": [
+          {
+            "type": "保护",
+            "phase": "第一形态",
+            "name": "受击挑战保护",
+            "target": "Boss自身",
+            "durationSeconds": 10,
+            "description": "受击挑战期间，物理、魔法承伤加成各−100%，与其他增减伤一起计算。命中达标或超时后解除，最长10秒。",
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusUid": "22",
+            "statusNameKey": "StateName_DamageReceiveDownPercent",
+            "statusKey": "kr:22",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_26.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "71501-damage-challenge",
+            "skillType": "mechanism",
+            "value": -100,
+            "valueUnit": "damage-received-modifier-percent",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -100,
+              "magicPercent": -100,
+              "standaloneFinalDamageMultiplier": false
+            }
+          },
+          {
+            "type": "保护",
+            "phase": "第二形态",
+            "name": "受击挑战保护",
+            "target": "Boss自身",
+            "durationSeconds": 10,
+            "description": "受击挑战期间，物理、魔法承伤加成各−100%，与其他增减伤一起计算。命中达标或超时后解除，最长10秒。",
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusUid": "22",
+            "statusNameKey": "StateName_DamageReceiveDownPercent",
+            "statusKey": "kr:22",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_26.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "71501-damage-challenge",
+            "skillType": "mechanism",
+            "value": -100,
+            "valueUnit": "damage-received-modifier-percent",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -100,
+              "magicPercent": -100,
+              "standaloneFinalDamageMultiplier": false
+            }
+          },
+          {
+            "type": "受到伤害变化",
+            "name": "受到伤害提高",
+            "description": "挑战成功后，Boss的物理、魔法承伤加成各+125%，与其他增减伤一起计算。效果持续期间可再次施加；Boss的解除动作会清除这招施加的易伤。",
+            "target": "Boss自身",
+            "value": 125,
+            "valueUnit": "damage-received-modifier-percent",
+            "durationSeconds": null,
+            "stacking": "易伤未结束时可以继续叠加，每次单独计时；Boss也会通过自身动作清除易伤。",
+            "parameterPending": true,
+            "evidenceStatus": "部分待确认",
+            "runtimeReferences": {},
+            "conditionalReceiveModifier": {
+              "physicalPercent": 125,
+              "magicPercent": 125,
+              "perActiveStatus": true,
+              "standaloneFinalDamageMultiplier": false
+            },
+            "removalSummary": "Boss会用自身的解除动作清除挑战易伤；普通驱散仍无法清除。",
+            "effectKind": "status",
+            "statusUid": "235",
+            "statusKey": "kr:235",
+            "iconUrl": null,
+            "iconState": "no-independent-icon",
+            "nature": "debuff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "71501-damage-challenge",
+            "skillType": "mechanism"
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "challengeChecks": [
+          {
+            "phase": "第一形态",
+            "firstTriggerTimeSeconds": 30,
+            "repeatIntervalSeconds": null,
+            "hitCount": 30,
+            "windowSeconds": 10,
+            "condition": "10秒内承受30次有效命中",
+            "runtimeReferences": {},
+            "cooldownSeconds": 25,
+            "timeOrigin": "initial-registration",
+            "successResult": "挑战成功：结束Boss本次挑战减伤保护，请求播放成功动作；成功动作中的易伤使每份物理、魔法受伤修正提高125%。",
+            "failureResult": "挑战失败：结束Boss本次挑战减伤保护，转入失败动作，不获得挑战成功的易伤。"
+          },
+          {
+            "phase": "第二形态",
+            "firstTriggerTimeSeconds": 30,
+            "repeatIntervalSeconds": null,
+            "hitCount": 30,
+            "windowSeconds": 10,
+            "condition": "10秒内承受30次有效命中",
+            "runtimeReferences": {},
+            "cooldownSeconds": 25,
+            "timeOrigin": "phase-registration",
+            "successResult": "挑战成功：结束Boss本次挑战减伤保护，请求播放成功动作；成功动作中的易伤使每份物理、魔法受伤修正提高125%。",
+            "failureResult": "挑战失败：结束Boss本次挑战减伤保护，转入失败动作，不获得挑战成功的易伤。"
+          }
+        ],
+        "protectionEffects": [
+          {
+            "phase": "第一形态",
+            "name": "受击挑战保护",
+            "target": "Boss自身",
+            "durationSeconds": 10,
+            "description": "受击挑战期间，物理、魔法承伤加成各−100%，与其他增减伤一起计算。命中达标或超时后解除，最长10秒。",
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "value": -100,
+            "valueUnit": "damage-received-modifier-percent",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -100,
+              "magicPercent": -100,
+              "standaloneFinalDamageMultiplier": false
+            }
+          },
+          {
+            "phase": "第二形态",
+            "name": "受击挑战保护",
+            "target": "Boss自身",
+            "durationSeconds": 10,
+            "description": "受击挑战期间，物理、魔法承伤加成各−100%，与其他增减伤一起计算。命中达标或超时后解除，最长10秒。",
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "value": -100,
+            "valueUnit": "damage-received-modifier-percent",
+            "conditionalReceiveModifier": {
+              "physicalPercent": -100,
+              "magicPercent": -100,
+              "standaloneFinalDamageMultiplier": false
+            }
+          }
+        ],
+        "triggerNotes": [
+          {
+            "label": "第一形态",
+            "summary": "进入形态30秒后首次可用；每次挑战要求10秒内命中30次。"
+          },
+          {
+            "label": "第二形态",
+            "summary": "进入形态30秒后首次可用；每次挑战要求10秒内命中30次。"
+          },
+          {
+            "label": "再次发动",
+            "summary": "两种形态都会重复使用：需满足30秒计时和25秒技能冷却，实际出招可能延后。"
+          }
+        ],
+        "outcomes": [
+          {
+            "id": "success",
+            "label": "挑战成功",
+            "condition": "规定时间内打够次数，Boss的本次减伤结束，并进入易伤。",
+            "effects": [
+              {
+                "type": "受到伤害变化",
+                "name": "受到伤害提高",
+                "description": "挑战成功后，Boss的物理、魔法承伤加成各+125%，与其他增减伤一起计算。效果持续期间可再次施加；Boss的解除动作会清除这招施加的易伤。",
+                "target": "Boss自身",
+                "value": 125,
+                "valueUnit": "damage-received-modifier-percent",
+                "durationSeconds": null,
+                "stacking": "易伤未结束时可以继续叠加，每次单独计时；Boss也会通过自身动作清除易伤。",
+                "parameterPending": true,
+                "evidenceStatus": "部分待确认",
+                "runtimeReferences": {},
+                "conditionalReceiveModifier": {
+                  "physicalPercent": 125,
+                  "magicPercent": 125,
+                  "perActiveStatus": true,
+                  "standaloneFinalDamageMultiplier": false
+                },
+                "removalSummary": "Boss会用自身的解除动作清除挑战易伤；普通驱散仍无法清除。",
+                "effectKind": "status",
+                "statusUid": "235",
+                "statusKey": "kr:235",
+                "iconUrl": null,
+                "iconState": "no-independent-icon",
+                "nature": "debuff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "skillId": "71501-damage-challenge",
+                "skillType": "mechanism"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "71501-damage-challenge-Skill2_4-0",
+                "label": "第一形态 · 挑战成功",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.066667,
+                    "type": "effect",
+                    "label": "挑战成功"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill2_4_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-damage-challenge-Skill2_4-1",
+                "label": "第二形态 · 挑战成功",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0.066667,
+                    "type": "effect",
+                    "label": "挑战成功"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill2_4_Off_P2"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "failure",
+            "label": "挑战超时",
+            "condition": "挑战超时只会结束本次减伤，不新增易伤。已有易伤由Boss的专门动作清除，不能据此判断会在超时那一刻消失。",
+            "effects": [],
+            "previewOptions": [
+              {
+                "id": "71501-damage-challenge-Skill2_3-0",
+                "label": "第一形态 · 挑战超时",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0,
+                    "type": "effect",
+                    "label": "挑战超时"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill2_3_On_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-damage-challenge-Skill2_3-1",
+                "label": "第二形态 · 挑战超时",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 0,
+                    "type": "effect",
+                    "label": "挑战超时"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill2_3_On_P2"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "71501-damage-challenge-Skill2_1-0",
+            "label": "第一形态 · 开启挑战",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.8,
+                "type": "effect",
+                "label": "开启挑战"
+              },
+              {
+                "timeSeconds": 1.266667,
+                "type": "effect",
+                "label": "开启挑战"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_1_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-damage-challenge-Skill2_1-1",
+            "label": "第二形态 · 开启挑战",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.8,
+                "type": "effect",
+                "label": "开启挑战"
+              },
+              {
+                "timeSeconds": 1.266667,
+                "type": "effect",
+                "label": "开启挑战"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_1_On_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-damage-challenge-Skill2_4-0",
+            "label": "第一形态 · 挑战成功",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.066667,
+                "type": "effect",
+                "label": "挑战成功"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_4_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-damage-challenge-Skill2_4-1",
+            "label": "第二形态 · 挑战成功",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0.066667,
+                "type": "effect",
+                "label": "挑战成功"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_4_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-damage-challenge-Skill2_3-0",
+            "label": "第一形态 · 挑战超时",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0,
+                "type": "effect",
+                "label": "挑战超时"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_3_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-damage-challenge-Skill2_3-1",
+            "label": "第二形态 · 挑战超时",
+            "eventMarkers": [
+              {
+                "timeSeconds": 0,
+                "type": "effect",
+                "label": "挑战超时"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill2_3_On_P2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "71501-periodic-state",
+        "category": "status-effect",
+        "title": "周期强化与恢复",
+        "triggers": [
+          {
+            "type": "计时",
+            "summary": "每次进入形态后，最早20秒使用。之后重复，间隔至少20秒，技能本身冷却10秒；变身后重新计时。",
+            "firstTriggerTimeSeconds": 20,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": 10,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "phase": "第一/第二形态",
+            "timeOrigin": "current-phase-registration",
+            "timerCycleSeconds": 20,
+            "repeatMode": "preparation-loop"
+          }
+        ],
+        "guideTriggerSummary": "每次进入形态后，最早20秒使用。之后重复，间隔至少20秒，技能本身冷却10秒；变身后重新计时。",
+        "summary": "Boss随机获得下列一项强化或恢复效果。",
+        "playerResponse": null,
+        "caution": "每次只选一种效果。有盾、无盾的演出不同，效果次数相同。",
+        "actionSequence": [
+          {
+            "order": null,
+            "action": "没有可确认的执行动作或效果",
+            "spineAnimation": null,
+            "relation": "触发时机待确认",
+            "spineEventCount": 0,
+            "effectTriggerCount": 0,
+            "eventTimes": [],
+            "spineEffects": [],
+            "evidenceStatus": "部分待确认"
+          },
+          {
+            "order": null,
+            "action": "伤害强化",
+            "spineAnimation": "Skill3_1_Off_P1",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "伤害强化",
+            "spineAnimation": "Skill3_1_On_P1",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "攻速强化",
+            "spineAnimation": "Skill3_2_Off_P1",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "攻速强化",
+            "spineAnimation": "Skill3_2_On_P1",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "攻速强化",
+            "spineAnimation": "Skill3_2_On_P2",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "恢复生命",
+            "spineAnimation": "Skill3_3_Off_P1",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "恢复生命",
+            "spineAnimation": "Skill3_3_On_P1",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "伤害强化",
+            "spineAnimation": "Skill3_1_Off_P2",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "伤害强化",
+            "spineAnimation": "Skill3_1_On_P2",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": 1,
+            "action": "攻速强化",
+            "spineAnimation": "Skill3_2_Off_P2",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "恢复生命",
+            "spineAnimation": "Skill3_3_Off_P2",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          },
+          {
+            "order": null,
+            "action": "恢复生命",
+            "spineAnimation": "Skill3_3_On_P2",
+            "relation": "每次抽到这一项才播放；不是多个动作连续施放",
+            "spineEventCount": 1,
+            "effectTriggerCount": 1,
+            "eventTimes": [
+              1.5
+            ],
+            "spineEffects": [
+              {
+                "kind": "命中特效挂点",
+                "resource": "Point_Middle"
+              }
+            ],
+            "evidenceStatus": "已核对"
+          }
+        ],
+        "damageVariants": [],
+        "effects": [
+          {
+            "type": "强化",
+            "name": "造成伤害提升",
+            "description": "造成伤害提升30%，持续20秒",
+            "value": 30,
+            "valueUnit": "percent",
+            "durationSeconds": 20,
+            "target": "Boss自身",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusKey": "kr:21",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_15.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "71501-periodic-state",
+            "skillType": "mechanism",
+            "statusUid": "21",
+            "statusNameKey": "StateName_DamageUpPercent"
+          },
+          {
+            "type": "强化",
+            "name": "攻击速度提升",
+            "description": "攻击速度提升45%，持续20秒",
+            "value": 45,
+            "valueUnit": "percent",
+            "durationSeconds": 20,
+            "target": "Boss自身",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "status",
+            "statusKey": "kr:35",
+            "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_22.png",
+            "iconState": "bound",
+            "nature": "buff",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "71501-periodic-state",
+            "skillType": "mechanism",
+            "statusUid": "35",
+            "statusNameKey": "StateName_AttackSpeedUpPercent"
+          },
+          {
+            "type": "恢复",
+            "name": "恢复生命",
+            "description": "恢复自身最大生命值的3%",
+            "value": 3,
+            "valueUnit": "percent-max-hp",
+            "durationSeconds": null,
+            "target": "Boss自身",
+            "parameterPending": false,
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "effectKind": "instant",
+            "sourceRole": "boss",
+            "sourceLabel": "Boss",
+            "targetRole": "boss",
+            "skillId": "71501-periodic-state",
+            "skillType": "mechanism"
+          }
+        ],
+        "units": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "options": [
+          {
+            "name": "造成伤害提升",
+            "description": "造成伤害提升30%",
+            "value": 30,
+            "valueUnit": "percent",
+            "durationSeconds": 20
+          },
+          {
+            "name": "攻击速度提升",
+            "description": "攻击速度提升45%",
+            "value": 45,
+            "valueUnit": "percent",
+            "durationSeconds": 20
+          },
+          {
+            "name": "恢复生命",
+            "description": "恢复自身最大HP的3%",
+            "value": 3,
+            "valueUnit": "percent-max-hp",
+            "durationSeconds": null
+          }
+        ],
+        "selectionBranches": [
+          {
+            "label": "伤害强化",
+            "selectionWeight": 3,
+            "totalSelectionWeight": 9,
+            "approxProbabilityPercent": 33.333333333333336,
+            "probabilityKind": "approximate-integer-slot-weight",
+            "phaseEffects": [
+              {
+                "phase": "第一形态",
+                "effects": [
+                  {
+                    "type": "强化",
+                    "name": "造成伤害提升",
+                    "description": "造成伤害提升30%，持续20秒",
+                    "value": 30,
+                    "valueUnit": "percent",
+                    "durationSeconds": 20,
+                    "target": "Boss自身",
+                    "parameterPending": false,
+                    "evidenceStatus": "已核对",
+                    "runtimeReferences": {}
+                  }
+                ]
+              },
+              {
+                "phase": "第二形态",
+                "effects": [
+                  {
+                    "type": "强化",
+                    "name": "造成伤害提升",
+                    "description": "造成伤害提升30%，持续20秒",
+                    "value": 30,
+                    "valueUnit": "percent",
+                    "durationSeconds": 20,
+                    "target": "Boss自身",
+                    "parameterPending": false,
+                    "evidenceStatus": "已核对",
+                    "runtimeReferences": {}
+                  }
+                ]
+              }
+            ],
+            "eventTimeSeconds": 1.5,
+            "runtimeReferences": {}
+          },
+          {
+            "label": "攻速强化",
+            "selectionWeight": 3,
+            "totalSelectionWeight": 9,
+            "approxProbabilityPercent": 33.333333333333336,
+            "probabilityKind": "approximate-integer-slot-weight",
+            "phaseEffects": [
+              {
+                "phase": "第一形态",
+                "effects": [
+                  {
+                    "type": "强化",
+                    "name": "攻击速度提升",
+                    "description": "攻击速度提升45%，持续20秒",
+                    "value": 45,
+                    "valueUnit": "percent",
+                    "durationSeconds": 20,
+                    "target": "Boss自身",
+                    "parameterPending": false,
+                    "evidenceStatus": "已核对",
+                    "runtimeReferences": {}
+                  }
+                ]
+              },
+              {
+                "phase": "第二形态",
+                "effects": [
+                  {
+                    "type": "强化",
+                    "name": "攻击速度提升",
+                    "description": "攻击速度提升45%，持续20秒",
+                    "value": 45,
+                    "valueUnit": "percent",
+                    "durationSeconds": 20,
+                    "target": "Boss自身",
+                    "parameterPending": false,
+                    "evidenceStatus": "已核对",
+                    "runtimeReferences": {}
+                  }
+                ]
+              }
+            ],
+            "eventTimeSeconds": 1.5,
+            "runtimeReferences": {}
+          },
+          {
+            "label": "恢复生命",
+            "selectionWeight": 3,
+            "totalSelectionWeight": 9,
+            "approxProbabilityPercent": 33.333333333333336,
+            "probabilityKind": "approximate-integer-slot-weight",
+            "phaseEffects": [
+              {
+                "phase": "第一形态",
+                "effects": [
+                  {
+                    "type": "恢复",
+                    "name": "恢复生命",
+                    "description": "恢复自身最大生命值的3%",
+                    "value": 3,
+                    "valueUnit": "percent-max-hp",
+                    "durationSeconds": null,
+                    "target": "Boss自身",
+                    "parameterPending": false,
+                    "evidenceStatus": "已核对",
+                    "runtimeReferences": {}
+                  }
+                ]
+              },
+              {
+                "phase": "第二形态",
+                "effects": [
+                  {
+                    "type": "恢复",
+                    "name": "恢复生命",
+                    "description": "恢复自身最大生命值的3%",
+                    "value": 3,
+                    "valueUnit": "percent-max-hp",
+                    "durationSeconds": null,
+                    "target": "Boss自身",
+                    "parameterPending": false,
+                    "evidenceStatus": "已核对",
+                    "runtimeReferences": {}
+                  }
+                ]
+              }
+            ],
+            "eventTimeSeconds": 1.5,
+            "runtimeReferences": {}
+          }
+        ],
+        "outcomes": [
+          {
+            "id": "71501-periodic-state-choice-0",
+            "label": "伤害强化",
+            "condition": "约33.33%概率；每次只选一项",
+            "effects": [
+              {
+                "type": "强化",
+                "name": "造成伤害提升",
+                "description": "造成伤害提升30%，持续20秒",
+                "value": 30,
+                "valueUnit": "percent",
+                "durationSeconds": 20,
+                "target": "Boss自身",
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "runtimeReferences": {},
+                "effectKind": "status",
+                "statusKey": "kr:21",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_15.png",
+                "iconState": "bound",
+                "nature": "buff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "skillId": "71501-periodic-state",
+                "skillType": "mechanism",
+                "statusUid": "21",
+                "statusNameKey": "StateName_DamageUpPercent"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "71501-periodic-state-伤害强化-0",
+                "label": "第一形态 · 演出一",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "伤害强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_1_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-伤害强化-1",
+                "label": "第一形态 · 演出二",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "伤害强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_1_On_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-伤害强化-2",
+                "label": "第二形态 · 演出一",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "伤害强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_1_Off_P2"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-伤害强化-3",
+                "label": "第二形态 · 演出二",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "伤害强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_1_On_P2"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "71501-periodic-state-choice-1",
+            "label": "攻速强化",
+            "condition": "约33.33%概率；每次只选一项",
+            "effects": [
+              {
+                "type": "强化",
+                "name": "攻击速度提升",
+                "description": "攻击速度提升45%，持续20秒",
+                "value": 45,
+                "valueUnit": "percent",
+                "durationSeconds": 20,
+                "target": "Boss自身",
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "runtimeReferences": {},
+                "effectKind": "status",
+                "statusKey": "kr:35",
+                "iconUrl": "/boss-wiki/kr/2026-08-27/state-icons/StateIcon_22.png",
+                "iconState": "bound",
+                "nature": "buff",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "skillId": "71501-periodic-state",
+                "skillType": "mechanism",
+                "statusUid": "35",
+                "statusNameKey": "StateName_AttackSpeedUpPercent"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "71501-periodic-state-攻速强化-0",
+                "label": "第一形态 · 演出一",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "攻速强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_2_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-攻速强化-1",
+                "label": "第一形态 · 演出二",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "攻速强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_2_On_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-攻速强化-2",
+                "label": "第二形态 · 演出二",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "攻速强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_2_On_P2"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-攻速强化-3",
+                "label": "第二形态 · 演出一",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "攻速强化"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_2_Off_P2"
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "id": "71501-periodic-state-choice-2",
+            "label": "恢复生命",
+            "condition": "约33.33%概率；每次只选一项",
+            "effects": [
+              {
+                "type": "恢复",
+                "name": "恢复生命",
+                "description": "恢复自身最大生命值的3%",
+                "value": 3,
+                "valueUnit": "percent-max-hp",
+                "durationSeconds": null,
+                "target": "Boss自身",
+                "parameterPending": false,
+                "evidenceStatus": "已核对",
+                "runtimeReferences": {},
+                "effectKind": "instant",
+                "sourceRole": "boss",
+                "sourceLabel": "Boss",
+                "targetRole": "boss",
+                "skillId": "71501-periodic-state",
+                "skillType": "mechanism"
+              }
+            ],
+            "previewOptions": [
+              {
+                "id": "71501-periodic-state-恢复生命-0",
+                "label": "第一形态 · 演出一",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "恢复生命"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_3_Off_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-恢复生命-1",
+                "label": "第一形态 · 演出二",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "恢复生命"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_3_On_P1"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-恢复生命-2",
+                "label": "第二形态 · 演出一",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "恢复生命"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_3_Off_P2"
+                  ]
+                }
+              },
+              {
+                "id": "71501-periodic-state-恢复生命-3",
+                "label": "第二形态 · 演出二",
+                "eventMarkers": [
+                  {
+                    "timeSeconds": 1.5,
+                    "type": "effect",
+                    "label": "恢复生命"
+                  }
+                ],
+                "runtimeReferences": {
+                  "spineAnimations": [
+                    "Skill3_3_On_P2"
+                  ]
+                }
+              }
+            ]
+          }
+        ],
+        "previewOptions": [
+          {
+            "id": "71501-periodic-state-伤害强化-0",
+            "label": "伤害强化 · 第一形态 · 演出一",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "伤害强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-伤害强化-1",
+            "label": "伤害强化 · 第一形态 · 演出二",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "伤害强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-伤害强化-2",
+            "label": "伤害强化 · 第二形态 · 演出一",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "伤害强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-伤害强化-3",
+            "label": "伤害强化 · 第二形态 · 演出二",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "伤害强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_1_On_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-攻速强化-0",
+            "label": "攻速强化 · 第一形态 · 演出一",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "攻速强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_2_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-攻速强化-1",
+            "label": "攻速强化 · 第一形态 · 演出二",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "攻速强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_2_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-攻速强化-2",
+            "label": "攻速强化 · 第二形态 · 演出二",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "攻速强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_2_On_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-攻速强化-3",
+            "label": "攻速强化 · 第二形态 · 演出一",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "攻速强化"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_2_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-恢复生命-0",
+            "label": "恢复生命 · 第一形态 · 演出一",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "恢复生命"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_3_Off_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-恢复生命-1",
+            "label": "恢复生命 · 第一形态 · 演出二",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "恢复生命"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_3_On_P1"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-恢复生命-2",
+            "label": "恢复生命 · 第二形态 · 演出一",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "恢复生命"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_3_Off_P2"
+              ]
+            }
+          },
+          {
+            "id": "71501-periodic-state-恢复生命-3",
+            "label": "恢复生命 · 第二形态 · 演出二",
+            "eventMarkers": [
+              {
+                "timeSeconds": 1.5,
+                "type": "effect",
+                "label": "恢复生命"
+              }
+            ],
+            "runtimeReferences": {
+              "spineAnimations": [
+                "Skill3_3_On_P2"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "id": "71501-summons",
+        "category": "summon",
+        "title": "召唤小怪",
+        "triggers": [
+          {
+            "type": "计时",
+            "summary": "受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+            "firstTriggerTimeSeconds": 30,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": null,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "phase": "第一/第二形态",
+            "timeOrigin": "supply-state-registration",
+            "timerCycleSeconds": 30,
+            "repeatMode": "challenge-success-state-gated"
+          },
+          {
+            "type": "计时",
+            "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+            "firstTriggerTimeSeconds": 45,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": null,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "phase": "第一形态",
+            "timeOrigin": "form-registration",
+            "timerCycleSeconds": 45,
+            "repeatMode": "preparation-loop"
+          },
+          {
+            "type": "计时",
+            "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+            "firstTriggerTimeSeconds": 25,
+            "repeatIntervalSeconds": null,
+            "cooldownSeconds": null,
+            "hpThresholdRaw": null,
+            "hpThresholdPercent": null,
+            "hpLine": null,
+            "approxTotalHpPercent": null,
+            "stackThreshold": null,
+            "spMaxValues": [],
+            "spRecoveryValues": [],
+            "evidenceStatus": "已核对",
+            "runtimeReferences": {},
+            "phase": "第二形态",
+            "timeOrigin": "form-registration",
+            "timerCycleSeconds": 25,
+            "repeatMode": "preparation-loop"
+          }
+        ],
+        "guideTriggerSummary": "供应兵在挑战成功后才开始倒数30秒；Boss恢复挑战时停止倒数。战斗兵会反复召唤，第一形态间隔至少45秒，第二形态至少25秒。变身后重新计时，供应兵仍须满足挑战条件。",
+        "summary": "召唤蜡笔供应兵、战士、盾兵和弓兵。供应兵只在受击挑战成功后才开始计时，与战斗兵分别计时。",
+        "playerResponse": null,
+        "caution": null,
+        "actionSequence": [
+          {
+            "order": null,
+            "action": "召唤单位",
+            "spineAnimation": null,
+            "relation": "触发时机待确认",
+            "spineEventCount": 0,
+            "effectTriggerCount": 0,
+            "eventTimes": [],
+            "spineEffects": [],
+            "evidenceStatus": "部分待确认"
+          }
+        ],
+        "damageVariants": [],
+        "effects": [
+          {
+            "type": "召唤单位",
+            "name": null,
+            "description": "召唤对象及数量见本招说明。",
+            "target": "以官方技能目标字段为准",
+            "probabilityPercent": null,
+            "durationSeconds": null,
+            "value": null,
+            "valueUnit": null,
+            "stacking": null,
+            "parameterPending": false,
+            "evidenceStatus": "部分待确认",
+            "effectKind": "mechanism-result"
+          }
+        ],
+        "units": [
+          {
+            "uid": "80002",
+            "name": "방패가져가용",
+            "displayName": "蜡笔供应兵",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonSupplier",
+            "personalityCode": -1,
+            "personality": "无",
+            "attackTypeCode": 1,
+            "attackType": "物理",
+            "iconKey": "Icon_CrayonSupplier",
+            "spineSkinName": "None",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": null,
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+              "exitCondition": "发起送盾、生命归零，或战斗结束",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
+            },
+            "runtimeReferences": {},
+            "count": 1,
+            "phase": "第一形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第一形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+              "firstTriggerTimeSeconds": 30,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 30,
+              "repeatMode": "challenge-success-state-gated",
+              "timeOrigin": "supply-state-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "普通攻击",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 0,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": null,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1",
+                        "time": 0.6000000238418579
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "送盾",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "UseCustomSkill",
+                    "perHitMultiplier": 0,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": null,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1",
+                        "time": 1.1666667461395264
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  },
+                  {
+                    "actionClass": "Suicide",
+                    "perHitMultiplier": 0,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": null,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1",
+                        "time": 1.1666667461395264
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80007",
+            "name": "칠레용 - 광기",
+            "displayName": "蜡笔战士",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonWarrior",
+            "personalityCode": 2,
+            "personality": "광기",
+            "attackTypeCode": 2,
+            "attackType": "魔法",
+            "iconKey": "Icon_CrayonWarriorMad",
+            "spineSkinName": "Skin_Mad",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": "Mad",
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
+            },
+            "runtimeReferences": {},
+            "count": 2,
+            "phase": "第一形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+              "firstTriggerTimeSeconds": 45,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 45,
+              "repeatMode": "preparation-loop",
+              "timeOrigin": "form-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "일반공격",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 100,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 100,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1_Mad",
+                        "time": 0.46666669845581055
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "官方未提供技能名",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 500,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 500,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1_Mad",
+                        "time": 0.8000000715255737
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80012",
+            "name": "막을레용 - 광기",
+            "displayName": "蜡笔盾兵",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonTanker",
+            "personalityCode": 2,
+            "personality": "광기",
+            "attackTypeCode": 2,
+            "attackType": "魔法",
+            "iconKey": "Icon_CrayonTankerMad",
+            "spineSkinName": "Skin_Mad",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": "Mad",
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
+            },
+            "runtimeReferences": {},
+            "count": 2,
+            "phase": "第一形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+              "firstTriggerTimeSeconds": 45,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 45,
+              "repeatMode": "preparation-loop",
+              "timeOrigin": "form-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "일반공격",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 100,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 100,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1_Mad",
+                        "time": 0.5333333611488342
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "官方未提供技能名",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 500,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 500,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1_Mad",
+                        "time": 0.9000000357627869
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80017",
+            "name": "휠레용 - 광기",
+            "displayName": "蜡笔弓兵",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonArcher",
+            "personalityCode": 2,
+            "personality": "광기",
+            "attackTypeCode": 2,
+            "attackType": "魔法",
+            "iconKey": "Icon_CrayonArcherMad",
+            "spineSkinName": "Skin_Mad",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": "Mad",
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
+            },
+            "runtimeReferences": {},
+            "count": 2,
+            "phase": "第一形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+              "firstTriggerTimeSeconds": 45,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 45,
+              "repeatMode": "preparation-loop",
+              "timeOrigin": "form-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "일반공격",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 100,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 100,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1_Mad",
+                        "time": 1
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "官方未提供技能名",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 500,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 500,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1_Mad",
+                        "time": 1.7000000476837158
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80002",
+            "name": "방패가져가용",
+            "displayName": "蜡笔供应兵",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonSupplier",
+            "personalityCode": -1,
+            "personality": "无",
+            "attackTypeCode": 1,
+            "attackType": "物理",
+            "iconKey": "Icon_CrayonSupplier",
+            "spineSkinName": "None",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": null,
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+              "exitCondition": "发起送盾、生命归零，或战斗结束",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
+            },
+            "runtimeReferences": {},
+            "count": 1,
+            "phase": "第二形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第二形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+              "firstTriggerTimeSeconds": 30,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 30,
+              "repeatMode": "challenge-success-state-gated",
+              "timeOrigin": "supply-state-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "普通攻击",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 0,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": null,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1",
+                        "time": 0.6000000238418579
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "送盾",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "UseCustomSkill",
+                    "perHitMultiplier": 0,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": null,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1",
+                        "time": 1.1666667461395264
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  },
+                  {
+                    "actionClass": "Suicide",
+                    "perHitMultiplier": 0,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": null,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1",
+                        "time": 1.1666667461395264
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80007",
+            "name": "칠레용 - 광기",
+            "displayName": "蜡笔战士",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonWarrior",
+            "personalityCode": 2,
+            "personality": "광기",
+            "attackTypeCode": 2,
+            "attackType": "魔法",
+            "iconKey": "Icon_CrayonWarriorMad",
+            "spineSkinName": "Skin_Mad",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": "Mad",
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
+            },
+            "runtimeReferences": {},
+            "count": 2,
+            "phase": "第二形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+              "firstTriggerTimeSeconds": 25,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 25,
+              "repeatMode": "preparation-loop",
+              "timeOrigin": "form-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "일반공격",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 100,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 100,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1_Mad",
+                        "time": 0.46666669845581055
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "官方未提供技能名",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 500,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 500,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1_Mad",
+                        "time": 0.8000000715255737
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80012",
+            "name": "막을레용 - 광기",
+            "displayName": "蜡笔盾兵",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonTanker",
+            "personalityCode": 2,
+            "personality": "광기",
+            "attackTypeCode": 2,
+            "attackType": "魔法",
+            "iconKey": "Icon_CrayonTankerMad",
+            "spineSkinName": "Skin_Mad",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": "Mad",
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
+            },
+            "runtimeReferences": {},
+            "count": 3,
+            "phase": "第二形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+              "firstTriggerTimeSeconds": 25,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 25,
+              "repeatMode": "preparation-loop",
+              "timeOrigin": "form-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "일반공격",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 100,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 100,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1_Mad",
+                        "time": 0.5333333611488342
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "官方未提供技能名",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 500,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 500,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1_Mad",
+                        "time": 0.9000000357627869
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          },
+          {
+            "uid": "80017",
+            "name": "휠레용 - 광기",
+            "displayName": "蜡笔弓兵",
+            "displayNameKind": "说明名",
+            "role": "boss-summon",
+            "context": "Summon",
+            "spine": "CrayonArcher",
+            "personalityCode": 2,
+            "personality": "광기",
+            "attackTypeCode": 2,
+            "attackType": "魔法",
+            "iconKey": "Icon_CrayonArcherMad",
+            "spineSkinName": "Skin_Mad",
+            "spineDefaultAnimation": "Idle",
+            "spineActionSuffix": "Mad",
+            "officialTable": "MonsterInfo",
+            "lifecycle": {
+              "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+              "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+              "fixedLifetimeSeconds": null,
+              "evidenceStatus": "已核对",
+              "playerSummary": "没有固定退场时间，击败后退场。"
+            },
+            "runtimeReferences": {},
+            "count": 3,
+            "phase": "第二形态",
+            "trigger": {
+              "type": "计时",
+              "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+              "firstTriggerTimeSeconds": 25,
+              "repeatIntervalSeconds": null,
+              "cooldownSeconds": null,
+              "hpThresholdRaw": null,
+              "hpThresholdPercent": null,
+              "hpLine": null,
+              "approxTotalHpPercent": null,
+              "stackThreshold": null,
+              "spMaxValues": [],
+              "spRecoveryValues": [],
+              "evidenceStatus": "已核对",
+              "runtimeReferences": {},
+              "timerCycleSeconds": 25,
+              "repeatMode": "preparation-loop",
+              "timeOrigin": "form-registration"
+            },
+            "prescribedSkillSequence": [],
+            "skills": [
+              {
+                "name": "일반공격",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 100,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 100,
+                    "spineEvents": [
+                      {
+                        "animation": "Attack1_1_Mad",
+                        "time": 1
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "name": "官方未提供技能名",
+                "trigger": {
+                  "cooldownSeconds": null,
+                  "firstTriggerSeconds": null
+                },
+                "effects": [
+                  {
+                    "actionClass": "BasicAction",
+                    "perHitMultiplier": 500,
+                    "hitCount": 1,
+                    "confirmedTotalMultiplier": 500,
+                    "spineEvents": [
+                      {
+                        "animation": "Skill1_1_Mad",
+                        "time": 1.7000000476837158
+                      }
+                    ],
+                    "runtimeReferences": {}
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "encounterRole": "Boss召唤物"
+          }
+        ],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "summonGroups": [
+          {
+            "phase": "第一形态",
+            "groups": [
+              {
+                "atSeconds": 30,
+                "uid": "80002",
+                "name": "蜡笔供应兵",
+                "count": 1,
+                "spine": "CrayonSupplier",
+                "spineSkinName": "None",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": null
+              },
+              {
+                "atSeconds": 45,
+                "uid": "80007",
+                "name": "蜡笔战士",
+                "count": 2,
+                "spine": "CrayonWarrior",
+                "spineSkinName": "Skin_Mad",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": "Mad"
+              },
+              {
+                "atSeconds": 45,
+                "uid": "80012",
+                "name": "蜡笔盾兵",
+                "count": 2,
+                "spine": "CrayonTanker",
+                "spineSkinName": "Skin_Mad",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": "Mad"
+              },
+              {
+                "atSeconds": 45,
+                "uid": "80017",
+                "name": "蜡笔弓兵",
+                "count": 2,
+                "spine": "CrayonArcher",
+                "spineSkinName": "Skin_Mad",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": "Mad"
+              }
+            ]
+          },
+          {
+            "phase": "第二形态",
+            "groups": [
+              {
+                "atSeconds": 30,
+                "uid": "80002",
+                "name": "蜡笔供应兵",
+                "count": 1,
+                "spine": "CrayonSupplier",
+                "spineSkinName": "None",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": null
+              },
+              {
+                "atSeconds": 25,
+                "uid": "80007",
+                "name": "蜡笔战士",
+                "count": 2,
+                "spine": "CrayonWarrior",
+                "spineSkinName": "Skin_Mad",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": "Mad"
+              },
+              {
+                "atSeconds": 25,
+                "uid": "80012",
+                "name": "蜡笔盾兵",
+                "count": 3,
+                "spine": "CrayonTanker",
+                "spineSkinName": "Skin_Mad",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": "Mad"
+              },
+              {
+                "atSeconds": 25,
+                "uid": "80017",
+                "name": "蜡笔弓兵",
+                "count": 3,
+                "spine": "CrayonArcher",
+                "spineSkinName": "Skin_Mad",
+                "spineDefaultAnimation": "Idle",
+                "spineActionSuffix": "Mad"
+              }
+            ]
+          }
+        ],
+        "detailNotes": [
+          {
+            "label": "供应兵",
+            "summary": "每次召出1名。挑战成功后计时30秒，恢复挑战时停止计时；其他动作可能推迟登场，不是开战30秒就会出现。"
+          },
+          {
+            "label": "第一形态战斗兵",
+            "summary": "每次召出蜡笔战士2名、蜡笔盾兵2名、蜡笔弓兵2名。进入形态45秒后可首次召唤，之后会重复召唤；其他动作可能推迟登场，变身后重新计时。"
+          },
+          {
+            "label": "第二形态战斗兵",
+            "summary": "每次召出蜡笔战士2名、蜡笔盾兵3名、蜡笔弓兵3名。进入形态25秒后可首次召唤，之后会重复召唤；其他动作可能推迟登场，变身后重新计时。"
+          },
+          {
+            "label": "送盾",
+            "summary": "第一形态：供应兵送盾时自行退场，Boss随后在接盾动作中清除受击挑战带来的易伤。"
+          }
+        ]
+      }
+    ],
+    "units": [
+      {
+        "uid": "80002",
+        "name": "방패가져가용",
+        "displayName": "蜡笔供应兵",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonSupplier",
+        "personalityCode": -1,
+        "personality": "无",
+        "attackTypeCode": 1,
+        "attackType": "物理",
+        "iconKey": "Icon_CrayonSupplier",
+        "spineSkinName": "None",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": null,
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+          "exitCondition": "发起送盾、生命归零，或战斗结束",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
+        },
+        "runtimeReferences": {},
+        "count": 1,
+        "phase": "第一形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第一形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+          "firstTriggerTimeSeconds": 30,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 30,
+          "repeatMode": "challenge-success-state-gated",
+          "timeOrigin": "supply-state-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "普通攻击",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 0,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": null,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1",
+                    "time": 0.6000000238418579
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "送盾",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "UseCustomSkill",
+                "perHitMultiplier": 0,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": null,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1",
+                    "time": 1.1666667461395264
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "actionClass": "Suicide",
+                "perHitMultiplier": 0,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": null,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1",
+                    "time": 1.1666667461395264
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80007",
+        "name": "칠레용 - 광기",
+        "displayName": "蜡笔战士",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonWarrior",
+        "personalityCode": 2,
+        "personality": "광기",
+        "attackTypeCode": 2,
+        "attackType": "魔法",
+        "iconKey": "Icon_CrayonWarriorMad",
+        "spineSkinName": "Skin_Mad",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": "Mad",
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
+        },
+        "runtimeReferences": {},
+        "count": 2,
+        "phase": "第一形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+          "firstTriggerTimeSeconds": 45,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 45,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "form-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "일반공격",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 100,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 100,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1_Mad",
+                    "time": 0.46666669845581055
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "官方未提供技能名",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 500,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 500,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1_Mad",
+                    "time": 0.8000000715255737
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80012",
+        "name": "막을레용 - 광기",
+        "displayName": "蜡笔盾兵",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonTanker",
+        "personalityCode": 2,
+        "personality": "광기",
+        "attackTypeCode": 2,
+        "attackType": "魔法",
+        "iconKey": "Icon_CrayonTankerMad",
+        "spineSkinName": "Skin_Mad",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": "Mad",
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
+        },
+        "runtimeReferences": {},
+        "count": 2,
+        "phase": "第一形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+          "firstTriggerTimeSeconds": 45,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 45,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "form-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "일반공격",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 100,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 100,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1_Mad",
+                    "time": 0.5333333611488342
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "官方未提供技能名",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 500,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 500,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1_Mad",
+                    "time": 0.9000000357627869
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80017",
+        "name": "휠레용 - 광기",
+        "displayName": "蜡笔弓兵",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonArcher",
+        "personalityCode": 2,
+        "personality": "광기",
+        "attackTypeCode": 2,
+        "attackType": "魔法",
+        "iconKey": "Icon_CrayonArcherMad",
+        "spineSkinName": "Skin_Mad",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": "Mad",
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
+        },
+        "runtimeReferences": {},
+        "count": 2,
+        "phase": "第一形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+          "firstTriggerTimeSeconds": 45,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 45,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "form-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "일반공격",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 100,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 100,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1_Mad",
+                    "time": 1
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "官方未提供技能名",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 500,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 500,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1_Mad",
+                    "time": 1.7000000476837158
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80002",
+        "name": "방패가져가용",
+        "displayName": "蜡笔供应兵",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonSupplier",
+        "personalityCode": -1,
+        "personality": "无",
+        "attackTypeCode": 1,
+        "attackType": "物理",
+        "iconKey": "Icon_CrayonSupplier",
+        "spineSkinName": "None",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": null,
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+          "exitCondition": "发起送盾、生命归零，或战斗结束",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
+        },
+        "runtimeReferences": {},
+        "count": 1,
+        "phase": "第二形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第二形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+          "firstTriggerTimeSeconds": 30,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 30,
+          "repeatMode": "challenge-success-state-gated",
+          "timeOrigin": "supply-state-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "普通攻击",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 0,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": null,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1",
+                    "time": 0.6000000238418579
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "送盾",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "UseCustomSkill",
+                "perHitMultiplier": 0,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": null,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1",
+                    "time": 1.1666667461395264
+                  }
+                ],
+                "runtimeReferences": {}
+              },
+              {
+                "actionClass": "Suicide",
+                "perHitMultiplier": 0,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": null,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1",
+                    "time": 1.1666667461395264
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80007",
+        "name": "칠레용 - 광기",
+        "displayName": "蜡笔战士",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonWarrior",
+        "personalityCode": 2,
+        "personality": "광기",
+        "attackTypeCode": 2,
+        "attackType": "魔法",
+        "iconKey": "Icon_CrayonWarriorMad",
+        "spineSkinName": "Skin_Mad",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": "Mad",
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
+        },
+        "runtimeReferences": {},
+        "count": 2,
+        "phase": "第二形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+          "firstTriggerTimeSeconds": 25,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 25,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "form-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "일반공격",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 100,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 100,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1_Mad",
+                    "time": 0.46666669845581055
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "官方未提供技能名",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 500,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 500,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1_Mad",
+                    "time": 0.8000000715255737
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80012",
+        "name": "막을레용 - 광기",
+        "displayName": "蜡笔盾兵",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonTanker",
+        "personalityCode": 2,
+        "personality": "광기",
+        "attackTypeCode": 2,
+        "attackType": "魔法",
+        "iconKey": "Icon_CrayonTankerMad",
+        "spineSkinName": "Skin_Mad",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": "Mad",
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
+        },
+        "runtimeReferences": {},
+        "count": 3,
+        "phase": "第二形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+          "firstTriggerTimeSeconds": 25,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 25,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "form-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "일반공격",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 100,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 100,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1_Mad",
+                    "time": 0.5333333611488342
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "官方未提供技能名",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 500,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 500,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1_Mad",
+                    "time": 0.9000000357627869
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      },
+      {
+        "uid": "80017",
+        "name": "휠레용 - 광기",
+        "displayName": "蜡笔弓兵",
+        "displayNameKind": "说明名",
+        "role": "boss-summon",
+        "context": "Summon",
+        "spine": "CrayonArcher",
+        "personalityCode": 2,
+        "personality": "광기",
+        "attackTypeCode": 2,
+        "attackType": "魔法",
+        "iconKey": "Icon_CrayonArcherMad",
+        "spineSkinName": "Skin_Mad",
+        "spineDefaultAnimation": "Idle",
+        "spineActionSuffix": "Mad",
+        "officialTable": "MonsterInfo",
+        "lifecycle": {
+          "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+          "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+          "fixedLifetimeSeconds": null,
+          "evidenceStatus": "已核对",
+          "playerSummary": "没有固定退场时间，击败后退场。"
+        },
+        "runtimeReferences": {},
+        "count": 3,
+        "phase": "第二形态",
+        "trigger": {
+          "type": "计时",
+          "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+          "firstTriggerTimeSeconds": 25,
+          "repeatIntervalSeconds": null,
+          "cooldownSeconds": null,
+          "hpThresholdRaw": null,
+          "hpThresholdPercent": null,
+          "hpLine": null,
+          "approxTotalHpPercent": null,
+          "stackThreshold": null,
+          "spMaxValues": [],
+          "spRecoveryValues": [],
+          "evidenceStatus": "已核对",
+          "runtimeReferences": {},
+          "timerCycleSeconds": 25,
+          "repeatMode": "preparation-loop",
+          "timeOrigin": "form-registration"
+        },
+        "prescribedSkillSequence": [],
+        "skills": [
+          {
+            "name": "일반공격",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 100,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 100,
+                "spineEvents": [
+                  {
+                    "animation": "Attack1_1_Mad",
+                    "time": 1
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          },
+          {
+            "name": "官方未提供技能名",
+            "trigger": {
+              "cooldownSeconds": null,
+              "firstTriggerSeconds": null
+            },
+            "effects": [
+              {
+                "actionClass": "BasicAction",
+                "perHitMultiplier": 500,
+                "hitCount": 1,
+                "confirmedTotalMultiplier": 500,
+                "spineEvents": [
+                  {
+                    "animation": "Skill1_1_Mad",
+                    "time": 1.7000000476837158
+                  }
+                ],
+                "runtimeReferences": {}
+              }
+            ],
+            "runtimeReferences": {}
+          }
+        ],
+        "encounterRole": "Boss召唤物"
+      }
+    ],
+    "playerAdvice": [
+      "用多段攻击完成受击挑战，成功后趁Boss易伤集中输出。",
+      "第二形态战斗兵增加为2名战士、3名盾兵、3名弓兵，及时清理。",
+      "变身演出期间先保留爆发技能，等Boss恢复可受伤后再集中输出。第二形态攻速和伤害更高，提前补好队伍血量。"
+    ],
+    "unresolved": [
+      "第二形态强化攻击的具体触发条件尚不明确，不能直接沿用第一形态的4次普攻规则。",
+      "受击挑战的易伤可被Boss解除；解除动作何时触发、实战最多能叠多少层尚不明确。"
+    ],
+    "presentationRules": {
+      "rawEntryCount": 28,
+      "playerAttackGroupCount": 4,
+      "playerMechanismCount": 3,
+      "rawSkillEntriesRendered": false,
+      "internalUidsVisibleToPlayer": false
+    },
+    "runtimeReferences": {},
+    "skillOrder": [
+      {
+        "type": "attack",
+        "id": "normal-71501",
+        "category": "normal"
+      },
+      {
+        "type": "attack",
+        "id": "enhanced-71501",
+        "category": "enhanced"
+      },
+      {
+        "type": "attack",
+        "id": "sp-71501",
+        "category": "sp"
+      },
+      {
+        "type": "attack",
+        "id": "hp-trigger-transform-7150115",
+        "category": "hp-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "71501-periodic-state",
+        "category": "time-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "71501-summons",
+        "category": "time-trigger"
+      },
+      {
+        "type": "mechanism",
+        "id": "71501-damage-challenge",
+        "category": "time-trigger"
+      }
+    ]
+  },
+  "runtimeReferences": {},
+  "encounterOrder": 11,
+  "directoryAppearances": [
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020030",
+      "stageOrder": 3,
+      "stageName": "광기의 차원: 제 3구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020060",
+      "stageOrder": 6,
+      "stageName": "광기의 차원: 제 6구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020090",
+      "stageOrder": 9,
+      "stageName": "광기의 차원: 제 9구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020120",
+      "stageOrder": 12,
+      "stageName": "광기의 차원: 제 12구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020150",
+      "stageOrder": 15,
+      "stageName": "광기의 차원: 제 15구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020180",
+      "stageOrder": 18,
+      "stageName": "광기의 차원: 제 18구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020210",
+      "stageOrder": 21,
+      "stageName": "광기의 차원: 제 21구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020240",
+      "stageOrder": 24,
+      "stageName": "광기의 차원: 제 24구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020270",
+      "stageOrder": 27,
+      "stageName": "광기의 차원: 제 27구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020300",
+      "stageOrder": 30,
+      "stageName": "광기의 차원: 제 30구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    }
+  ]
+}

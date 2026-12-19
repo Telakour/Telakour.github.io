@@ -477,6 +477,37 @@
       "runtimeReferences": {}
     },
     {
+      "stageUid": "8020290",
+      "name": "광기의 차원: 제 29구역",
+      "worldInfoUid": 802,
+      "stageOrder": 29,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 40000,
+          "attributes": {
+            "hp": 666133226368,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 34019530.464111,
+            "magicAttack": 0,
+            "physicalDefense": 1160069,
+            "magicDefense": 1160069,
+            "criticalRate": 624439.030341,
+            "criticalMultiplier": 1080755.5618,
+            "criticalResist": 440028,
+            "criticalMultiplierResist": 440028,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
       "stageUid": "8220020",
       "name": "광기의 차원: 제 2구역",
       "world": "차원 대충돌",
@@ -910,6 +941,37 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8220290",
+      "name": "광기의 차원: 제 29구역",
+      "worldInfoUid": 822,
+      "stageOrder": 29,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 40000,
+          "attributes": {
+            "hp": 666133226368,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 34019530.464111,
+            "magicAttack": 0,
+            "physicalDefense": 1160069,
+            "magicDefense": 1160069,
+            "criticalRate": 624439.030341,
+            "criticalMultiplier": 1080755.5618,
+            "criticalResist": 440028,
+            "criticalMultiplierResist": 440028,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1013,6 +1075,36 @@
       ]
     },
     {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8020290",
+      "stage": "광기의 차원: 제 29구역",
+      "worldInfoUid": 802,
+      "stageOrder": 29,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60174",
+              "name": "머곰 - 광기",
+              "spine": "GluttonBear",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_GluttonBearMad",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "stageUid": "8220020",
       "stage": "광기의 차원: 제 2구역",
       "battleTimeSeconds": 180,
@@ -1104,6 +1196,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8220290",
+      "stage": "광기의 차원: 제 29구역",
+      "worldInfoUid": 822,
+      "stageOrder": 29,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60174",
+              "name": "머곰 - 광기",
+              "spine": "GluttonBear",
+              "personality": "광기",
+              "personalityCode": 2,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_GluttonBearMad",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1979,6 +2101,32 @@
       "stageOrder": 26,
       "stageName": "광기의 차원: 제 26구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "65",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 65,
+      "soloRaidInfoUid": 65,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 802,
+      "stageUid": "8020290",
+      "stageOrder": 29,
+      "stageName": "광기의 차원: 제 29구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "45",
+      "configurationLabel": "狂热次元",
+      "configurationOrder": 45,
+      "soloRaidInfoUid": 45,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 822,
+      "stageUid": "8220290",
+      "stageOrder": 29,
+      "stageName": "광기의 차원: 제 29구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
     }
   ]
 }

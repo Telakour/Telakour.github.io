@@ -17590,6 +17590,824 @@
         }
       ],
       "encounterRole": "阶段召唤小怪"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80002",
+      "name": "방패가져가용",
+      "displayName": "蜡笔供应兵",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonSupplier",
+      "personalityCode": -1,
+      "personality": "无",
+      "attackTypeCode": 1,
+      "attackType": "物理",
+      "iconKey": "Icon_CrayonSupplier",
+      "spineSkinName": "None",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": null,
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+        "exitCondition": "发起送盾、生命归零，或战斗结束",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
+      },
+      "runtimeReferences": {},
+      "count": 1,
+      "phase": "第一形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第一形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+        "firstTriggerTimeSeconds": 30,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 30,
+        "repeatMode": "challenge-success-state-gated",
+        "timeOrigin": "supply-state-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "普通攻击",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 0,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": null,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1",
+                  "time": 0.6000000238418579
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "送盾",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "UseCustomSkill",
+              "perHitMultiplier": 0,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": null,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1",
+                  "time": 1.1666667461395264
+                }
+              ],
+              "runtimeReferences": {}
+            },
+            {
+              "actionClass": "Suicide",
+              "perHitMultiplier": 0,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": null,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1",
+                  "time": 1.1666667461395264
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80007",
+      "name": "칠레용 - 광기",
+      "displayName": "蜡笔战士",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonWarrior",
+      "personalityCode": 2,
+      "personality": "광기",
+      "attackTypeCode": 2,
+      "attackType": "魔法",
+      "iconKey": "Icon_CrayonWarriorMad",
+      "spineSkinName": "Skin_Mad",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": "Mad",
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+        "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "没有固定退场时间，击败后退场。"
+      },
+      "runtimeReferences": {},
+      "count": 2,
+      "phase": "第一形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+        "firstTriggerTimeSeconds": 45,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 45,
+        "repeatMode": "preparation-loop",
+        "timeOrigin": "form-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "일반공격",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 100,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 100,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1_Mad",
+                  "time": 0.46666669845581055
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "官方未提供技能名",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 500,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 500,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1_Mad",
+                  "time": 0.8000000715255737
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80012",
+      "name": "막을레용 - 광기",
+      "displayName": "蜡笔盾兵",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonTanker",
+      "personalityCode": 2,
+      "personality": "광기",
+      "attackTypeCode": 2,
+      "attackType": "魔法",
+      "iconKey": "Icon_CrayonTankerMad",
+      "spineSkinName": "Skin_Mad",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": "Mad",
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+        "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "没有固定退场时间，击败后退场。"
+      },
+      "runtimeReferences": {},
+      "count": 2,
+      "phase": "第一形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+        "firstTriggerTimeSeconds": 45,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 45,
+        "repeatMode": "preparation-loop",
+        "timeOrigin": "form-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "일반공격",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 100,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 100,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1_Mad",
+                  "time": 0.5333333611488342
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "官方未提供技能名",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 500,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 500,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1_Mad",
+                  "time": 0.9000000357627869
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80017",
+      "name": "휠레용 - 광기",
+      "displayName": "蜡笔弓兵",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonArcher",
+      "personalityCode": 2,
+      "personality": "광기",
+      "attackTypeCode": 2,
+      "attackType": "魔法",
+      "iconKey": "Icon_CrayonArcherMad",
+      "spineSkinName": "Skin_Mad",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": "Mad",
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+        "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "没有固定退场时间，击败后退场。"
+      },
+      "runtimeReferences": {},
+      "count": 2,
+      "phase": "第一形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第一形态最早在开始45秒后召兵；之后反复召唤，间隔至少45秒。变身后重新计时。",
+        "firstTriggerTimeSeconds": 45,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 45,
+        "repeatMode": "preparation-loop",
+        "timeOrigin": "form-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "일반공격",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 100,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 100,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1_Mad",
+                  "time": 1
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "官方未提供技能名",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 500,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 500,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1_Mad",
+                  "time": 1.7000000476837158
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80002",
+      "name": "방패가져가용",
+      "displayName": "蜡笔供应兵",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonSupplier",
+      "personalityCode": -1,
+      "personality": "无",
+      "attackTypeCode": 1,
+      "attackType": "物理",
+      "iconKey": "Icon_CrayonSupplier",
+      "spineSkinName": "None",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": null,
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "送盾时自行退场；若此前被击倒，则提前退场。",
+        "exitCondition": "发起送盾、生命归零，或战斗结束",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "送到盾牌后离场；在此之前可将其击败。"
+      },
+      "runtimeReferences": {},
+      "count": 1,
+      "phase": "第二形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第二形态：受击挑战成功后，计时30秒才可召出供应兵，其他动作可能推迟召唤。恢复挑战时停止计时，变身后按所处状态重新计时，不是固定每30秒召唤。",
+        "firstTriggerTimeSeconds": 30,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 30,
+        "repeatMode": "challenge-success-state-gated",
+        "timeOrigin": "supply-state-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "普通攻击",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 0,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": null,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1",
+                  "time": 0.6000000238418579
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "送盾",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "UseCustomSkill",
+              "perHitMultiplier": 0,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": null,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1",
+                  "time": 1.1666667461395264
+                }
+              ],
+              "runtimeReferences": {}
+            },
+            {
+              "actionClass": "Suicide",
+              "perHitMultiplier": 0,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": null,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1",
+                  "time": 1.1666667461395264
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80007",
+      "name": "칠레용 - 광기",
+      "displayName": "蜡笔战士",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonWarrior",
+      "personalityCode": 2,
+      "personality": "광기",
+      "attackTypeCode": 2,
+      "attackType": "魔法",
+      "iconKey": "Icon_CrayonWarriorMad",
+      "spineSkinName": "Skin_Mad",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": "Mad",
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+        "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "没有固定退场时间，击败后退场。"
+      },
+      "runtimeReferences": {},
+      "count": 2,
+      "phase": "第二形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+        "firstTriggerTimeSeconds": 25,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 25,
+        "repeatMode": "preparation-loop",
+        "timeOrigin": "form-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "일반공격",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 100,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 100,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1_Mad",
+                  "time": 0.46666669845581055
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "官方未提供技能名",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 500,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 500,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1_Mad",
+                  "time": 0.8000000715255737
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80012",
+      "name": "막을레용 - 광기",
+      "displayName": "蜡笔盾兵",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonTanker",
+      "personalityCode": 2,
+      "personality": "광기",
+      "attackTypeCode": 2,
+      "attackType": "魔法",
+      "iconKey": "Icon_CrayonTankerMad",
+      "spineSkinName": "Skin_Mad",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": "Mad",
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+        "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "没有固定退场时间，击败后退场。"
+      },
+      "runtimeReferences": {},
+      "count": 3,
+      "phase": "第二形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+        "firstTriggerTimeSeconds": 25,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 25,
+        "repeatMode": "preparation-loop",
+        "timeOrigin": "form-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "일반공격",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 100,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 100,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1_Mad",
+                  "time": 0.5333333611488342
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "官方未提供技能名",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 500,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 500,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1_Mad",
+                  "time": 0.9000000357627869
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
+    },
+    {
+      "bossRouteKey": "kr:dimensional-clash-1:71501",
+      "bossName": "크레용사용 - 광기",
+      "uid": "80017",
+      "name": "휠레용 - 광기",
+      "displayName": "蜡笔弓兵",
+      "displayNameKind": "说明名",
+      "role": "boss-summon",
+      "context": "Summon",
+      "spine": "CrayonArcher",
+      "personalityCode": 2,
+      "personality": "광기",
+      "attackTypeCode": 2,
+      "attackType": "魔法",
+      "iconKey": "Icon_CrayonArcherMad",
+      "spineSkinName": "Skin_Mad",
+      "spineDefaultAnimation": "Idle",
+      "spineActionSuffix": "Mad",
+      "officialTable": "MonsterInfo",
+      "lifecycle": {
+        "summary": "作为常规召唤单位留在场上，生命归零时退场；该召唤没有固定到时回收流程。",
+        "exitCondition": "生命归零，或战斗结束时由战斗单位系统清理",
+        "fixedLifetimeSeconds": null,
+        "evidenceStatus": "已核对",
+        "playerSummary": "没有固定退场时间，击败后退场。"
+      },
+      "runtimeReferences": {},
+      "count": 3,
+      "phase": "第二形态",
+      "trigger": {
+        "type": "计时",
+        "summary": "第二形态最早在开始25秒后召兵；之后反复召唤，间隔至少25秒。变身后重新计时。",
+        "firstTriggerTimeSeconds": 25,
+        "repeatIntervalSeconds": null,
+        "cooldownSeconds": null,
+        "hpThresholdRaw": null,
+        "hpThresholdPercent": null,
+        "hpLine": null,
+        "approxTotalHpPercent": null,
+        "stackThreshold": null,
+        "spMaxValues": [],
+        "spRecoveryValues": [],
+        "evidenceStatus": "已核对",
+        "runtimeReferences": {},
+        "timerCycleSeconds": 25,
+        "repeatMode": "preparation-loop",
+        "timeOrigin": "form-registration"
+      },
+      "prescribedSkillSequence": [],
+      "skills": [
+        {
+          "name": "일반공격",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 100,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 100,
+              "spineEvents": [
+                {
+                  "animation": "Attack1_1_Mad",
+                  "time": 1
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        },
+        {
+          "name": "官方未提供技能名",
+          "trigger": {
+            "cooldownSeconds": null,
+            "firstTriggerSeconds": null
+          },
+          "effects": [
+            {
+              "actionClass": "BasicAction",
+              "perHitMultiplier": 500,
+              "hitCount": 1,
+              "confirmedTotalMultiplier": 500,
+              "spineEvents": [
+                {
+                  "animation": "Skill1_1_Mad",
+                  "time": 1.7000000476837158
+                }
+              ],
+              "runtimeReferences": {}
+            }
+          ],
+          "runtimeReferences": {}
+        }
+      ],
+      "encounterRole": "Boss召唤物"
     }
   ],
   "temporaryAssists": [

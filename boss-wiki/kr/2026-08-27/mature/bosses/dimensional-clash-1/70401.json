@@ -1345,6 +1345,37 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8210300",
+      "name": "냉정한 차원: 제 30구역",
+      "worldInfoUid": 821,
+      "stageOrder": 30,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 48000,
+          "attributes": {
+            "hp": 1082527981275,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 45700800.047913,
+            "magicAttack": 45700800.047913,
+            "physicalDefense": 1392069,
+            "magicDefense": 1392069,
+            "criticalRate": 737894.463327,
+            "criticalMultiplier": 1305696.762789,
+            "criticalResist": 528028,
+            "criticalMultiplierResist": 528028,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1638,6 +1669,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8210300",
+      "stage": "냉정한 차원: 제 30구역",
+      "worldInfoUid": 821,
+      "stageOrder": 30,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70401",
+              "name": "크르브르스 - 냉정",
+              "spine": "Curburus",
+              "personality": "냉정",
+              "personalityCode": 1,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CurburusCool",
               "runtimeReferences": {},
               "count": 1
             }
@@ -3024,5 +3085,116 @@
   },
   "runtimeReferences": {},
   "encounterOrder": 45,
-  "directoryAppearances": []
+  "directoryAppearances": [
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210030",
+      "stageOrder": 3,
+      "stageName": "냉정한 차원: 제 3구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210060",
+      "stageOrder": 6,
+      "stageName": "냉정한 차원: 제 6구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210090",
+      "stageOrder": 9,
+      "stageName": "냉정한 차원: 제 9구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210120",
+      "stageOrder": 12,
+      "stageName": "냉정한 차원: 제 12구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210150",
+      "stageOrder": 15,
+      "stageName": "냉정한 차원: 제 15구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210180",
+      "stageOrder": 18,
+      "stageName": "냉정한 차원: 제 18구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210210",
+      "stageOrder": 21,
+      "stageName": "냉정한 차원: 제 21구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210240",
+      "stageOrder": 24,
+      "stageName": "냉정한 차원: 제 24구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210270",
+      "stageOrder": 27,
+      "stageName": "냉정한 차원: 제 27구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210300",
+      "stageOrder": 30,
+      "stageName": "냉정한 차원: 제 30구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    }
+  ]
 }

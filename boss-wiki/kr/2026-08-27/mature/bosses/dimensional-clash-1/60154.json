@@ -477,6 +477,37 @@
       "runtimeReferences": {}
     },
     {
+      "stageUid": "8010280",
+      "name": "냉정한 차원: 제 28구역",
+      "worldInfoUid": 801,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
       "stageUid": "8210010",
       "name": "냉정한 차원: 제 1구역",
       "world": "차원 대충돌",
@@ -910,6 +941,37 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8210280",
+      "name": "냉정한 차원: 제 28구역",
+      "worldInfoUid": 821,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1013,6 +1075,36 @@
       ]
     },
     {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8010280",
+      "stage": "냉정한 차원: 제 28구역",
+      "worldInfoUid": 801,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60154",
+              "name": "라쿤아치 - 냉정",
+              "spine": "FoodScavenger",
+              "personality": "냉정",
+              "personalityCode": 1,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerCool",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "stageUid": "8210010",
       "stage": "냉정한 차원: 제 1구역",
       "battleTimeSeconds": 180,
@@ -1104,6 +1196,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8210280",
+      "stage": "냉정한 차원: 제 28구역",
+      "worldInfoUid": 821,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60154",
+              "name": "라쿤아치 - 냉정",
+              "spine": "FoodScavenger",
+              "personality": "냉정",
+              "personalityCode": 1,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerCool",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1794,6 +1916,63 @@
       "stageOrder": 25,
       "stageName": "냉정한 차원: 제 25구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210010",
+      "stageOrder": 1,
+      "stageName": "냉정한 차원: 제 1구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210130",
+      "stageOrder": 13,
+      "stageName": "냉정한 차원: 제 13구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210250",
+      "stageOrder": 25,
+      "stageName": "냉정한 차원: 제 25구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "51",
+      "configurationLabel": "冷静次元",
+      "configurationOrder": 51,
+      "soloRaidInfoUid": 51,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 801,
+      "stageUid": "8010280",
+      "stageOrder": 28,
+      "stageName": "냉정한 차원: 제 28구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "821",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 821,
+      "worldInfoUid": 821,
+      "stageUid": "8210280",
+      "stageOrder": 28,
+      "stageName": "냉정한 차원: 제 28구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
     }
   ]
 }

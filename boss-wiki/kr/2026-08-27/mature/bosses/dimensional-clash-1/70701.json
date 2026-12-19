@@ -1345,6 +1345,37 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8050300",
+      "name": "순수한 차원: 제 30구역",
+      "worldInfoUid": 805,
+      "stageOrder": 30,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 48000,
+          "attributes": {
+            "hp": 541263991288,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 75079715.783997,
+            "magicAttack": 75079715.783997,
+            "physicalDefense": 1392069,
+            "magicDefense": 1392069,
+            "criticalRate": 896014.156468,
+            "criticalMultiplier": 1585487.954794,
+            "criticalResist": 672035,
+            "criticalMultiplierResist": 672035,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1638,6 +1669,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8050300",
+      "stage": "순수한 차원: 제 30구역",
+      "worldInfoUid": 805,
+      "stageOrder": 30,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "70701",
+              "name": "릴1리 - 순수",
+              "spine": "Lil1li",
+              "personality": "순수",
+              "personalityCode": 0,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_Lil1liNaive",
               "runtimeReferences": {},
               "count": 1
             }
@@ -3985,6 +4046,19 @@
       "stageOrder": 27,
       "stageName": "순수한 차원: 제 27구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "55",
+      "configurationLabel": "纯粹次元",
+      "configurationOrder": 55,
+      "soloRaidInfoUid": 55,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 805,
+      "stageUid": "8050300",
+      "stageOrder": 30,
+      "stageName": "순수한 차원: 제 30구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
     }
   ]
 }

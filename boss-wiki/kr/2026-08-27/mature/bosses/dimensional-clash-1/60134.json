@@ -477,6 +477,36 @@
       "runtimeReferences": {}
     },
     {
+      "stageUid": "8040280",
+      "worldInfoUid": 804,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
       "stageUid": "8240010",
       "name": "우울한 차원: 제 1구역",
       "world": "차원 대충돌",
@@ -910,6 +940,36 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8240280",
+      "worldInfoUid": 824,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1013,6 +1073,36 @@
       ]
     },
     {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8040280",
+      "stage": "第28关",
+      "worldInfoUid": 804,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60134",
+              "name": "라쿤아치 - 우울",
+              "spine": "FoodScavenger",
+              "personality": "우울",
+              "personalityCode": 4,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerGloomy",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "stageUid": "8240010",
       "stage": "우울한 차원: 제 1구역",
       "battleTimeSeconds": 180,
@@ -1104,6 +1194,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8240280",
+      "stage": "第28关",
+      "worldInfoUid": 824,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60134",
+              "name": "라쿤아치 - 우울",
+              "spine": "FoodScavenger",
+              "personality": "우울",
+              "personalityCode": 4,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerGloomy",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1749,6 +1869,61 @@
       "stageOrder": 25,
       "stageName": "우울한 차원: 제 25구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "824",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 824,
+      "worldInfoUid": 824,
+      "stageUid": "8240010",
+      "stageOrder": 1,
+      "stageName": "우울한 차원: 제 1구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "824",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 824,
+      "worldInfoUid": 824,
+      "stageUid": "8240130",
+      "stageOrder": 13,
+      "stageName": "우울한 차원: 제 13구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "824",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 824,
+      "worldInfoUid": 824,
+      "stageUid": "8240250",
+      "stageOrder": 25,
+      "stageName": "우울한 차원: 제 25구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "57",
+      "configurationLabel": "忧郁次元",
+      "configurationOrder": 57,
+      "soloRaidInfoUid": 57,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 804,
+      "stageUid": "8040280",
+      "stageOrder": 28,
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "824",
+      "configurationLabel": "次元大冲突1.0",
+      "configurationOrder": 824,
+      "worldInfoUid": 824,
+      "stageUid": "8240280",
+      "stageOrder": 28,
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
     }
   ]
 }

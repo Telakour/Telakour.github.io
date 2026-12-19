@@ -11,12 +11,22 @@ async function installShell(){
  if(!/^[a-f0-9]{64}$/.test(spec?.version)||!Array.isArray(spec.files)||!spec.files.length||!spec.files.every(shellPath))return;
  const name=SHELL+spec.version,cache=await caches.open(name);
  if(await cache.match(MANIFEST))return;
- try{await cache.addAll(spec.files);await cache.put(MANIFEST,new Response(JSON.stringify(spec),{headers:{'Content-Type':'application/json'}}));}
+ // Chapter cards are optional, content-hashed images. Don't fetch the whole directory on install.
+ try{await cache.addAll(spec.files.filter(file=>!storyArt(file)));await cache.put(MANIFEST,new Response(JSON.stringify(spec),{headers:{'Content-Type':'application/json'}}));}
  catch{await caches.delete(name);}
 }
+const storyArt=path=>/^\/assets\/(?:ChapterImage|BannerTitle)_[\w-]+\.webp$/.test('/'+path.slice(BASE.length));
 async function cachedShell(request){
  const names=(await caches.keys()).filter(n=>n.startsWith(SHELL)).reverse();
  for(const name of names){const cache=await caches.open(name),response=await cache.match(request);if(response)return response;}
+ if(names.length&&storyArt(new URL(request.url).pathname)){
+  const response=await fetch(request);
+  if(response.ok&&response.headers.get('content-type')?.startsWith('image/webp')){
+   const cache=await caches.open(names[0]);
+   await cache.put(request,response.clone()).catch(()=>{});
+  }
+  return response;
+ }
 }
 self.addEventListener('install',event=>event.waitUntil(installShell()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{
@@ -110,4 +120,4 @@ self.addEventListener('fetch',event=>{
  })());
 });
 
-// Isolated web build 81b68081881dd6377af6ba0d2f63789b229bb63b4d8cd3f512684e7c046b21d4
+// Isolated web build be897d9c8d3dbcc88f1e02c72d25a443ddd43d6fa66c3767d1da642b9c02c65f

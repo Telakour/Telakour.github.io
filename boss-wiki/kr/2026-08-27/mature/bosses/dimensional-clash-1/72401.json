@@ -1345,6 +1345,37 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8250300",
+      "name": "순수한 차원: 제 30구역",
+      "worldInfoUid": 825,
+      "stageOrder": 30,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 48000,
+          "attributes": {
+            "hp": 811927209631,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 55493794.627808,
+            "magicAttack": 55493794.627808,
+            "physicalDefense": 1104055,
+            "magicDefense": 1104055,
+            "criticalRate": 737894.463327,
+            "criticalMultiplier": 1305696.762789,
+            "criticalResist": 816042,
+            "criticalMultiplierResist": 816042,
+            "attackSpeed": 114
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1638,6 +1669,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8250300",
+      "stage": "순수한 차원: 제 30구역",
+      "worldInfoUid": 825,
+      "stageOrder": 30,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "72401",
+              "name": "크레용사용 - 순수",
+              "spine": "CrayonKnightNaive",
+              "personality": "순수",
+              "personalityCode": 0,
+              "attackType": "魔法",
+              "attackTypeCode": 2,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_CrayonKnightNaive",
               "runtimeReferences": {},
               "count": 1
             }
@@ -6463,6 +6524,19 @@
       "stageOrder": 27,
       "stageName": "순수한 차원: 제 27구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "59",
+      "configurationLabel": "纯粹次元",
+      "configurationOrder": 59,
+      "soloRaidInfoUid": 59,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 825,
+      "stageUid": "8250300",
+      "stageOrder": 30,
+      "stageName": "순수한 차원: 제 30구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
     }
   ]
 }

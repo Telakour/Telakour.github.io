@@ -477,6 +477,37 @@
       "runtimeReferences": {}
     },
     {
+      "stageUid": "8050280",
+      "name": "순수한 차원: 제 28구역",
+      "worldInfoUid": 805,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
+    },
+    {
       "stageUid": "8250010",
       "name": "순수한 차원: 제 1구역",
       "world": "차원 대충돌",
@@ -910,6 +941,37 @@
         }
       ],
       "runtimeReferences": {}
+    },
+    {
+      "stageUid": "8250280",
+      "name": "순수한 차원: 제 28구역",
+      "worldInfoUid": 825,
+      "stageOrder": 28,
+      "difficulty": 0,
+      "battleTimeSeconds": 180,
+      "stageStructure": "attribute-profiles",
+      "attributeProfiles": [
+        {
+          "status": "calculated",
+          "battleRelevance": "actual-battle-unit",
+          "officialLevel": 32000,
+          "attributes": {
+            "hp": 310261725235,
+            "sp": 200,
+            "recoverySp": 8,
+            "physicalAttack": 28002058.241089,
+            "magicAttack": 0,
+            "physicalDefense": 928069,
+            "magicDefense": 928069,
+            "criticalRate": 511028.705789,
+            "criticalMultiplier": 855836.456915,
+            "criticalResist": 448035,
+            "criticalMultiplierResist": 448035,
+            "attackSpeed": 133
+          }
+        }
+      ],
+      "runtimeReferences": {}
     }
   ],
   "stageRosters": [
@@ -1013,6 +1075,36 @@
       ]
     },
     {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8050280",
+      "stage": "순수한 차원: 제 28구역",
+      "worldInfoUid": 805,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60114",
+              "name": "라쿤아치 - 순수",
+              "spine": "FoodScavenger",
+              "personality": "순수",
+              "personalityCode": 0,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerNaive",
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
       "stageUid": "8250010",
       "stage": "순수한 차원: 제 1구역",
       "battleTimeSeconds": 180,
@@ -1104,6 +1196,36 @@
               "spineActionSuffix": null,
               "officialTable": "MonsterInfo",
               "lifecycle": null,
+              "runtimeReferences": {},
+              "count": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "modeKey": "dimensional-clash-1",
+      "modeCode": 8,
+      "stageUid": "8250280",
+      "stage": "순수한 차원: 제 28구역",
+      "worldInfoUid": 825,
+      "stageOrder": 28,
+      "battleTimeSeconds": 180,
+      "waves": [
+        {
+          "order": 101,
+          "units": [
+            {
+              "uid": "60114",
+              "name": "라쿤아치 - 순수",
+              "spine": "FoodScavenger",
+              "personality": "순수",
+              "personalityCode": 0,
+              "attackType": "物理",
+              "attackTypeCode": 1,
+              "role": "boss",
+              "context": "关卡波次单位",
+              "iconKey": "Icon_FoodScavengerNaive",
               "runtimeReferences": {},
               "count": 1
             }
@@ -1929,6 +2051,32 @@
       "stageOrder": 25,
       "stageName": "순수한 차원: 제 25구역",
       "hpBarCount": null
+    },
+    {
+      "configurationId": "55",
+      "configurationLabel": "纯粹次元",
+      "configurationOrder": 55,
+      "soloRaidInfoUid": 55,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 805,
+      "stageUid": "8050280",
+      "stageOrder": 28,
+      "stageName": "순수한 차원: 제 28구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
+    },
+    {
+      "configurationId": "59",
+      "configurationLabel": "纯粹次元",
+      "configurationOrder": 59,
+      "soloRaidInfoUid": 59,
+      "sourceIsDeleted": false,
+      "worldInfoUid": 825,
+      "stageUid": "8250280",
+      "stageOrder": 28,
+      "stageName": "순수한 차원: 제 28구역",
+      "hpBarCount": null,
+      "availabilityStatus": "static-configuration-only"
     }
   ]
 }
